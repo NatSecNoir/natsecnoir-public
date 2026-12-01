@@ -1,6 +1,6 @@
 {
   "schema": "natsecnoir/ledger@1",
-  "compiled_at": "2026-11-23T00:58:45.403832+00:00",
+  "compiled_at": "2026-12-01T09:37:45.914658+00:00",
   "lists": [
     {
       "slug": "covered-list",
@@ -29,8 +29,8 @@
       "gloss": "Foreign parties subject to specific export-license requirements under the Export Administration Regulations.",
       "authority_cite": "15 CFR 744 Supp. No. 4",
       "source_url": "https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list",
-      "currency_date": "2026-09-12",
-      "count": 3419
+      "currency_date": "2026-12-01",
+      "count": 3426
     },
     {
       "slug": "bis-meu-list",
@@ -6948,6 +6948,27 @@
       ],
       "search": "anvik technologies sdn. bhd. anvik technologies cason technologies henan electronics hixton technologies hudson technologies, ltd. hudson engineering (hong kong) ltd. madison engineering ltd. montana advanced engineering bis entity list",
       "date_added_first": "2013-12-12"
+    },
+    {
+      "canonical": "Apex Enterprise Solutions (Singapore) Private Limited",
+      "aka": [
+        "Apex"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "apex enterprise solutions (singapore) private limited apex bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Aquanika",
@@ -48069,6 +48090,25 @@
       "date_added_first": "2020-12-18"
     },
     {
+      "canonical": "MSFusion Sdn. Bhd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "msfusion sdn. bhd. bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "MSN International",
       "aka": [],
       "country": "",
@@ -49267,6 +49307,51 @@
       ],
       "search": "megasan elektronik ticaret ve sanayi a.s. bis entity list",
       "date_added_first": "2024-02-23"
+    },
+    {
+      "canonical": "Megaspeed (Thailand) Co., Ltd.",
+      "aka": [
+        "7Road International",
+        "7Road International Pte. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "megaspeed (thailand) co., ltd. 7road international 7road international pte. ltd. bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Megaspeed International Pte. Ltd.",
+      "aka": [
+        "Megaspeed International",
+        "7Road International",
+        "7Road International Pte. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "megaspeed international pte. ltd. megaspeed international 7road international 7road international pte. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Megatek Ltd.",
@@ -59679,6 +59764,25 @@
       ],
       "search": "pskovnefteprodukt ooo limited liability company marketing association pskovnefteproduct llc pskovnefteproduct bis entity list",
       "date_added_first": "2018-02-16"
+    },
+    {
+      "canonical": "Pt Megaspeed International",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "pt megaspeed international bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Public Joint Stock Company Agregat",
@@ -70941,6 +71045,27 @@
       "date_added_first": "2023-09-27"
     },
     {
+      "canonical": "Speedmatrix Sdn Bhd.",
+      "aka": [
+        "Speedmatrix"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "speedmatrix sdn bhd. speedmatrix bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "SpekElectronGroup",
       "aka": [],
       "country": "",
@@ -72948,6 +73073,25 @@
       ],
       "search": "swaysure technology co., ltd. swaysure shenzhen shengweixu technology company sheng weixu swx bis entity list",
       "date_added_first": "2024-12-02"
+    },
+    {
+      "canonical": "Swiftdata Pte. Ltd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "swiftdata pte. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Syarikat Penghantaran TWW Sdn Bhd",
@@ -87463,7 +87607,8 @@
     "2026-11-07.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-07-0bd22c8e.html",
     "2026-11-14.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-14-0d693c8f.html",
     "2026-11-21.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-21-01576c9c.html",
-    "2026-11-23.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-23-df2b1fd8.html"
+    "2026-11-23.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-23-df2b1fd8.html",
+    "2026-12-01.html": "https://docs.natsecnoir.com/ledger/archive/2026-12-01-f2d08ea6.html"
   },
-  "newest_archive_url": "https://docs.natsecnoir.com/ledger/archive/2026-11-23-df2b1fd8.html"
+  "newest_archive_url": "https://docs.natsecnoir.com/ledger/archive/2026-12-01-f2d08ea6.html"
 }
