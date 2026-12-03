@@ -6944,11 +6944,37 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "2026-12-01-select-committee-releases-prescription-america-h-ef05bc",
+      "kind": "ingest",
+      "label": "",
+      "date": "2026-12-03T07:06:41Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "report",
+      "definitions": [],
+      "fields": {
+        "date": "2026-11-23",
+        "type": "report",
+        "who": "",
+        "committee_url": "https://chinaselectcommittee.house.gov/media/reports/select-committee-releases-prescription-america-how-to-protect-americans-from-a-dangerous-dependence-on-china-for-their-medicines",
+        "video_urls": [],
+        "record_id": "2026-12-01-select-committee-releases-prescription-america-h-ef05bc"
+      },
+      "record_id": "2026-12-01-select-committee-releases-prescription-america-h-ef05bc",
+      "citation": {
+        "record_id": "2026-12-01-select-committee-releases-prescription-america-h-ef05bc",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-11-22T07:15:20Z",
-  "currency_date": "2026-11-24",
-  "last_changed": "2026-11-24T07:13:22Z"
+  "published_at": "2026-11-24T07:13:22Z",
+  "currency_date": "2026-12-03",
+  "last_changed": "2026-12-03T07:06:41Z"
 }
