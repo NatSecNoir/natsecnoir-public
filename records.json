@@ -1,5 +1,5 @@
 {
- "count": 559,
+ "count": 560,
  "records": [
   {
    "id": "2026-12-03-da-26-1284a1-e40dee",
@@ -49,6 +49,50 @@
    "files": [
     "meta.json",
     "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-02-record-688b11",
+   "status": "approved",
+   "ingested_at": "2026-12-02T13:32:23Z",
+   "title": "Amazon’s iOS claims against Perplexity survive as desktop theories fall",
+   "issuing_body": "DC Circuit",
+   "doc_type": "",
+   "doc_date": "2026-11-30",
+   "docket": "25-cv-09514-MMC; Document 142",
+   "lists": [
+    "litigation",
+    "ai"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.459191/gov.uscourts.cand.459191.142.0.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "688b112d9cde0c1a57738fd3aee8e7e01001e8c287aff34481692410c5f01376",
+   "approved_at": "2026-12-04T02:20:00Z",
+   "published_at": "2026-12-04T02:20:58Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-02T13:32:33Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-02-record-688b11/source-1cdb2898.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
    ]
   },
   {
