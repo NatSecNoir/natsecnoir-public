@@ -1932,11 +1932,59 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "da-26-1284-avridh-technologies-lnc-robotics",
+      "kind": "ingest",
+      "label": "Avridh Technologies lnc.",
+      "date": "2026-12-05T17:36:25Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Peer3000 robotic device",
+      "definitions": [],
+      "fields": {
+        "category": "robotics",
+        "issuer": "DoW",
+        "termination_date": null,
+        "record_id": "2026-12-03-da-26-1284a1-e40dee"
+      },
+      "record_id": "2026-12-03-da-26-1284a1-e40dee",
+      "citation": {
+        "record_id": "2026-12-03-da-26-1284a1-e40dee",
+        "page": 2,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "da-26-1284-fabmatics-gmbh-fabmatics-robotics",
+      "kind": "ingest",
+      "label": "Fabmatics GmbH (Fabmatics)",
+      "date": "2026-12-05T17:36:26Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "HEROfab\nHEROScout Autonomous Mobile Robots",
+      "definitions": [],
+      "fields": {
+        "category": "robotics",
+        "issuer": "DoW",
+        "termination_date": null,
+        "record_id": "2026-12-03-da-26-1284a1-e40dee"
+      },
+      "record_id": "2026-12-03-da-26-1284a1-e40dee",
+      "citation": {
+        "record_id": "2026-12-03-da-26-1284a1-e40dee",
+        "page": 2,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-11-23T03:32:37Z",
+  "published_at": "2026-12-05T17:36:25Z",
   "currency_date": "2026-12-05",
-  "last_changed": "2026-12-05T17:36:25Z"
+  "last_changed": "2026-12-05T17:36:26Z"
 }
