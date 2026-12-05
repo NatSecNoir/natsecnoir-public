@@ -2,18 +2,18 @@
  "count": 5,
  "analyses": [
   {
+   "id": "conditional-approvals",
+   "kind": "analysis",
+   "title": "Conditional Approvals",
+   "last_changed": "2026-12-05T17:36:25Z",
+   "published_at": "2026-11-23T03:32:37Z"
+  },
+  {
    "id": "select-committee-on-china",
    "kind": "analysis",
    "title": "Select Committee on China",
    "last_changed": "2026-12-03T07:06:41Z",
-   "published_at": "2026-11-24T07:13:22Z"
-  },
-  {
-   "id": "conditional-approvals",
-   "kind": "analysis",
-   "title": "Conditional Approvals",
-   "last_changed": "2026-11-23T03:32:17Z",
-   "published_at": "2026-11-23T03:32:37Z"
+   "published_at": "2026-12-03T07:06:41Z"
   },
   {
    "id": "team-telecom-agreements",

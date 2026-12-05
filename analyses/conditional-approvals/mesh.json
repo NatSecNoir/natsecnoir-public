@@ -1908,11 +1908,35 @@
         "quote": ""
       },
       "hand_edited": "2026-11-23T03:32:17Z"
+    },
+    {
+      "key": "da-26-1284-xcraft-enterprises-inc-uas",
+      "kind": "ingest",
+      "label": "xCraft Enterprises, Inc.",
+      "date": "2026-12-05T17:36:25Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Nano Black Ops 3.0\nFLYKR1.0 UASs",
+      "definitions": [],
+      "fields": {
+        "category": "uas",
+        "issuer": "DoW",
+        "termination_date": null,
+        "record_id": "2026-12-03-da-26-1284a1-e40dee"
+      },
+      "record_id": "2026-12-03-da-26-1284a1-e40dee",
+      "citation": {
+        "record_id": "2026-12-03-da-26-1284a1-e40dee",
+        "page": 2,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
   "published_at": "2026-11-23T03:32:37Z",
-  "currency_date": "2026-11-30",
-  "last_changed": "2026-11-23T03:32:17Z"
+  "currency_date": "2026-12-05",
+  "last_changed": "2026-12-05T17:36:25Z"
 }
