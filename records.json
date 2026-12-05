@@ -1,5 +1,5 @@
 {
- "count": 561,
+ "count": 562,
  "records": [
   {
    "id": "2026-12-05-1104073157-jensen-huang-full-transcribed-intervi-2ac3b2",
@@ -443,6 +443,51 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-01-dorsia-rumor-lawsuit-complaint-777a36",
+   "status": "approved",
+   "ingested_at": "2026-12-01T15:55:22Z",
+   "title": "Dorsia’s lawsuit turns AI-assisted planning into a trade-secrets fight",
+   "issuing_body": "New York Supreme Court",
+   "doc_type": "",
+   "doc_date": "2026-11-10",
+   "docket": "Index No. unassigned; NYSCEF Doc. No. 1",
+   "lists": [
+    "litigation",
+    "ai"
+   ],
+   "entities": [],
+   "source_url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/lbpgxqrjkvq/DORSIA%20RUMOR%20LAWSUIT%20complaint.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "777a367bd5b29ceffa2257e454ac3dca4005f494c1033ba7c685f7dbb94c1195",
+   "approved_at": "2026-12-05T18:08:30Z",
+   "published_at": "2026-12-05T18:09:42Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-01T15:55:30Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-01-dorsia-rumor-lawsuit-complaint-777a36/source-777a367b.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
