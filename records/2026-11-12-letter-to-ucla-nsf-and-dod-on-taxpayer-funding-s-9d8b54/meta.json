@@ -33,5 +33,6 @@
   "video_urls": [],
   "hearing_date": "",
   "witnesses": [],
-  "addressee": "UCLA, NSF, DoD"
+  "addressee": "UCLA, NSF, DoD",
+  "ecf": {}
 }

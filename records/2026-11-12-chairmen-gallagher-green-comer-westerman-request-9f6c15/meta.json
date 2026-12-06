@@ -33,5 +33,6 @@
   "video_urls": [],
   "hearing_date": "",
   "witnesses": [],
-  "addressee": "Department of Homeland Security Secretary"
+  "addressee": "Department of Homeland Security Secretary",
+  "ecf": {}
 }

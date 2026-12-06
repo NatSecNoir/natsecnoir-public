@@ -33,5 +33,6 @@
   "video_urls": [],
   "hearing_date": "",
   "witnesses": [],
-  "addressee": "U.S. Department of Defense"
+  "addressee": "U.S. Department of Defense",
+  "ecf": {}
 }

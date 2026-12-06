@@ -41,6 +41,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-05-1104073157-jensen-huang-full-transcribed-intervi-2ac3b2/source-2ac3b229.pdf",
    "files": [
     "meta.json",
@@ -92,6 +93,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-03-da-26-1284a1-e40dee/source-e40deeee.pdf",
    "files": [
     "meta.json",
@@ -135,11 +137,119 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {
+    "case": "3:25-cv-09514-MMC",
+    "document": "142",
+    "filed": "2026-11-30",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 20,
+      "pageid": 2680
+     },
+     "2": {
+      "page": 2,
+      "of": 20,
+      "pageid": 2681
+     },
+     "3": {
+      "page": 3,
+      "of": 20,
+      "pageid": 2682
+     },
+     "4": {
+      "page": 4,
+      "of": 20,
+      "pageid": 2683
+     },
+     "5": {
+      "page": 5,
+      "of": 20,
+      "pageid": 2684
+     },
+     "6": {
+      "page": 6,
+      "of": 20,
+      "pageid": 2685
+     },
+     "7": {
+      "page": 7,
+      "of": 20,
+      "pageid": 2686
+     },
+     "8": {
+      "page": 8,
+      "of": 20,
+      "pageid": 2687
+     },
+     "9": {
+      "page": 9,
+      "of": 20,
+      "pageid": 2688
+     },
+     "10": {
+      "page": 10,
+      "of": 20,
+      "pageid": 2689
+     },
+     "11": {
+      "page": 11,
+      "of": 20,
+      "pageid": 2690
+     },
+     "12": {
+      "page": 12,
+      "of": 20,
+      "pageid": 2691
+     },
+     "13": {
+      "page": 13,
+      "of": 20,
+      "pageid": 2692
+     },
+     "14": {
+      "page": 14,
+      "of": 20,
+      "pageid": 2693
+     },
+     "15": {
+      "page": 15,
+      "of": 20,
+      "pageid": 2694
+     },
+     "16": {
+      "page": 16,
+      "of": 20,
+      "pageid": 2695
+     },
+     "17": {
+      "page": 17,
+      "of": 20,
+      "pageid": 2696
+     },
+     "18": {
+      "page": 18,
+      "of": 20,
+      "pageid": 2697
+     },
+     "19": {
+      "page": 19,
+      "of": 20,
+      "pageid": 2698
+     },
+     "20": {
+      "page": 20,
+      "of": 20,
+      "pageid": 2699
+     }
+    }
+   },
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-02-record-688b11/source-1cdb2898.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -178,6 +288,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-01-select-committee-releases-prescription-america-h-ef05bc/source-ef05bc5c.pdf",
    "files": [
     "meta.json",
@@ -222,6 +333,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-21-joint-investigation-report-china-is-trying-to-ge-0b6719/source-0b671946.pdf",
    "files": [
     "meta.json",
@@ -266,6 +378,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-20-investigation-details-how-western-government-pol-912ce6/source-912ce6d8.pdf",
    "files": [
     "meta.json",
@@ -310,6 +423,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-20-fcc-26-82a1-d25269/source-d2526951.pdf",
    "files": [
     "meta.json",
@@ -353,6 +467,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-20-da-26-1243a1-03a5bb/source-03a5bba9.pdf",
    "files": [
     "meta.json",
@@ -396,6 +511,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-17-rin-0694-ak50-832986/source-8329860e.pdf",
    "files": [
     "meta.json",
@@ -438,6 +554,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-rigging-the-game-how-china-undermined-western-ma-d113e9/source-d113e96a.pdf",
    "files": [
     "meta.json",
@@ -482,6 +599,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-01-dorsia-rumor-lawsuit-complaint-777a36/source-777a367b.pdf",
    "files": [
     "meta.json",
@@ -528,6 +646,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-fr-2026-22840-ec5326/source-bf0f5a13.pdf",
    "files": [
     "meta.json",
@@ -570,6 +689,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-07-record-d75b21/source-b172b23f.pdf",
    "files": [
     "meta.json",
@@ -612,6 +732,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Air Force Secretary Troy E. Meink",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-khanna-seek-answers-on-air-force-chang-7ecdd0/source-7ecdd096.pdf",
    "files": [
     "meta.json",
@@ -658,6 +779,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-03-citp-report-ai-model-hazards-1-f3443d/source-f3443d0d.pdf",
    "files": [
     "meta.json",
@@ -715,6 +837,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-01-da-26-1181a1-feba7b/source-feba7b3b.pdf",
    "files": [
     "meta.json",
@@ -757,6 +880,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-05-review-of-international-section-214-authorizatio-a84bf6/source-08f4374b.pdf",
    "files": [
     "meta.json",
@@ -807,6 +931,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-02-fcc-26-73a1-c085f6/source-c085f6c5.pdf",
    "files": [
     "meta.json",
@@ -860,6 +985,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-27-da-26-1154a1-c78bde/source-c78bdebb.pdf",
    "files": [
     "meta.json",
@@ -902,6 +1028,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-23-da-26-1130a1-7fca7e/source-7fca7e90.pdf",
    "files": [
     "meta.json",
@@ -947,11 +1074,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-22-facebook-judgement-f5aec1/source-f5aec113.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -990,6 +1119,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-20-da-26-1114a1-3eb5af/source-3eb5af5e.pdf",
    "files": [
     "meta.json",
@@ -1032,6 +1162,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-13-record-47d681/source-7a96d3e0.pdf",
    "files": [
     "meta.json",
@@ -1074,6 +1205,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-free-trades-hidden-ties-exposing-webulls-china-l-5b3c44/source-5b3c44e5.pdf",
    "files": [
     "meta.json",
@@ -1117,6 +1249,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-07-hikvision-v-fcc-hikvision-ii-0ce209/source-0ce209c6.pdf",
    "files": [
     "meta.json",
@@ -1164,6 +1297,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-07-261006-iowa-v-tplink-petition-62be0b0b82a83-657d9f/source-657d9f7c.pdf",
    "files": [
     "meta.json",
@@ -1208,6 +1342,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "UNH President Jens Frederiksen",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-university-of-new-haven-should-end-partnership-w-2bbcce/source-2bbcce7d.pdf",
    "files": [
     "meta.json",
@@ -1252,6 +1387,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-20-cbts-technology-solutions-llc-letter-of-agreemen-c640eb/source-c640eb96.pdf",
    "files": [
     "meta.json",
@@ -1294,6 +1430,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-04-record-35ec4b/source-6f7a8972.pdf",
    "files": [
     "meta.json",
@@ -1336,6 +1473,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-da-26-1063a1-98863c/source-98863cde.pdf",
    "files": [
     "meta.json",
@@ -1378,6 +1516,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of State Marco Rubio",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-south-korea-putting-indispensable-alli-17dbdd/source-17dbdd7c.pdf",
    "files": [
     "meta.json",
@@ -1422,6 +1561,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-11-252153p-36384e/source-36384e06.pdf",
    "files": [
     "meta.json",
@@ -1471,6 +1611,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lasst-v-openai-complaint-09-29-2026-as-filed-2d2648/source-2d264860.pdf",
    "files": [
     "meta.json",
@@ -1518,11 +1659,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-27-26-1049-2194984-ede67c/source-ede67c36.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -1561,6 +1704,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury Secretary Scott Bessent, IRS CEO Frank Bisignano",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-treasury-and-irs-should-investigate-non-profits-f84c50/source-f84c506d.pdf",
    "files": [
     "meta.json",
@@ -1604,6 +1748,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "President Donald Trump ahead of his meeting next week with Chinese Communist Party General Secretary Xi Jinping. In the",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-trump-can-reinforce-longstanding-leadership-on-c-e9dbcf/source-e9dbcfc7.pdf",
    "files": [
     "meta.json",
@@ -1647,6 +1792,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-18-da-26-996a1-3919ef/source-3919ef72.pdf",
    "files": [
     "meta.json",
@@ -1689,6 +1835,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury Secretary Scott Bessent",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-airwallex-presents-significant-nationa-34e468/source-34e468fa.pdf",
    "files": [
     "meta.json",
@@ -1732,6 +1879,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury Secretary Scott Bessent, Secretary of State Marco Rubio",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-mast-stronger-sanctions-for-ccp-linked-602c90/source-602c90e8.pdf",
    "files": [
     "meta.json",
@@ -1781,6 +1929,7 @@
     "Mr. Peter Harrell, Visiting Scholar, Georgetown University Institute of International Economic Law; Senior Fellow, Council on Foreign Relations"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -1828,6 +1977,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-24-7700-9ab099/source-9ab099e4.pdf",
    "files": [
     "meta.json",
@@ -1874,6 +2024,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-12-record-58b8c9/source-d276622f.pdf",
    "files": [
     "meta.json",
@@ -1916,6 +2067,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-10-da-26-957a1-172966/source-1729669d.pdf",
    "files": [
     "meta.json",
@@ -1958,11 +2110,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Department of Homeland Security",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-on-china-and-congressional-exec-35260d/source-35260d9b.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -2002,6 +2156,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-tt-26-006-paramount-loa-execution-version-def69e/source-def69e21.pdf",
    "files": [
     "meta.json",
@@ -2046,6 +2201,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-17-record-d5f306/source-251fa0e5.pdf",
    "files": [
     "meta.json",
@@ -2092,6 +2248,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-16-record-92731a/source-b07fc02b.pdf",
    "files": [
     "meta.json",
@@ -2134,6 +2291,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Acting Commissioner Kyle Diamantas of the Food, Drug Administration",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-to-fda-chinese-clinical-data-poses-rea-e7cfca/source-e7cfcaa6.pdf",
    "files": [
     "meta.json",
@@ -2177,6 +2335,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-08-da-26-875a1-d87b62/source-d87b62b6.pdf",
    "files": [
     "meta.json",
@@ -2222,11 +2381,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-25-5256-2188737-5c12a6/source-5c12a63a.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -2269,11 +2430,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-25-5367-2026-08-14-3acc86/source-3acc86a4.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -2312,6 +2475,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-investigation-exposing-ccp-infl-3802f0/source-3802f080.pdf",
    "files": [
     "meta.json",
@@ -2357,6 +2521,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-13-record-a097d2/source-8cbd6f72.pdf",
    "files": [
     "meta.json",
@@ -2399,6 +2564,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Under Secretary Jeffrey Kessler at the Bureau of Industry, Security",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-ai-chipmaker-end-user-restrictions-und-64ea51/source-64ea510c.pdf",
    "files": [
     "meta.json",
@@ -2442,6 +2608,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-04-record-00e2fb/source-215a3470.pdf",
    "files": [
     "meta.json",
@@ -2487,11 +2654,159 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {
+    "case": "1:26-cv-02069-JEB",
+    "document": "25",
+    "filed": "2026-08-07",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 35
+     },
+     "2": {
+      "page": 2,
+      "of": 35
+     },
+     "3": {
+      "page": 3,
+      "of": 35
+     },
+     "4": {
+      "page": 4,
+      "of": 35
+     },
+     "5": {
+      "page": 5,
+      "of": 35
+     },
+     "6": {
+      "page": 6,
+      "of": 35
+     },
+     "7": {
+      "page": 7,
+      "of": 35
+     },
+     "8": {
+      "page": 8,
+      "of": 35
+     },
+     "9": {
+      "page": 9,
+      "of": 35
+     },
+     "10": {
+      "page": 10,
+      "of": 35
+     },
+     "11": {
+      "page": 11,
+      "of": 35
+     },
+     "12": {
+      "page": 12,
+      "of": 35
+     },
+     "13": {
+      "page": 13,
+      "of": 35
+     },
+     "14": {
+      "page": 14,
+      "of": 35
+     },
+     "15": {
+      "page": 15,
+      "of": 35
+     },
+     "16": {
+      "page": 16,
+      "of": 35
+     },
+     "17": {
+      "page": 17,
+      "of": 35
+     },
+     "18": {
+      "page": 18,
+      "of": 35
+     },
+     "19": {
+      "page": 19,
+      "of": 35
+     },
+     "20": {
+      "page": 20,
+      "of": 35
+     },
+     "21": {
+      "page": 21,
+      "of": 35
+     },
+     "22": {
+      "page": 22,
+      "of": 35
+     },
+     "23": {
+      "page": 23,
+      "of": 35
+     },
+     "24": {
+      "page": 24,
+      "of": 35
+     },
+     "25": {
+      "page": 25,
+      "of": 35
+     },
+     "26": {
+      "page": 26,
+      "of": 35
+     },
+     "27": {
+      "page": 27,
+      "of": 35
+     },
+     "28": {
+      "page": 28,
+      "of": 35
+     },
+     "29": {
+      "page": 29,
+      "of": 35
+     },
+     "30": {
+      "page": 30,
+      "of": 35
+     },
+     "31": {
+      "page": 31,
+      "of": 35
+     },
+     "32": {
+      "page": 32,
+      "of": 35
+     },
+     "33": {
+      "page": 33,
+      "of": 35
+     },
+     "34": {
+      "page": 34,
+      "of": 35
+     },
+     "35": {
+      "page": 35,
+      "of": 35
+     }
+    }
+   },
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-wuxi-apptec-v-dod-mem-op-2026-08-07-9e816b/source-aff766cc.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -2534,6 +2849,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-02-26-1444-da3870/source-da3870e5.pdf",
    "files": [
     "meta.json",
@@ -2578,6 +2894,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-stranger-pings-chinese-telecom-companies-infiltr-68a524/source-68a524c1.pdf",
    "files": [
     "meta.json",
@@ -2621,6 +2938,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-robotics-and-power-inverters-covered-list-d605d1/source-d605d1ea.pdf",
    "files": [
     "meta.json",
@@ -2663,6 +2981,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-oet-permissive-change-waiver-robotics-power-inve-773dde/source-773dde83.pdf",
    "files": [
     "meta.json",
@@ -2705,6 +3024,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-conditional-approvals-e558e5/source-e558e5b6.pdf",
    "files": [
     "meta.json",
@@ -2747,6 +3067,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-drone-router-conditional-approvals-b741bf/source-b741bf0c.pdf",
    "files": [
     "meta.json",
@@ -2822,6 +3143,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-record-b3934b/source-2cd32b8a.pdf",
    "files": [
     "meta.json",
@@ -2864,6 +3186,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-04-record-9fdb14/source-e2d5ca5d.pdf",
    "files": [
     "meta.json",
@@ -2908,6 +3231,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-shenzhen-sts-copypaste-2-order-to-show-cause-e823b0/source-e823b08a.pdf",
    "files": [
     "meta.json",
@@ -2954,6 +3278,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-odyssey-robot-order-to-show-cause-9abf1e/source-9abf1ec5.pdf",
    "files": [
     "meta.json",
@@ -3000,6 +3325,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-27-0-a0c820/source-a0c82041.pdf",
    "files": [
     "meta.json",
@@ -3044,6 +3370,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-conditional-approvals-8cede6/source-8cede671.pdf",
    "files": [
     "meta.json",
@@ -3096,6 +3423,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-pn-seeking-comment-on-marketing-import-limit-dro-7ae191/source-7ae19190.pdf",
    "files": [
     "meta.json",
@@ -3138,6 +3466,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Commerce Howard Lutnick",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-whitesides-to-secretary-lutnick-hold-f-9d202c/source-9d202c6e.pdf",
    "files": [
     "meta.json",
@@ -3187,6 +3516,7 @@
     "Dr. Rebecca Keiser, Acting Chief of Staff and Chief of Research Security Policy and Strategy, National Science Foundation"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -3229,6 +3559,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-conditional-approvals-e64105/source-e6410561.pdf",
    "files": [
     "meta.json",
@@ -3271,6 +3602,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Acting Attorney General Todd Blanche. In the letter",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -3314,6 +3646,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-verizon-business-global-llc-dba-verizon-business-76a362/source-76a36209.pdf",
    "files": [
     "meta.json",
@@ -3356,6 +3689,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Ted Leonsis",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-owner-of-capitals-wizards-shoul-25a5ff/source-25a5fffc.pdf",
    "files": [
     "meta.json",
@@ -3399,6 +3733,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-conditional-approvals-a0069d/source-a0069d2d.pdf",
    "files": [
     "meta.json",
@@ -3449,6 +3784,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-order-denying-digitalsystem-214-dc828a/source-dc828a24.pdf",
    "files": [
     "meta.json",
@@ -3499,6 +3835,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-digitalsystem-added-to-covered-list-b04176/source-b04176b3.pdf",
    "files": [
     "meta.json",
@@ -3541,6 +3878,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Bristol Myers Squibb Chief Executive Officer Chris Boerner",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-investigates-bristol-myers-squi-8ec46d/source-8ec46d33.pdf",
    "files": [
     "meta.json",
@@ -3584,6 +3922,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Pfizer Chief Executive Officer Dr. Albert Bourla",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-pfizer-conducted-clinical-trials-at-chinese-mili-bdb1bb/source-bdb1bbf9.pdf",
    "files": [
     "meta.json",
@@ -3627,6 +3966,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Merck Chief Executive Officer Robert Davis",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-keytruda-maker-merck-funded-clinical-trials-at-c-eb35d6/source-eb35d6fb.pdf",
    "files": [
     "meta.json",
@@ -3670,6 +4010,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Eli Lilly, Company Chief Executive Officer David Ricks",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-glp-1-maker-lilly-funded-clinical-trials-at-chin-cf3491/source-cf349101.pdf",
    "files": [
     "meta.json",
@@ -3713,6 +4054,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "AbbVie Chief Executive Officer Robert Michael",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-botox-maker-abbvie-funded-clinical-trials-at-chi-c435b6/source-c435b673.pdf",
    "files": [
     "meta.json",
@@ -3763,6 +4105,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-pre-2024-covered-list-marketing-import-limitatio-85e98f/source-85e98f86.pdf",
    "files": [
     "meta.json",
@@ -3811,6 +4154,7 @@
     "Mr. John C. Yang, President and Executive Director of Asian Americans Advancing Justice"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -3853,6 +4197,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-05-modernization-of-the-nation-s-alerting-systems-312479/source-9d3f1c18.pdf",
    "files": [
     "meta.json",
@@ -3944,6 +4289,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-10-record-bc9ec0/source-97e6a278.pdf",
    "files": [
     "meta.json",
@@ -3986,6 +4332,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-drone-router-conditional-approvals-812a40/source-812a40c9.pdf",
    "files": [
     "meta.json",
@@ -4032,6 +4379,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-covered-list-toy-drones-removal-f177b2/source-f177b26a.pdf",
    "files": [
     "meta.json",
@@ -4074,6 +4422,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-drone-router-conditional-approvals-887b5e/source-887b5e0b.pdf",
    "files": [
     "meta.json",
@@ -4116,6 +4465,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-drone-router-conditional-approvals-2nd-c9e7be/source-c9e7bea1.pdf",
    "files": [
     "meta.json",
@@ -4158,6 +4508,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-28-20260161958-openai-deliberate-alignment-patent-a3f64c/source-a3f64cc5.pdf",
    "files": [
     "meta.json",
@@ -4202,6 +4553,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-14-record-ef1517/source-81904a2d.pdf",
    "files": [
     "meta.json",
@@ -4244,6 +4596,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-drone-router-conditional-approvals-8829e8/source-8829e854.pdf",
    "files": [
     "meta.json",
@@ -4286,6 +4639,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-conditional-approvals-2f4276/source-2f427686.pdf",
    "files": [
     "meta.json",
@@ -4328,6 +4682,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-drone-conditional-approvals-3aa5ad/source-3aa5adc8.pdf",
    "files": [
     "meta.json",
@@ -4371,6 +4726,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-smarteletec-s-l-letter-of-agreement-team-telecom-1aa975/source-1aa975f0.pdf",
    "files": [
     "meta.json",
@@ -4413,6 +4769,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Treasury Scott Bessent",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-calls-to-restrict-american-investment-c0b4ce/source-c0b4ceb0.pdf",
    "files": [
     "meta.json",
@@ -4456,6 +4813,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-bankrolling-beijing-u-s-banks-raised-billions-fo-873e00/source-873e0073.pdf",
    "files": [
     "meta.json",
@@ -4505,6 +4863,7 @@
     "Ms. Erin West, Founder and President, Operation Shamrock"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -4547,6 +4906,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-crime-corruption-and-power-a8e76f/source-a8e76f28.pdf",
    "files": [
     "meta.json",
@@ -4590,6 +4950,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-drone-conditional-approvals-1e5ef7/source-1e5ef711.pdf",
    "files": [
     "meta.json",
@@ -4632,6 +4993,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Bryant University",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -4675,6 +5037,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-tt25-016-to-017-zayo-crown-castle-loa-executable-3147db/source-3147db23.pdf",
    "files": [
     "meta.json",
@@ -4717,6 +5080,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-drone-conditional-approvals-e6b8b3/source-e6b8b308.pdf",
    "files": [
     "meta.json",
@@ -4759,6 +5123,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-research-security-for-americas-future-in-space-a74292/source-a74292a1.pdf",
    "files": [
     "meta.json",
@@ -4806,6 +5171,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-oet-waivers-extended-to-2029-6c94d5/source-6c94d5f1.pdf",
    "files": [
     "meta.json",
@@ -4848,6 +5214,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-drone-conditional-approvals-543f2f/source-543f2fea.pdf",
    "files": [
     "meta.json",
@@ -4890,6 +5257,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "NSF",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-supports-nsf-reforms-to-protect-740077/source-74007776.pdf",
    "files": [
     "meta.json",
@@ -4933,6 +5301,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-chinas-minerals-mafia-select-committee-investiga-ddf87a/source-ddf87ac3.pdf",
    "files": [
     "meta.json",
@@ -5003,6 +5372,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-09-record-544b29/source-d7c27d99.pdf",
    "files": [
     "meta.json",
@@ -5078,6 +5448,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-fcc-26-28a1-8d5c7b/source-8d5c7b83.pdf",
    "files": [
     "meta.json",
@@ -5120,6 +5491,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Anysphere, Airbnb",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-chairmen-moolenaar-garbarino-announce-joint-inve-81cba6/source-81cba6f7.pdf",
    "files": [
     "meta.json",
@@ -5164,6 +5536,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-american-samoa-telecommunications-authority-lett-302db5/source-302db5c3.pdf",
    "files": [
     "meta.json",
@@ -5206,6 +5579,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-conditional-approvals-0bb647/source-0bb64711.pdf",
    "files": [
     "meta.json",
@@ -5248,6 +5622,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-urges-u-s-engagement-with-the-netherla-bfcb0b/source-bfcb0b1e.pdf",
    "files": [
     "meta.json",
@@ -5291,6 +5666,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "United States Heartland China Association",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-investigates-heartland-china-as-2664bb/source-2664bbdc.pdf",
    "files": [
     "meta.json",
@@ -5340,6 +5716,7 @@
     "Mr. Kyle Chan, Fellow, John L. Thornton China Center at Brookings"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -5382,6 +5759,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-buy-what-it-can-steal-what-it-must-china-s-campa-e13c8b/source-e13c8bbd.pdf",
    "files": [
     "meta.json",
@@ -5425,6 +5803,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of War Pete Hegseth",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-airbus-space-likely-provided-satellite-imagery-o-696988/source-696988fb.pdf",
    "files": [
     "meta.json",
@@ -5468,6 +5847,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-drone-conditional-approvals-8b2ebb/source-8b2ebbe5.pdf",
    "files": [
     "meta.json",
@@ -5512,6 +5892,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-20-public-digitalsystem-fcc-denial-rec-db-ccc7b3/source-ccc7b3c3.pdf",
    "files": [
     "meta.json",
@@ -5554,6 +5935,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-crude-intentions-how-china-became-the-clearing-m-e40254/source-e402542f.pdf",
    "files": [
     "meta.json",
@@ -5603,6 +5985,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-pn-seeking-comment-on-pre-2024-covered-list-limi-6bf8f8/source-6bf8f8a5.pdf",
    "files": [
     "meta.json",
@@ -5645,6 +6028,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "President Trump, Secretary Rubio",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-sends-letters-to-president-trump-secre-c4df0c/source-c4df0c1b.pdf",
    "files": [
     "meta.json",
@@ -5688,6 +6072,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-permissive-change-waiver-3df6e9/source-3df6e9dd.pdf",
    "files": [
     "meta.json",
@@ -5730,6 +6115,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-router-covered-list-8cb970/source-8cb97070.pdf",
    "files": [
     "meta.json",
@@ -5772,6 +6158,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of War Pete Hegseth",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-french-aerospace-company-supports-the-fdbf27/source-fdbf2724.pdf",
    "files": [
     "meta.json",
@@ -5815,6 +6202,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-inside-china-s-strategy-to-reshape-the-united-na-ad4224/source-ad42243d.pdf",
    "files": [
     "meta.json",
@@ -5866,6 +6254,7 @@
     "Dr. Marta E. Wosińska, Senior Fellow – Economic Studies, Center on Health Policy at Brookings"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -5908,6 +6297,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-uas-first-conditional-approvals-7ef9ff/source-7ef9ff92.pdf",
    "files": [
     "meta.json",
@@ -5950,6 +6340,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "National Science Foundation",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-demands-the-national-science-foundatio-41e892/source-41e892fb.pdf",
    "files": [
     "meta.json",
@@ -5993,6 +6384,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Administration Officials",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-khanna-call-for-action-against-futurew-280af8/source-280af81a.pdf",
    "files": [
     "meta.json",
@@ -6037,6 +6429,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury Secretary Scott Bessent",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-moolenaar-expanding-chinese-investment-in-u-s-wo-9bc4e1/source-9bc4e1dc.pdf",
    "files": [
     "meta.json",
@@ -6080,6 +6473,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of State Marco Rubio",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-chairmen-moolenaar-mast-walberg-ask-rubio-to-act-9178f6/source-9178f6f2.pdf",
    "files": [
     "meta.json",
@@ -6123,6 +6517,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-pulling-latin-america-into-china-s-orbit-fc0c79/source-fc0c792f.pdf",
    "files": [
     "meta.json",
@@ -6166,6 +6561,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury Secretary Scott Bessent. “However",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-leads-effort-urging-treasury-to-block-cabf3f/source-cabf3f77.pdf",
    "files": [
     "meta.json",
@@ -6209,6 +6605,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "NASA Administrator Jared Isaacman, FBI Director Kash Patel alerting them to CCP-linked research funded by American taxpayers. \"We write to you",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-chairman-moolenaar-chairman-grassley-alert-nasa-8870c1/source-8870c110.pdf",
    "files": [
     "meta.json",
@@ -6252,6 +6649,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-05-fcc-proposes-nearly-200-000-fine-against-covered-eb2e60/source-34b60330.pdf",
    "files": [
     "meta.json",
@@ -6300,6 +6698,7 @@
     "Dr. Mira Rapp-Hooper, Visiting Senior Fellow, Brookings Institution"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -6342,6 +6741,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of State Marco Rubio, Secretary of Commerce Howard Lutnick",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -6385,11 +6785,75 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {
+    "case": "1:26-cv-00369-AHA",
+    "document": "1",
+    "filed": "2026-02-09",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 14
+     },
+     "2": {
+      "page": 2,
+      "of": 14
+     },
+     "3": {
+      "page": 3,
+      "of": 14
+     },
+     "4": {
+      "page": 4,
+      "of": 14
+     },
+     "5": {
+      "page": 5,
+      "of": 14
+     },
+     "6": {
+      "page": 6,
+      "of": 14
+     },
+     "7": {
+      "page": 7,
+      "of": 14
+     },
+     "8": {
+      "page": 8,
+      "of": 14
+     },
+     "9": {
+      "page": 9,
+      "of": 14
+     },
+     "10": {
+      "page": 10,
+      "of": 14
+     },
+     "11": {
+      "page": 11,
+      "of": 14
+     },
+     "12": {
+      "page": 12,
+      "of": 14
+     },
+     "13": {
+      "page": 13,
+      "of": 14
+     },
+     "14": {
+      "page": 14,
+      "of": 14
+     }
+    }
+   },
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-united-states-v-suirui-group-co-ltd-complaint-25660c/source-25b6b24b.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -6428,6 +6892,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury Department",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-the-treasury-department-on-chinese-con-175f45/source-175f45f1.pdf",
    "files": [
     "meta.json",
@@ -6489,6 +6954,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-05-review-of-foreign-ownership-policies-for-broadca-639dcf/source-020596ca.pdf",
    "files": [
     "meta.json",
@@ -6552,6 +7018,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-12-fcc-26-2a1-039e89/source-039e89d8.pdf",
    "files": [
     "meta.json",
@@ -6594,6 +7061,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-oet-class-i-permissive-change-waiver-65da39/source-65da39bb.pdf",
    "files": [
     "meta.json",
@@ -6636,6 +7104,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "National Science Foundation",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-the-national-science-foundation-on-chi-bc1075/source-bc107565.pdf",
    "files": [
     "meta.json",
@@ -6679,6 +7148,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Department of Commerce",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-the-department-of-commerce-on-dram-sho-426884/source-426884ab.pdf",
    "files": [
     "meta.json",
@@ -6722,6 +7192,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-china-s-global-fishing-offensive-dd1be5/source-dd1be512.pdf",
    "files": [
     "meta.json",
@@ -6769,6 +7240,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-second-uas-covered-list-blue-uas-513807/source-51380737.pdf",
    "files": [
     "meta.json",
@@ -6811,6 +7283,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-acquisition-of-certain-asset-54282e/source-eb09e23a.pdf",
    "files": [
     "meta.json",
@@ -6868,6 +7341,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-first-uas-covered-list-6e4dab/source-6e4dab15.pdf",
    "files": [
     "meta.json",
@@ -6910,6 +7384,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-ten-more-for-taiwan-771c2b/source-771c2bc6.pdf",
    "files": [
     "meta.json",
@@ -6960,6 +7435,7 @@
     "Mr. Peter Ludwig, Co-Founder and Chief Technology Officer, Applied Intuition"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -7002,6 +7478,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-05-protecting-the-nation-s-communications-systems-f-242969/source-e37c670d.pdf",
    "files": [
     "meta.json",
@@ -7046,6 +7523,7 @@
    "hearing_date": "2025-11-19",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -7089,6 +7567,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-starfish-infrastructure-inc-letter-of-agreement-dee70b/source-dee70ba8.pdf",
    "files": [
     "meta.json",
@@ -7131,6 +7610,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-predatory-pricing-how-the-chinese-communist-part-7fa05f/source-7fa05f57.pdf",
    "files": [
     "meta.json",
@@ -7174,6 +7654,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Columbia University",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-columbia-university-regarding-chinese-6ad9ea/source-6ad9eabb.pdf",
    "files": [
     "meta.json",
@@ -7217,6 +7698,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Department of Commerce",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-the-department-of-commerce-requesting-178786/source-178786f4.pdf",
    "files": [
     "meta.json",
@@ -7260,6 +7742,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-lawmakers-urge-solicitor-general-to-oppose-supre-8fcce9/source-8fcce96e.pdf",
    "files": [
     "meta.json",
@@ -7346,6 +7829,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-ea-security-2nd-ro-bd58d8/source-bd58d880.pdf",
    "files": [
     "meta.json",
@@ -7390,6 +7874,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Jimmy Lai",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-jimmy-lai-on-the-ccps-persecution-of-f-65bfc9/source-65bfc968.pdf",
    "files": [
     "meta.json",
@@ -7437,6 +7922,69 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {
+    "case": "3:24-cv-05417-WHA",
+    "document": "437",
+    "filed": "2025-10-17",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 14
+     },
+     "2": {
+      "page": 2,
+      "of": 14
+     },
+     "3": {
+      "page": 3,
+      "of": 14
+     },
+     "4": {
+      "page": 4,
+      "of": 14
+     },
+     "5": {
+      "page": 5,
+      "of": 14
+     },
+     "6": {
+      "page": 6,
+      "of": 14
+     },
+     "7": {
+      "page": 7,
+      "of": 14
+     },
+     "8": {
+      "page": 8,
+      "of": 14
+     },
+     "9": {
+      "page": 9,
+      "of": 14
+     },
+     "10": {
+      "page": 10,
+      "of": 14
+     },
+     "11": {
+      "page": 11,
+      "of": 14
+     },
+     "12": {
+      "page": 12,
+      "of": 14
+     },
+     "13": {
+      "page": 13,
+      "of": 14
+     },
+     "14": {
+      "page": 14,
+      "of": 14
+     }
+    }
+   },
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-27-0-44ab50/source-44ab5079.pdf",
    "files": [
     "meta.json",
@@ -7491,6 +8039,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-hk-telecom-order-to-show-cause-214-07cd87/source-07cd8741.pdf",
    "files": [
     "meta.json",
@@ -7546,6 +8095,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-covered-list-natsec-advisory-subs-affil-0d6727/source-0d67271c.pdf",
    "files": [
     "meta.json",
@@ -7588,6 +8138,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-selling-the-forges-of-the-future-6b4154/source-6b415400.pdf",
    "files": [
     "meta.json",
@@ -7631,6 +8182,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Mayor Cherelle Parker",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-mayor-cherelle-parker-urging-cancellat-42a20f/source-42a20f1b.pdf",
    "files": [
     "meta.json",
@@ -7674,6 +8226,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-executive-order-14352-saving-tiktok-while-protec-a604d9/source-cf8d0280.pdf",
    "files": [
     "meta.json",
@@ -7716,6 +8269,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "PayPal",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-paypal-seeking-assurance-of-aml-compli-fd42eb/source-fd42eb89.pdf",
    "files": [
     "meta.json",
@@ -7759,6 +8313,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-from-ph-d-to-pla-2568f2/source-2568f245.pdf",
    "files": [
     "meta.json",
@@ -7803,6 +8358,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "President",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-the-president-urging-alliance-action-i-fe70bf/source-fe70bf71.pdf",
    "files": [
     "meta.json",
@@ -7847,6 +8403,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hawaiki-submarine-cable-usa-llc-letter-of-agreem-56e986/source-56e9861d.pdf",
    "files": [
     "meta.json",
@@ -7889,6 +8446,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Futurewei Technologies, Inc.",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-futurewei-technologies-inc-requesting-b6fadf/source-b6fadf02.pdf",
    "files": [
     "meta.json",
@@ -7933,6 +8491,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-joint-institutes-divided-loyalties-41ff6c/source-41ff6cf7.pdf",
    "files": [
     "meta.json",
@@ -7976,6 +8535,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Homeland Security",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-of-homeland-security-regardi-ec2105/source-ec210590.pdf",
    "files": [
     "meta.json",
@@ -8019,6 +8579,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-fox-in-the-henhouse-8c3136/source-8c313646.pdf",
    "files": [
     "meta.json",
@@ -8062,6 +8623,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "your predecessor for the U.S. to deepen engagement with Somaliland, open a representative office in its capital city of Hargeisa. 3 The current “Do Not Travel” advisory for Somalia poses a",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -8104,6 +8666,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-proposes-new-framework-to-keep-china-d-7f0984/source-7f0984f0.pdf",
    "files": [
     "meta.json",
@@ -8148,6 +8711,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Montgomery County Executive Marc Elrich here., Des Moines Mayor Connie Boesen here.",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-chairman-moolenaar-urges-local-leaders-to-end-ti-e9c6b1/source-e9c6b114.pdf",
    "files": [
     "meta.json",
@@ -8191,6 +8755,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Under Secretary of Commerce for Industry, Security Jeffrey Kessler thanking him for the administration’s efforts to protect American national security from advers",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -8307,6 +8872,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-10-record-8a4ad9/source-7abdfa0e.pdf",
    "files": [
     "meta.json",
@@ -8349,6 +8915,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Harvard University identifying alarming new evidence of Harvard's partnership with a Chinese Communist Party school",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-the-party-school-keeps-it-up-moolenaar-walberg-s-66c4e4/source-66c4e4d7.pdf",
    "files": [
     "meta.json",
@@ -8393,6 +8960,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Google",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-lawmakers-grill-tech-giants-over-chinese-and-rus-181cbb/source-181cbbc3.pdf",
    "files": [
     "meta.json",
@@ -8438,6 +9006,7 @@
    "hearing_date": "2025-07-23",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -8480,6 +9049,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Defense Pete Hegseth",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-strength-through-alliances-moolenaar-krishnamoor-ddaa77/source-ddaa7741.pdf",
    "files": [
     "meta.json",
@@ -8523,11 +9093,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Commerce Secretary Howard Lutnick. He also requested a briefing",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-warns-against-undermining-u-s-ai-advan-1516f7/source-1516f7ea.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -8566,6 +9138,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Minister of Maritime Affairs, Administrator of the Panama Maritime Authority",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-house-china-committee-raises-alarm-over-prc-infl-554924/source-554924dd.pdf",
    "files": [
     "meta.json",
@@ -8609,6 +9182,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "SEC, PCOAB",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-moolenaar-scott-demand-answers-from-sec-and-pcao-be9661/source-be9661a5.pdf",
    "files": [
     "meta.json",
@@ -8653,6 +9227,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-starfish-infrastructure-inc-letter-of-agreement-88216b/source-88216b0e.pdf",
    "files": [
     "meta.json",
@@ -8695,6 +9270,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-asks-fbi-to-stop-certifying-ccp-4a75e7/source-4a75e70b.pdf",
    "files": [
     "meta.json",
@@ -8740,6 +9316,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-starfish-infrastructure-inc-letter-of-agreement-99f87c/source-99f87c95.pdf",
    "files": [
     "meta.json",
@@ -8783,6 +9360,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telroaming-advanced-communication-solution-ltd-l-709760/source-709760d8.pdf",
    "files": [
     "meta.json",
@@ -8826,6 +9404,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-starfish-infrastructure-inc-letter-of-agreement-d71977/source-d7197789.pdf",
    "files": [
     "meta.json",
@@ -8869,6 +9448,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-starfish-infrastructure-inc-letter-of-agreement-937cb2/source-937cb278.pdf",
    "files": [
     "meta.json",
@@ -8911,6 +9491,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of State Marco Rubio",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-urges-rubio-sanction-hong-kong-5f3a58/source-5f3a5831.pdf",
    "files": [
     "meta.json",
@@ -8954,6 +9535,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Google CEO Sundar Pichai commending Google for its ongoing efforts to leverage artificial intelligence",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-lawmakers-raise-concerns-to-google-about-ccp-lin-64e10a/source-64e10acb.pdf",
    "files": [
     "meta.json",
@@ -8997,6 +9579,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Dartmouth College here., Temple University here., University of California, Davis here., Irvine here., Riverside here., University of Notre Dame here., University of Tennessee here.",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-ccp-on-campus-moolenaar-demands-universities-end-44d577/source-44d577fd.pdf",
    "files": [
     "meta.json",
@@ -9041,6 +9624,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-acquisition-of-jupiter-syste-2b4574/source-5b0af0dd.pdf",
    "files": [
     "meta.json",
@@ -9085,6 +9669,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-ses-intelsat-nsa-c840e8/source-c840e8bf.pdf",
    "files": [
     "meta.json",
@@ -9127,6 +9712,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Department of Commerce",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-the-u-s-must-win-the-ai-racemoolenaar-s-framewor-51bd28/source-51bd2861.pdf",
    "files": [
     "meta.json",
@@ -9174,11 +9760,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-27-0-6688b3/source-6688b325.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -9217,6 +9805,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "National Institute of Health, University of Michigan here.",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-securing-american-agriculture-chairmen-moolenaar-c76593/source-c7659357.pdf",
    "files": [
     "meta.json",
@@ -9262,6 +9851,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-ppc-1-limited-letter-of-agreement-team-telecom-d-69a6e0/source-69a6e08b.pdf",
    "files": [
     "meta.json",
@@ -9307,6 +9897,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-27-0-fce58c/source-fce58c30.pdf",
    "files": [
     "meta.json",
@@ -9354,6 +9945,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-uscellular-t-mobile-letter-to-committee-signed-0-d663f1/source-d663f199.pdf",
    "files": [
     "meta.json",
@@ -9396,6 +9988,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-defense-federal-acquisition-regulation-supplemen-c82c85/source-c82c8511.pdf",
    "files": [
     "meta.json",
@@ -9439,6 +10032,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-proposed-acquisition-of-unit-a519b2/source-90dd3c5e.pdf",
    "files": [
     "meta.json",
@@ -9482,6 +10076,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-world-mobile-networks-letter-of-agreement-team-t-ed900b/source-ed900bf6.pdf",
    "files": [
     "meta.json",
@@ -9557,6 +10152,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-bad-labs-1-0-r-o-6990e0/source-6990e085.pdf",
    "files": [
     "meta.json",
@@ -9600,6 +10196,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-12-da-25-418a1-e8cf53/source-e8cf5390.pdf",
    "files": [
     "meta.json",
@@ -9642,6 +10239,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-05-protecting-our-communications-networks-by-promot-f6628c/source-79bd91b8.pdf",
    "files": [
     "meta.json",
@@ -9686,6 +10284,7 @@
    "hearing_date": "2025-05-15",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -9729,6 +10328,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telxius-cable-usa-inc-letter-of-agreement-team-t-4b0f1c/source-4b0f1c1e.pdf",
    "files": [
     "meta.json",
@@ -9772,6 +10372,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-starfish-infrastructure-inc-letter-of-agreement-a05fa1/source-a05fa193.pdf",
    "files": [
     "meta.json",
@@ -9815,6 +10416,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-billyronks-global-llc-letter-of-agreement-team-t-69b87f/source-69b87f0e.pdf",
    "files": [
     "meta.json",
@@ -9858,6 +10460,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-loa-metronet-t-mobile-kkr-tt-24-044-to-048-final-bab18d/source-bab18d40.pdf",
    "files": [
     "meta.json",
@@ -9901,6 +10504,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-latam-telecommunications-l-l-c-letter-of-agreeme-62c39f/source-62c39f6d.pdf",
    "files": [
     "meta.json",
@@ -9943,6 +10547,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Hegseth, Secretary Lutnick, Chairman Carr",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-hegseth-secretary-lutnick-an-6c4497/source-6c4497bd.pdf",
    "files": [
     "meta.json",
@@ -9986,6 +10591,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "SEC (Chairman Atkins)",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-sec-letter-chairman-atkins-8b4924/source-8b492468.pdf",
    "files": [
     "meta.json",
@@ -10030,6 +10636,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Nvidia (Mr. Jensen Huang, CEO)",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -10073,6 +10680,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-starfish-infrastructure-inc-letter-of-agreement-ec71cd/source-ec71cd1d.pdf",
    "files": [
     "meta.json",
@@ -10116,6 +10724,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-pc-landing-corp-letter-of-agreement-team-telecom-f98037/source-f98037b7.pdf",
    "files": [
     "meta.json",
@@ -10158,6 +10767,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-05-review-of-foreign-ownership-policies-for-broadca-31d4dc/source-381f9bf8.pdf",
    "files": [
     "meta.json",
@@ -10201,6 +10811,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-windstream-executed-loa-ed0bfe/source-ed0bfe84.pdf",
    "files": [
     "meta.json",
@@ -10243,6 +10854,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Jamie Dimon",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-jamie-dimon-ceo-of-jpmorgan-chase-co-ca287a/source-ca287acf.pdf",
    "files": [
     "meta.json",
@@ -10287,6 +10899,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Brian Moynihan",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-brian-moynihan-ceo-bank-of-america-a22bda/source-a22bda4f.pdf",
    "files": [
     "meta.json",
@@ -10331,6 +10944,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-deepseek-unmasked-exposing-the-ccp-s-latest-tool-c9724e/source-c9724ea1.pdf",
    "files": [
     "meta.json",
@@ -10376,6 +10990,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-trans-americas-fiber-us-llc-letter-of-agreement-d31534/source-d315342b.pdf",
    "files": [
     "meta.json",
@@ -10418,6 +11033,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Farnam Jahanian",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-farnam-jahanian-president-of-carnegie-6a9409/source-6a9409fb.pdf",
    "files": [
     "meta.json",
@@ -10462,6 +11078,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Dr. Timothy K. Killeen",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-dr-timothy-k-killeen-president-of-univ-5753b4/source-5753b46b.pdf",
    "files": [
     "meta.json",
@@ -10506,6 +11123,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Dr. Mung Chiang",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-dr-mung-chiang-president-of-purdue-uni-aa5fc8/source-aa5fc845.pdf",
    "files": [
     "meta.json",
@@ -10550,6 +11168,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Dr. Jonathan Levin",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-dr-jonathan-levin-president-of-stanfor-461e37/source-461e3771.pdf",
    "files": [
     "meta.json",
@@ -10594,6 +11213,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Dr. Darryll J Pines",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-dr-darryll-j-pines-president-of-the-un-1d81fd/source-1d81fdbc.pdf",
    "files": [
     "meta.json",
@@ -10638,6 +11258,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Dr. Carol Folt",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-dr-carol-folt-president-of-usc-on-tran-561763/source-5617630b.pdf",
    "files": [
     "meta.json",
@@ -10682,6 +11303,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Lutnick",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -10730,6 +11352,7 @@
     "Ms. Laura Galante, Former Director of the Cyber Threat Intelligence Integration Center, Office of the Director of National Intelligence"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -10772,6 +11395,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "UK Ambassador",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -10814,6 +11438,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Environmental Protection Agency",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -10856,6 +11481,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Department of Transportation",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -10898,6 +11524,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Department of Homeland Security",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -10940,6 +11567,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Department of Health, Human Services",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -10982,6 +11610,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Department of Education",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -11024,6 +11653,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Department of Defense",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -11066,6 +11696,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Department of Commerce",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -11108,6 +11739,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Department of Agriculture",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -11150,6 +11782,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "National Science Foundation",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -11192,6 +11825,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "House Committee",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -11234,6 +11868,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "NASA",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -11276,6 +11911,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Lord",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-chairmen-moolenaar-and-smith-urge-uk-ambassador-47b5ee/source-47b5ee2d.pdf",
    "files": [
     "meta.json",
@@ -11320,6 +11956,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-loa-lumos-t-mobile-eqt-tt-24-029-to-031-executed-ed23fd/source-ed23fddf.pdf",
    "files": [
     "meta.json",
@@ -11363,6 +12000,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lightstorm-usa-llc-letter-of-agreement-team-tele-5acde6/source-5acde688.pdf",
    "files": [
     "meta.json",
@@ -11406,6 +12044,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lightstorm-international-pte-ltd-letter-of-agree-5f7f34/source-5f7f34c1.pdf",
    "files": [
     "meta.json",
@@ -11452,11 +12091,134 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {
+    "case": "1:20-cv-00613-SB",
+    "document": "770",
+    "filed": "2025-02-11",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 23,
+      "pageid": 211672
+     },
+     "2": {
+      "page": 2,
+      "of": 23,
+      "pageid": 211673
+     },
+     "3": {
+      "page": 3,
+      "of": 23,
+      "pageid": 211674
+     },
+     "4": {
+      "page": 4,
+      "of": 23,
+      "pageid": 211675
+     },
+     "5": {
+      "page": 5,
+      "of": 23,
+      "pageid": 211676
+     },
+     "6": {
+      "page": 6,
+      "of": 23,
+      "pageid": 211677
+     },
+     "7": {
+      "page": 7,
+      "of": 23,
+      "pageid": 211678
+     },
+     "8": {
+      "page": 8,
+      "of": 23,
+      "pageid": 211679
+     },
+     "9": {
+      "page": 9,
+      "of": 23,
+      "pageid": 211680
+     },
+     "10": {
+      "page": 10,
+      "of": 23,
+      "pageid": 211681
+     },
+     "11": {
+      "page": 11,
+      "of": 23,
+      "pageid": 211682
+     },
+     "12": {
+      "page": 12,
+      "of": 23,
+      "pageid": 211683
+     },
+     "13": {
+      "page": 13,
+      "of": 23,
+      "pageid": 211684
+     },
+     "14": {
+      "page": 14,
+      "of": 23,
+      "pageid": 211685
+     },
+     "15": {
+      "page": 15,
+      "of": 23,
+      "pageid": 211686
+     },
+     "16": {
+      "page": 16,
+      "of": 23,
+      "pageid": 211687
+     },
+     "17": {
+      "page": 17,
+      "of": 23,
+      "pageid": 211688
+     },
+     "18": {
+      "page": 18,
+      "of": 23,
+      "pageid": 211689
+     },
+     "19": {
+      "page": 19,
+      "of": 23,
+      "pageid": 211690
+     },
+     "20": {
+      "page": 20,
+      "of": 23,
+      "pageid": 211691
+     },
+     "21": {
+      "page": 21,
+      "of": 23,
+      "pageid": 211692
+     },
+     "22": {
+      "page": 22,
+      "of": 23,
+      "pageid": 211693
+     },
+     "23": {
+      "page": 23,
+      "of": 23,
+      "pageid": 211694
+     }
+    }
+   },
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-27-judge-bibas-sj-order-rejects-fair-use-defense-0e2452/source-0e24523d.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -11495,6 +12257,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "NSA Waltz",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-nsa-waltz-calling-for-tightening-expor-552aca/source-552aca5e.pdf",
    "files": [
     "meta.json",
@@ -11538,6 +12301,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Kennedy Center",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-kennedy-center-about-relationship-with-f1c16f/source-f1c16fd6.pdf",
    "files": [
     "meta.json",
@@ -11582,6 +12346,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-b4ceae/source-b4ceaea4.pdf",
    "files": [
     "meta.json",
@@ -11624,6 +12389,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Coast Guard",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-coast-guard-on-screening-vetting-of-cc-a4380c/source-a4380c3d.pdf",
    "files": [
     "meta.json",
@@ -11667,6 +12433,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Thailand Ambassador",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-thailand-ambassador-urging-no-deportat-ff82e1/source-ff82e1e0.pdf",
    "files": [
     "meta.json",
@@ -11713,6 +12480,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-24-656-ca7d-780f07/source-780f07a1.pdf",
    "files": [
     "meta.json",
@@ -11757,6 +12525,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Raimondo",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-raimondo-recommending-streng-130c39/source-130c39f5.pdf",
    "files": [
     "meta.json",
@@ -11800,6 +12569,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-proposed-acquisition-of-unit-999be9/source-167f13b0.pdf",
    "files": [
     "meta.json",
@@ -11842,6 +12612,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Raimondo",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-raimondo-calling-for-redline-551ede/source-551ede70.pdf",
    "files": [
     "meta.json",
@@ -11889,6 +12660,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-22-70029-2024-12-24-ae52f8/source-ae52f84a.pdf",
    "files": [
     "meta.json",
@@ -11933,6 +12705,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Blinken to Support Internet Freedom in Censored Nations",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-blinken-to-support-internet-40af71/source-40af71d1.pdf",
    "files": [
     "meta.json",
@@ -11976,6 +12749,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "CEOs of TikTok, Apple & Google",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letters-to-ceos-of-tiktok-apple-google-following-c91f5f/source-c91f5f3a.pdf",
    "files": [
     "meta.json",
@@ -12019,6 +12793,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Blinken Condemning STA Extension",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-blinken-condemning-sta-exten-9e5496/source-9e54966f.pdf",
    "files": [
     "meta.json",
@@ -12063,6 +12838,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-cc375d/source-cc375d68.pdf",
    "files": [
     "meta.json",
@@ -12106,6 +12882,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-edge-cable-holdings-usa-llc-letter-of-agreement-a96eb2/source-a96eb21f.pdf",
    "files": [
     "meta.json",
@@ -12148,6 +12925,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Webull CEO",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-webull-ceo-on-company-s-deep-ties-to-t-f11bec/source-f11beca5.pdf",
    "files": [
     "meta.json",
@@ -12196,6 +12974,7 @@
    "hearing_date": "2024-12-05",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-rebuilding-the-arsenal-of-democracy-t-50352d/source-50352d4f.pdf",
    "files": [
     "meta.json",
@@ -12248,6 +13027,7 @@
     "Chris Brose, Chief Strategy Officer, Anduril Industries"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -12290,6 +13070,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Commerce Secretary",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-commerce-secretary-on-dangerous-loopho-1231b7/source-1231b76c.pdf",
    "files": [
     "meta.json",
@@ -12333,6 +13114,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "FCC Chair",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-fcc-chair-on-potential-evasion-of-fcc-23113d/source-23113dd8.pdf",
    "files": [
     "meta.json",
@@ -12378,6 +13160,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-04-record-c897b6/source-4d0e6abe.pdf",
    "files": [
     "meta.json",
@@ -12420,6 +13203,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Blinken",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-blinken-urging-concrete-acti-6a7359/source-6a7359af.pdf",
    "files": [
     "meta.json",
@@ -12463,6 +13247,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Italian Ambassador to Increase Protection for Chinese Dissident Living in Italy",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-italian-ambassador-to-increase-protect-e14fa2/source-e14fa2e2.pdf",
    "files": [
     "meta.json",
@@ -12506,6 +13291,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Semiconductor Equipment Manufacturers",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-semiconductor-equipment-manufacturers-950e87/source-950e8756.pdf",
    "files": [
     "meta.json",
@@ -12549,6 +13335,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Commerce to Address China's Unfair Market Practices",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-of-commerce-to-address-china-cd52cc/source-cd52cc45.pdf",
    "files": [
     "meta.json",
@@ -12592,6 +13379,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "University of Michigan",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-university-of-michigan-exposing-partne-cf16fe/source-cf16fe52.pdf",
    "files": [
     "meta.json",
@@ -12635,6 +13423,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Commerce",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-of-commerce-encouraging-rest-da5ca3/source-da5ca387.pdf",
    "files": [
     "meta.json",
@@ -12678,6 +13467,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-harvard-investigation-documents-f8bd8b/source-f8bd8bdb.pdf",
    "files": [
     "meta.json",
@@ -12722,6 +13512,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Pentagon, State Department",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-pentagon-and-state-department-on-chine-576b3d/source-576b3d3d.pdf",
    "files": [
     "meta.json",
@@ -12765,6 +13556,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Raimondo",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-raimondo-urging-action-again-4484ec/source-4484ec4c.pdf",
    "files": [
     "meta.json",
@@ -12808,6 +13600,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Verizon, AT&T, Lumen Technologies",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-verizon-at-t-and-lumen-technologies-re-400c1f/source-400c1f3c.pdf",
    "files": [
     "meta.json",
@@ -12852,6 +13645,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-signed-loa-cbts-ts-cbts-and-cbts-borrower-tt-24-06a6b1/source-06a6b104.pdf",
    "files": [
     "meta.json",
@@ -12894,6 +13688,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Fairfax County",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-fairfax-county-requesting-they-cease-u-18aef0/source-18aef0e0.pdf",
    "files": [
     "meta.json",
@@ -12937,6 +13732,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Pentagon",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-pentagon-requesting-blacklist-for-chin-8e9a33/source-8e9a334e.pdf",
    "files": [
     "meta.json",
@@ -12980,6 +13776,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-ccp-on-the-quad-how-american-taxpayers-and-unive-6f7989/source-6f79891c.pdf",
    "files": [
     "meta.json",
@@ -13028,6 +13825,7 @@
    "hearing_date": "2024-09-19",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-how-the-ccp-uses-the-law-to-silence-c-a60a1c/source-a60a1c52.pdf",
    "files": [
     "meta.json",
@@ -13080,6 +13878,7 @@
     "Mr. Jamil Jaffer, Founder and Executive Director, National Security Institute"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -13122,6 +13921,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury Secretary Yellen",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-treasury-secretary-yellen-on-adding-u-8cadec/source-8cadec91.pdf",
    "files": [
     "meta.json",
@@ -13165,6 +13965,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-investigation-by-select-committee-on-the-ccp-hou-8be0f1/source-8be0f124.pdf",
    "files": [
     "meta.json",
@@ -13208,6 +14009,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "U.S. Auto Part Firms",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-u-s-auto-part-firms-warning-against-im-f92959/source-f9295991.pdf",
    "files": [
     "meta.json",
@@ -13256,6 +14058,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-prohibiting-ea-for-kaspersky-643a01/source-643a0150.pdf",
    "files": [
     "meta.json",
@@ -13298,6 +14101,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "DoD",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -13340,6 +14144,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Commerce Department, Anzu Robotics",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-commerce-department-and-anzu-robotics-62ed1e/source-62ed1e85.pdf",
    "files": [
     "meta.json",
@@ -13383,6 +14188,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-asking-the-fda-to-investigate-evidence-of-579fed/source-579fed3d.pdf",
    "files": [
     "meta.json",
@@ -13426,6 +14232,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Commerce",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-commerce-on-call-for-investigation-int-884bbd/source-884bbd22.pdf",
    "files": [
     "meta.json",
@@ -13470,6 +14277,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-searchlight-wcm-holdco-llc-letter-of-agreement-t-07a475/source-07a475d2.pdf",
    "files": [
     "meta.json",
@@ -13517,6 +14325,7 @@
    "hearing_date": "2024-07-23",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-the-great-firewall-and-the-ccps-expor-1c3802/source-1c380204.pdf",
    "files": [
     "meta.json",
@@ -13571,6 +14380,7 @@
     "Mr. Xiao Qiang, Founder and Editor-in-Chief, China Digital Times"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -13618,6 +14428,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-covered-list-kaspersky-icts-hardware-61b775/source-61b77510.pdf",
    "files": [
     "meta.json",
@@ -13660,6 +14471,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Blinken, Yellen to Sanction Hong Kong Officials for Human Rights Abuses",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-blinken-yellen-to-sanction-hong-kong-o-cf000d/source-cf000db2.pdf",
    "files": [
     "meta.json",
@@ -13703,6 +14515,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "NSA Sullivan",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-nsa-sullivan-requesting-assessment-of-c71bd5/source-c71bd5fd.pdf",
    "files": [
     "meta.json",
@@ -13746,6 +14559,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "NSA",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-nsa-on-microsoft-s-billion-dollar-part-bdf490/source-bdf490ce.pdf",
    "files": [
     "meta.json",
@@ -13789,6 +14603,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Harvard",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-harvard-on-possible-transnational-repr-030204/source-03020498.pdf",
    "files": [
     "meta.json",
@@ -13838,6 +14653,7 @@
    "hearing_date": "2024-06-26",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-from-high-tech-to-heavy-steel-combatt-663dc4/source-663dc4ce.pdf",
    "files": [
     "meta.json",
@@ -13890,6 +14706,7 @@
     "Mr. Adam Bry, Founder and Chief Executive Officer, Skydio"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -13932,6 +14749,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Commerce",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-commerce-on-regulation-of-foreign-adve-d79d3b/source-d79d3b3f.pdf",
    "files": [
     "meta.json",
@@ -13975,6 +14793,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Commerce",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -14017,6 +14836,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Department of Homeland Security",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letters-to-department-of-homeland-security-revea-320923/source-3209230b.pdf",
    "files": [
     "meta.json",
@@ -14060,6 +14880,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "MSCI",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -14102,6 +14923,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury to Investigate Six Chinese Companies, Funded by U.S. Investment, for",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-treasury-to-investigate-six-chinese-co-4454ad/source-4454adee.pdf",
    "files": [
     "meta.json",
@@ -14145,6 +14967,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "FBI & DNI",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-fbi-dni-requesting-dni-briefing-on-chi-dbc072/source-dbc0723a.pdf",
    "files": [
     "meta.json",
@@ -14188,6 +15011,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-04-record-729f65/source-6501aba0.pdf",
    "files": [
     "meta.json",
@@ -14230,6 +15054,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "DOJ",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -14272,6 +15097,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "DOJ & IOC",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-doj-ioc-requesting-chinese-doping-inve-722595/source-7225950c.pdf",
    "files": [
     "meta.json",
@@ -14320,6 +15146,7 @@
    "hearing_date": "2024-05-16",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-all-roads-lead-to-beijing-the-ccp-s-g-4be9eb/source-4be9eb4d.pdf",
    "files": [
     "meta.json",
@@ -14372,6 +15199,7 @@
     "Mr. David Trulio, President & Chief Executive Officer, Ronald Reagan Presidential Foundation and Institute"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -14414,6 +15242,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Mayor Bowser to Establish Sister City Relationship with Taipei",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-mayor-bowser-to-establish-sister-city-36e229/source-36e22995.pdf",
    "files": [
     "meta.json",
@@ -14457,6 +15286,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-acquisition-of-certain-real-d9f07f/source-2cdd1532.pdf",
    "files": [
     "meta.json",
@@ -14500,6 +15330,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-truphone-inc-tp-global-signed-loa-tt-23-045-to-0-050fc8/source-050fc893.pdf",
    "files": [
     "meta.json",
@@ -14542,6 +15373,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Georgia Tech",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-georgia-tech-on-partnership-with-black-269a3c/source-269a3c7c.pdf",
    "files": [
     "meta.json",
@@ -14585,6 +15417,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "FTC Chairwoman Kahn",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-calling-on-ftc-for-inquiry-into-whether-tiktok-b-02eed7/source-02eed761.pdf",
    "files": [
     "meta.json",
@@ -14629,6 +15462,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-element8-atlink-signed-loa-tt-23-039-to-040-5-2-58a8e1/source-58a8e1ff.pdf",
    "files": [
     "meta.json",
@@ -14671,6 +15505,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-investigative-report-american-financial-institut-dadaa8/source-dadaa832.pdf",
    "files": [
     "meta.json",
@@ -14714,6 +15549,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "State Dept.",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-state-dept-on-chinese-forced-labor-adc837/source-adc837b1.pdf",
    "files": [
     "meta.json",
@@ -14762,6 +15598,7 @@
    "hearing_date": "2024-04-16",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-the-ccps-role-in-the-fentanyl-crisis-080992/source-0809920c.pdf",
    "files": [
     "meta.json",
@@ -14814,6 +15651,7 @@
     "The Honorable William P. Barr, 77th and 85th United States Attorney General"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -14856,6 +15694,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-select-committee-investigates-the-ccp-s-role-in-2ed729/source-2ed72949.pdf",
    "files": [
     "meta.json",
@@ -14899,6 +15738,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Blinken, Buttigieg to Proceed with Caution",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-blinken-buttigieg-to-proceed-with-caut-2fd261/source-2fd2617f.pdf",
    "files": [
     "meta.json",
@@ -14954,11 +15794,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-23-1032-2024-04-02-b1aef1/source-b1aef110.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -14997,6 +15839,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "DoD",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-dod-on-hidden-bgi-subsidiary-innomics-69eabc/source-69eabc83.pdf",
    "files": [
     "meta.json",
@@ -15041,6 +15884,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-alleswolke-wireless-llc-letter-of-agreement-team-ebef73/source-ebef73ed.pdf",
    "files": [
     "meta.json",
@@ -15083,6 +15927,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Department of Homeland Security Secretary",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15125,6 +15970,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "FCC",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15167,6 +16013,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "DHS",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15214,6 +16061,7 @@
    "hearing_date": "2024-03-07",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-growing-stakes-the-bioeconomy-and-ame-865c86/source-865c8666.pdf",
    "files": [
     "meta.json",
@@ -15266,6 +16114,7 @@
     "Dr. Jason Kelly, CEO, Ginkgo Bioworks"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15308,6 +16157,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "DOJ",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-doj-on-u-s-trade-group-bio-lobbying-on-aaaf5c/source-aaaf5cae.pdf",
    "files": [
     "meta.json",
@@ -15351,6 +16201,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Volkswagen",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15393,6 +16244,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15435,6 +16287,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Admin to Investigate Chinese Biotech Company, WuXi AppTec",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-admin-to-investigate-chinese-biotech-c-821994/source-821994a4.pdf",
    "files": [
     "meta.json",
@@ -15478,6 +16331,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-committee-report-american-vc-firms-investing-bil-e0ce31/source-e0ce3108.pdf",
    "files": [
     "meta.json",
@@ -15521,6 +16375,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-seeking-urgent-action-to-ensure-military-59a629/source-59a62943.pdf",
    "files": [
     "meta.json",
@@ -15564,6 +16419,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Federal Maritime Commission to Establish Fair Competition in Global Shipping Markets",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15611,6 +16467,7 @@
    "hearing_date": "2024-01-31",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-the-ccp-cyber-threat-to-the-american-631f4e/source-631f4ed7.pdf",
    "files": [
     "meta.json",
@@ -15663,6 +16520,7 @@
     "General Paul Nakasone, Commander, United States Cyber Command"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15710,6 +16568,7 @@
    "hearing_date": "2024-01-30",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-authoritarian-alignment-the-ccp-s-sup-dba6dc/source-dba6dc22.pdf",
    "files": [
     "meta.json",
@@ -15762,6 +16621,7 @@
     "The Hon. Michael R. Pompeo, 70th U.S. Secretary of State"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15804,6 +16664,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Commerce Secretary Gina Raimondo HERE",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-on-fords-plan-to-use-chinese-technology-a-17ed19/source-17ed19c4.pdf",
    "files": [
     "meta.json",
@@ -15847,6 +16708,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Mayorkas",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15889,6 +16751,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Swiss Company with",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -15931,6 +16794,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Navy Secretary",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-navy-secretary-on-fuel-storage-in-the-ccebde/source-ccebde08.pdf",
    "files": [
     "meta.json",
@@ -15974,6 +16838,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "UCLA, NSF, DoD",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -16016,6 +16881,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Raimondo",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-raimondo-on-ai-firm-ties-to-d0cc51/source-d0cc51de.pdf",
    "files": [
     "meta.json",
@@ -16059,6 +16925,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Raimondo",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-raimondo-on-foundational-sem-82a319/source-82a3190a.pdf",
    "files": [
     "meta.json",
@@ -16102,6 +16969,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Treasury, Defense Secretaries",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-treasury-and-defense-secretaries-on-ch-0ad9b6/source-0ad9b6d6.pdf",
    "files": [
     "meta.json",
@@ -16145,6 +17013,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Blinken",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-blinken-calling-for-sanction-792d52/source-792d5235.pdf",
    "files": [
     "meta.json",
@@ -16188,6 +17057,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Chairman of China Economic, Security Review Commission",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-chairman-of-china-economic-and-securit-3f9543/source-3f954396.pdf",
    "files": [
     "meta.json",
@@ -16231,6 +17101,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-calling-on-the-pentagon-to-think-outside-b0ac21/source-b0ac2129.pdf",
    "files": [
     "meta.json",
@@ -16275,6 +17146,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-mashell-telecom-inc-d-b-a-rainier-connect-letter-8b839c/source-8b839c0e.pdf",
    "files": [
     "meta.json",
@@ -16322,6 +17194,7 @@
    "hearing_date": "2023-12-13",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-ccp-transnational-repression-the-part-cb0ea8/source-cb0ea879.pdf",
    "files": [
     "meta.json",
@@ -16374,6 +17247,7 @@
     "Ms. Anna Kwok, Executive Director, Hong Kong Democracy Council"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -16416,6 +17290,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "FBI",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-fbi-requesting-briefing-on-tiktok-byte-557e9d/source-557e9d77.pdf",
    "files": [
     "meta.json",
@@ -16459,6 +17334,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "President of the University of Montana",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-on-chinese-influence-at-university-of-mon-71d638/source-71d63875.pdf",
    "files": [
     "meta.json",
@@ -16507,6 +17383,7 @@
    "hearing_date": "2023-11-30",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-discourse-power-the-ccp-s-strategy-to-ceb651/source-ceb651fe.pdf",
    "files": [
     "meta.json",
@@ -16550,6 +17427,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Defense Secretary Lloyd Austin",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-gallagher-krishnamoorthi-stefanik-urge-biden-adm-9f5121/source-9f51218f.pdf",
    "files": [
     "meta.json",
@@ -16602,6 +17480,7 @@
     "Mr. John Garnaut, Senior Fellow, Australian Strategic Policy Institute"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -16644,6 +17523,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Armed Services",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-armed-services-calling-for-investment-9dbebc/source-9dbebcbb.pdf",
    "files": [
     "meta.json",
@@ -16687,6 +17567,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretaries Gina Raimondo",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-gallagher-krishnamoorthi-colleagues-request-inve-50afd0/source-50afd0eb.pdf",
    "files": [
     "meta.json",
@@ -16730,6 +17611,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Congressional Leadership",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-congressional-leadership-seeking-suppo-864840/source-86484035.pdf",
    "files": [
     "meta.json",
@@ -16773,6 +17655,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Tim Cook",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -16815,6 +17698,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-investigation-into-the-reedley-biolab-report-a4cc13/source-a4cc13e5.pdf",
    "files": [
     "meta.json",
@@ -16858,6 +17742,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Mr. Orlins here",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-on-american-business-executives-dinner-wi-9f1986/source-9f19867f.pdf",
    "files": [
     "meta.json",
@@ -16901,6 +17786,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Army Secretary",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-army-secretary-on-defense-of-guam-from-fa689d/source-fa689d85.pdf",
    "files": [
     "meta.json",
@@ -16945,6 +17831,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
@@ -16986,6 +17873,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary McDonough",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -17028,6 +17916,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "President Biden",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-president-biden-on-demands-for-xi-jinp-0ea317/source-0ea317a5.pdf",
    "files": [
     "meta.json",
@@ -17072,6 +17961,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Ambassador Tai",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-ambassador-tai-on-surge-of-prc-automob-7e9418/source-7e9418ec.pdf",
    "files": [
     "meta.json",
@@ -17115,6 +18005,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Blinken",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-blinken-on-invite-to-sanctio-b749bf/source-b749bf47.pdf",
    "files": [
     "meta.json",
@@ -17158,6 +18049,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Raimondo",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-raimondo-on-safeguarding-ame-1a340e/source-1a340e91.pdf",
    "files": [
     "meta.json",
@@ -17201,6 +18093,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Yellen",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-yellen-calling-for-call-for-0c7a60/source-0c7a6090.pdf",
    "files": [
     "meta.json",
@@ -17244,6 +18137,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Navy Secretary",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-letter-to-navy-secretary-calling-to-speed-up-pro-596cc5/source-596cc509.pdf",
    "files": [
     "meta.json",
@@ -17288,6 +18182,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-seren-juno-network-america-inc-letter-of-agreeme-4b8d4f/source-4b8d4ff4.pdf",
    "files": [
     "meta.json",
@@ -17330,6 +18225,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Sequoia Capital",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-sequoia-capital-on-its-prc-high-tech-i-4f3099/source-4f309996.pdf",
    "files": [
     "meta.json",
@@ -17373,6 +18269,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "NOAA",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-noaa-on-illegal-chinese-fishing-d3cdce/source-d3cdce9d.pdf",
    "files": [
     "meta.json",
@@ -17417,6 +18314,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-panther-parent-inc-letter-of-agreement-team-tele-1bc68d/source-1bc68d39.pdf",
    "files": [
     "meta.json",
@@ -17459,6 +18357,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Navy Exchange",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -17502,6 +18401,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-tt-22-062-064-millennium-telcom-letter-of-agreem-105394/source-105394d3.pdf",
    "files": [
     "meta.json",
@@ -17544,6 +18444,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Ford",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -17586,6 +18487,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Austin, Director Wray",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-austin-and-director-wray-on-ac6151/source-ac615148.pdf",
    "files": [
     "meta.json",
@@ -17629,6 +18531,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretaries Blinken, Myorkas",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretaries-blinken-and-myorkas-on-san-a1043f/source-a1043f48.pdf",
    "files": [
     "meta.json",
@@ -17672,6 +18575,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Yellen",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -17719,6 +18623,7 @@
    "hearing_date": "2023-09-12",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-systemic-risk-the-chinese-communist-p-f85116/source-f85116fc.pdf",
    "files": [
     "meta.json",
@@ -17771,6 +18676,7 @@
     "The Honorable Jay Clayton, Former Chairman, Securities and Exchange Commission"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -17814,6 +18720,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-lightspeed-networks-inc-letter-of-agreement-team-2f30c6/source-2f30c6f4.pdf",
    "files": [
     "meta.json",
@@ -17857,6 +18764,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-camelot-landing-llc-letter-of-agreement-team-tel-129a3c/source-129a3c1f.pdf",
    "files": [
     "meta.json",
@@ -17900,6 +18808,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-mashell-execution-copy-ad6a53/source-ad6a53fe.pdf",
    "files": [
     "meta.json",
@@ -17942,6 +18851,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Raimondo",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-raimondo-on-chinese-working-e11f81/source-e11f81b2.pdf",
    "files": [
     "meta.json",
@@ -17992,11 +18902,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-22-1054-2023-08-15-0e3cfe/source-0e3cfea0.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -18035,6 +18947,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "FCC Chair",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-fcc-chair-on-chinese-internet-connecti-1f7b05/source-1f7b05c8.pdf",
    "files": [
     "meta.json",
@@ -18078,6 +18991,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "President Biden",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -18120,6 +19034,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "MSCI, BlackRock",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letters-to-msci-and-blackrock-on-investments-fue-6ea94b/source-6ea94b95.pdf",
    "files": [
     "meta.json",
@@ -18163,6 +19078,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Raimondo",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -18210,6 +19126,7 @@
    "hearing_date": "2023-07-26",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-commanding-heights-ensuring-u-s-leade-c218f9/source-c218f981.pdf",
    "files": [
     "meta.json",
@@ -18262,6 +19179,7 @@
     "Mr. Josh Wolfe, Co-Founder and Managing Partner, Lux Capital"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -18305,6 +19223,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-meriplex-mitigation-agreement-executed-02e970/source-02e97080.pdf",
    "files": [
     "meta.json",
@@ -18348,6 +19267,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-07-24-23-oneweb-eutelsat-loa-tt-22-049-to-061-si-f766e1/source-f766e113.pdf",
    "files": [
     "meta.json",
@@ -18390,6 +19310,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Ford",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -18437,6 +19358,7 @@
    "hearing_date": "2023-07-20",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-the-biden-administration-s-prc-strate-34fb06/source-34fb0659.pdf",
    "files": [
     "meta.json",
@@ -18489,6 +19411,7 @@
     "The Honorable Daniel J. Kritenbrink, Assistant Secretary of State for East Asian and Pacific Affairs"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -18531,6 +19454,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Venture Capital Firms",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letters-to-venture-capital-firms-on-funding-prob-e909f3/source-e909f3f2.pdf",
    "files": [
     "meta.json",
@@ -18574,6 +19498,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "UC Berkeley",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-uc-berkeley-on-joint-institute-linked-91961e/source-91961eaf.pdf",
    "files": [
     "meta.json",
@@ -18623,6 +19548,7 @@
    "hearing_date": "2023-07-13",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-risky-business-growing-peril-for-amer-f6fe6a/source-f6fe6ad6.pdf",
    "files": [
     "meta.json",
@@ -18675,6 +19601,7 @@
     "Ms. Piper Lounsbury, Chief Research and Development Officer, Strategy Risks"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -18717,6 +19644,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "HSBC Bank with UK MP's",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-hsbc-bank-with-uk-mp-s-on-hong-kong-pe-04b774/source-04b774cf.pdf",
    "files": [
     "meta.json",
@@ -18760,6 +19688,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Postmaster General",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-postmaster-general-on-de-minimis-exemp-0ac3bc/source-0ac3bc15.pdf",
    "files": [
     "meta.json",
@@ -18803,6 +19732,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Blinken",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-blinken-on-science-and-techn-4dac9d/source-4dac9d04.pdf",
    "files": [
     "meta.json",
@@ -18846,6 +19776,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Commerce",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -18888,6 +19819,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-fast-fashion-and-the-uyghur-genocide-interim-fin-b21fcb/source-b21fcb40.pdf",
    "files": [
     "meta.json",
@@ -18931,6 +19863,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "DNI & Commerce Department",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-dni-commerce-department-on-chinese-spy-ed3911/source-ed3911f3.pdf",
    "files": [
     "meta.json",
@@ -18974,6 +19907,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Department of Justice",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-department-of-justice-on-small-busines-46b6b9/source-46b6b99b.pdf",
    "files": [
     "meta.json",
@@ -19017,6 +19951,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Commerce to Take Action",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-of-commerce-to-take-action-f-7d0897/source-7d0897d6.pdf",
    "files": [
     "meta.json",
@@ -19060,6 +19995,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary of Defense",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -19107,6 +20043,7 @@
    "hearing_date": "2023-05-17",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-leveling-the-playing-field-how-to-cou-010cda/source-010cdaf6.pdf",
    "files": [
     "meta.json",
@@ -19159,6 +20096,7 @@
     "The Honorable Robert Lighthizer, Former United States Trade Representative"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -19201,6 +20139,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "TikTok CEO Shou Chew",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-tiktok-ceo-shou-chew-on-censorship-a6c440/source-a6c440db.pdf",
    "files": [
     "meta.json",
@@ -19244,6 +20183,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "DHS Secretary Mayorkas",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-dhs-secretary-mayorkas-after-failure-t-fa15f8/source-fa15f814.pdf",
    "files": [
     "meta.json",
@@ -19287,6 +20227,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Nike, Adidas, Shein, Temu",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letters-to-nike-adidas-shein-and-temu-on-uyghur-e11a27/source-e11a271e.pdf",
    "files": [
     "meta.json",
@@ -19330,6 +20271,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "FBI Director Wray",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-fbi-director-wray-on-ccp-transnational-6b2ae5/source-6b2ae52f.pdf",
    "files": [
     "meta.json",
@@ -19373,6 +20315,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-on-inspur-808d25/source-808d25a7.pdf",
    "files": [
     "meta.json",
@@ -19421,6 +20364,7 @@
    "hearing_date": "2023-03-23",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-transcript-the-chinese-communist-party-s-ongoing-82283a/source-82283ad4.pdf",
    "files": [
     "meta.json",
@@ -19473,6 +20417,7 @@
     "Ms. Gulbahar Haitiwaji, Concentration Camp Survivor and Author, How I Survived a Chinese “Reeducation” Camp: A Uyghur Woman’s Story."
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -19520,6 +20465,7 @@
    "hearing_date": "2023-02-28",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-transcript-the-chinese-communist-partys-threat-t-139798/source-139798ea.pdf",
    "files": [
     "meta.json",
@@ -19575,6 +20521,7 @@
     "Mr. Scott Paul, President, Alliance for American Manufacturing"
    ],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md",
@@ -19617,6 +20564,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Blinken",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-12-letter-to-secretary-blinken-on-political-persecu-0f03d7/source-0f03d73d.pdf",
    "files": [
     "meta.json",
@@ -19660,6 +20608,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "FBI Director Wray",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-letter-to-fbi-director-wray-on-ccp-police-statio-22c0a8/source-22c0a891.pdf",
    "files": [
     "meta.json",
@@ -19703,6 +20652,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "Secretary Yellen",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-letter-to-secretary-yellen-about-prc-spy-balloon-4886e7/source-4886e753.pdf",
    "files": [
     "meta.json",
@@ -19746,6 +20696,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "American Chamber of Commerce in Hong Kong",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-11-14-letter-to-american-chamber-of-commerce-in-hong-k-20548d/source-20548da1.pdf",
    "files": [
     "meta.json",
@@ -19790,6 +20741,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-windstream-holdings-ii-llc-letter-of-agreement-t-e096a7/source-e096a732.pdf",
    "files": [
     "meta.json",
@@ -19833,6 +20785,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-at-t-corp-letter-of-agreement-team-telecom-docke-b2d14b/source-b2d14b20.pdf",
    "files": [
     "meta.json",
@@ -19883,11 +20836,13 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-21-1233-2023-01-12-b86acd/source-b86acd4f.pdf",
    "files": [
     "meta.json",
     "summary.md",
-    "text.json"
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -19927,6 +20882,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telxius-cable-puerto-rico-inc-letter-of-agreemen-89404f/source-89404f8c.pdf",
    "files": [
     "meta.json",
@@ -19970,6 +20926,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telxius-cable-puerto-rico-inc-letter-of-agreemen-801826/source-8018263f.pdf",
    "files": [
     "meta.json",
@@ -20013,6 +20970,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-fusion-connect-inc-et-al-signed-loa-tt-22-018-to-e4ac31/source-e4ac31bc.pdf",
    "files": [
     "meta.json",
@@ -20056,6 +21014,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-3873f5/source-3873f5d7.pdf",
    "files": [
     "meta.json",
@@ -20099,6 +21058,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-doj-sbs-loa-11-28-22-1-ec38fd/source-ec38fdbc.pdf",
    "files": [
     "meta.json",
@@ -20141,6 +21101,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-28-fcc-22-84a1-rcd-ea-security-1-0-3e204e/source-3e204ef8.pdf",
    "files": [
     "meta.json",
@@ -20184,6 +21145,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-09-record-b7d5e8/source-3e204ef8.pdf",
    "files": [
     "meta.json",
@@ -20229,6 +21191,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-phonebox-network-ltd-letter-of-agreement-team-te-832838/source-8328388d.pdf",
    "files": [
     "meta.json",
@@ -20272,6 +21235,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-everfast-fiber-networks-signed-loa-tt-22-022-to-a1926b/source-a1926ba3.pdf",
    "files": [
     "meta.json",
@@ -20324,6 +21288,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-covered-list-china-unicom-pacnet-fe3156/source-fe31569c.pdf",
    "files": [
     "meta.json",
@@ -20366,6 +21331,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-executive-order-14083-ensuring-robust-considerat-904635/source-20181b65.pdf",
    "files": [
     "meta.json",
@@ -20409,6 +21375,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-tt-21-083-to-085-connect-holding-llc-loa-execute-808000/source-808000ed.pdf",
    "files": [
     "meta.json",
@@ -20452,6 +21419,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-gcx-3i-fa-1-cable-loa-executed-cbc797/source-cbc79757.pdf",
    "files": [
     "meta.json",
@@ -20495,6 +21463,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-gcx-3i-214-loa-executed-0d1ccd/source-0d1ccd18.pdf",
    "files": [
     "meta.json",
@@ -20538,6 +21507,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-tt-21-080-to-082-gtt-communications-loa-final-ex-cbb28a/source-cbb28a44.pdf",
    "files": [
     "meta.json",
@@ -20581,6 +21551,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-20-ipc-systems-inc-letter-of-agreement-team-telecom-634f1f/source-634f1fee.pdf",
    "files": [
     "meta.json",
@@ -20624,6 +21595,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-pti-pacifica-inc-letter-of-agreement-team-teleco-d3c657/source-d3c6574b.pdf",
    "files": [
     "meta.json",
@@ -20667,6 +21639,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-2022-5-31-plant-loa-signed-440b1a/source-440b1a19.pdf",
    "files": [
     "meta.json",
@@ -20710,6 +21683,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-globenet-cabos-submarinos-america-inc-letter-of-4ae6c9/source-4ae6c9db.pdf",
    "files": [
     "meta.json",
@@ -20753,6 +21727,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-2022-5-23-peerless-tt-214-loa-edf691/source-edf69193.pdf",
    "files": [
     "meta.json",
@@ -20796,6 +21771,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-neutral-networks-usa-llc-letter-of-agreement-tea-354d26/source-354d26c1.pdf",
    "files": [
     "meta.json",
@@ -20839,6 +21815,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-gigsky-inc-letter-of-agreement-team-telecom-dock-03445f/source-03445f12.pdf",
    "files": [
     "meta.json",
@@ -20882,6 +21859,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-vocus-group-limited-letter-of-agreement-team-tel-ab7462/source-ab7462ab.pdf",
    "files": [
     "meta.json",
@@ -20940,6 +21918,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-second-covered-list-china-mobile-telecom-kaspers-43ebaf/source-43ebaf08.pdf",
    "files": [
     "meta.json",
@@ -20983,6 +21962,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hawaiki-submarine-cable-usa-llc-letter-of-agreem-0b4098/source-0b409866.pdf",
    "files": [
     "meta.json",
@@ -21026,6 +22006,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-d8c6d8/source-d8c6d8b2.pdf",
    "files": [
     "meta.json",
@@ -21069,6 +22050,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-a9193e/source-a9193e5a.pdf",
    "files": [
     "meta.json",
@@ -21116,6 +22098,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-16-fcc-21-114a1-rcd-75bb74/source-75bb7423.pdf",
    "files": [
     "meta.json",
@@ -21161,6 +22144,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-9fd265/source-9fd2653f.pdf",
    "files": [
     "meta.json",
@@ -21204,6 +22188,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-infosat-able-holdings-inc-letter-of-agreement-te-01157d/source-01157ddc.pdf",
    "files": [
     "meta.json",
@@ -21250,6 +22235,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-07-19-60896-2021-06-18-aa4ff0/source-aa4ff0bc.pdf",
    "files": [
     "meta.json",
@@ -21295,6 +22281,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-aqua-comms-americas-inc-letter-of-agreement-team-159ebc/source-159ebcbd.pdf",
    "files": [
     "meta.json",
@@ -21338,6 +22325,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-b09ff3/source-b09ff3b2.pdf",
    "files": [
     "meta.json",
@@ -21381,6 +22369,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-cincinnati-bell-extended-territories-llc-letter-6c7c05/source-6c7c05d3.pdf",
    "files": [
     "meta.json",
@@ -21430,6 +22419,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-first-covered-list-pn-huawei-zte-372a61/source-372a617b.pdf",
    "files": [
     "meta.json",
@@ -21475,6 +22465,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-17-doj-team-telecom-china-telecom-reply-fd70b0/source-fd70b098.pdf",
    "files": [
     "meta.json",
@@ -21520,6 +22511,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-aqua-comms-americas-inc-letter-of-agreement-team-767b82/source-767b82c1.pdf",
    "files": [
     "meta.json",
@@ -21563,6 +22555,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-frontier-communications-corporation-debtor-in-po-c552a9/source-c552a96d.pdf",
    "files": [
     "meta.json",
@@ -21606,6 +22599,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-aria-tel-corp-letter-of-agreement-team-telecom-d-dc94c2/source-dc94c23d.pdf",
    "files": [
     "meta.json",
@@ -21649,6 +22643,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-01-boc-la1-llc-letter-of-agreement-team-telecom-doc-01ff48/source-01ff4872.pdf",
    "files": [
     "meta.json",
@@ -21692,6 +22687,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lightstorm-international-pte-ltd-letter-of-agree-68f527/source-68f52782.pdf",
    "files": [
     "meta.json",
@@ -21734,6 +22730,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-acquisition-of-musical-ly-by-adfa97/source-6597fac8.pdf",
    "files": [
     "meta.json",
@@ -21777,6 +22774,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-pacific-carriage-limited-letter-of-agreement-tea-96092a/source-96092a3b.pdf",
    "files": [
     "meta.json",
@@ -21820,6 +22818,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-at-t-corp-letter-of-agreement-team-telecom-docke-75b768/source-75b7689a.pdf",
    "files": [
     "meta.json",
@@ -21863,6 +22862,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-liberty-latin-america-ltd-letter-of-agreement-te-d0ca30/source-d0ca30be.pdf",
    "files": [
     "meta.json",
@@ -21906,6 +22906,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-at-t-corp-letter-of-agreement-team-telecom-docke-9c4927/source-9c49279a.pdf",
    "files": [
     "meta.json",
@@ -21949,6 +22950,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-at-t-corp-letter-of-agreement-team-telecom-docke-8feddc/source-8feddc52.pdf",
    "files": [
     "meta.json",
@@ -21992,6 +22994,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lightstorm-international-pte-ltd-letter-of-agree-cf6845/source-cf6845d0.pdf",
    "files": [
     "meta.json",
@@ -22035,6 +23038,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-afrix-telecom-llc-letter-of-agreement-team-telec-1e4136/source-1e41362c.pdf",
    "files": [
     "meta.json",
@@ -22079,6 +23083,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-17-doj-team-telecom-revoke-china-telecom-623023/source-623023f5.pdf",
    "files": [
     "meta.json",
@@ -22122,6 +23127,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-north-state-telephone-company-d-b-a-north-state-ff8284/source-ff82842e.pdf",
    "files": [
     "meta.json",
@@ -22165,6 +23171,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-flock-fz-llc-letter-of-agreement-team-telecom-do-133684/source-13368412.pdf",
    "files": [
     "meta.json",
@@ -22208,6 +23215,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-soracom-global-inc-letter-of-agreement-team-tele-d2fa51/source-d2fa5111.pdf",
    "files": [
     "meta.json",
@@ -22250,6 +23258,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-acquisition-of-stayntouch-in-8e87f7/source-98894f55.pdf",
    "files": [
     "meta.json",
@@ -22293,6 +23302,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-zayo-group-llc-letter-of-agreement-team-telecom-595ff7/source-595ff7ea.pdf",
    "files": [
     "meta.json",
@@ -22336,6 +23346,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-zayo-group-llc-letter-of-agreement-team-telecom-e326a2/source-e326a2e0.pdf",
    "files": [
     "meta.json",
@@ -22379,6 +23390,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telxius-cable-usa-inc-letter-of-agreement-team-t-91f121/source-91f12156.pdf",
    "files": [
     "meta.json",
@@ -22422,6 +23434,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-northwest-fiber-llc-dba-ziply-fiber-letter-of-ag-44da71/source-44da7165.pdf",
    "files": [
     "meta.json",
@@ -22465,6 +23478,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-bce-holding-corporation-letter-of-agreement-team-b4d2fa/source-b4d2fa3b.pdf",
    "files": [
     "meta.json",
@@ -22508,6 +23522,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hawaiki-submarine-cable-usa-llc-letter-of-agreem-5b31df/source-5b31df92.pdf",
    "files": [
     "meta.json",
@@ -22551,6 +23566,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-america-europe-connect-2-usa-inc-letter-of-agree-f639cb/source-f639cbb3.pdf",
    "files": [
     "meta.json",
@@ -22594,6 +23610,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-clarity-telecom-letter-of-agreement-team-telecom-f10440/source-f104400f.pdf",
    "files": [
     "meta.json",
@@ -22637,6 +23654,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-clarity-telecom-llc-letter-of-agreement-team-tel-e27ff1/source-e27ff1b9.pdf",
    "files": [
     "meta.json",
@@ -22680,6 +23698,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gci-communication-corp-letter-of-agreement-team-c2d1e1/source-c2d1e115.pdf",
    "files": [
     "meta.json",
@@ -22723,6 +23742,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-tampnet-inc-letter-of-agreement-team-telecom-doc-032cc8/source-032cc8f5.pdf",
    "files": [
     "meta.json",
@@ -22766,6 +23786,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
@@ -22808,6 +23829,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-ppc-1-letter-of-agreement-team-telecom-docket-sc-68ef73/source-68ef7337.pdf",
    "files": [
     "meta.json",
@@ -22851,6 +23873,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-firstlight-fiber-inc-letter-of-agreement-team-te-ca9425/source-ca9425fb.pdf",
    "files": [
     "meta.json",
@@ -22894,6 +23917,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hawaiian-telcom-inc-letter-of-agreement-team-tel-39726d/source-39726d41.pdf",
    "files": [
     "meta.json",
@@ -22937,6 +23961,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-ast-telecom-llc-d-b-a-bluesky-letter-of-agreemen-80852e/source-80852e5b.pdf",
    "files": [
     "meta.json",
@@ -22980,6 +24005,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-ast-telecom-llc-d-b-a-bluesky-letter-of-agreemen-0d4ca2/source-0d4ca2bd.pdf",
    "files": [
     "meta.json",
@@ -23022,6 +24048,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-proposed-takeover-of-qualcom-aa7519/source-b0eaa94b.pdf",
    "files": [
     "meta.json",
@@ -23065,6 +24092,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hawaiki-submarine-cable-usa-llc-letter-of-agreem-450b64/source-450b648b.pdf",
    "files": [
     "meta.json",
@@ -23108,6 +24136,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-onvoy-spectrum-llc-letter-of-agreement-team-tele-73e4da/source-73e4da99.pdf",
    "files": [
     "meta.json",
@@ -23151,6 +24180,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-tvf-cloud-inc-letter-of-agreement-team-telecom-d-c88bfa/source-c88bfa1f.pdf",
    "files": [
     "meta.json",
@@ -23194,6 +24224,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lexitel-worldwide-telesync-solutions-corporation-a69280/source-a6928035.pdf",
    "files": [
     "meta.json",
@@ -23237,6 +24268,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gridiron-fiber-license-llc-letter-of-agreement-t-c46004/source-c46004bd.pdf",
    "files": [
     "meta.json",
@@ -23280,6 +24312,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-bharti-airtel-usa-ltd-letter-of-agreement-team-t-a0a2f3/source-a0a2f393.pdf",
    "files": [
     "meta.json",
@@ -23323,6 +24356,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-nyxcomm-corp-letter-of-agreement-team-telecom-do-5436d9/source-5436d9a2.pdf",
    "files": [
     "meta.json",
@@ -23366,6 +24400,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-gigsky-inc-letter-of-agreement-team-telecom-dock-cfa143/source-cfa143e0.pdf",
    "files": [
     "meta.json",
@@ -23409,6 +24444,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telxius-cable-usa-inc-letter-of-agreement-team-t-39d511/source-39d511c6.pdf",
    "files": [
     "meta.json",
@@ -23452,6 +24488,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lumen-technologies-inc-letter-of-agreement-team-81df7b/source-81df7b91.pdf",
    "files": [
     "meta.json",
@@ -23494,6 +24531,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-proposed-acquisition-of-latt-944a44/source-7e31ddec.pdf",
    "files": [
     "meta.json",
@@ -23537,6 +24575,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telefonica-international-wholesale-services-usa-43595f/source-43595fbf.pdf",
    "files": [
     "meta.json",
@@ -23580,6 +24619,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-edge-cable-holdings-usa-letter-of-agreement-team-df64cd/source-df64cd18.pdf",
    "files": [
     "meta.json",
@@ -23623,6 +24663,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-quintillion-subsea-operations-llc-letter-of-agre-acee58/source-acee58fe.pdf",
    "files": [
     "meta.json",
@@ -23666,6 +24707,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-usconnect-holdings-llc-letter-of-agreement-team-5fe47a/source-5fe47a58.pdf",
    "files": [
     "meta.json",
@@ -23709,6 +24751,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-knology-inc-letter-of-agreement-team-telecom-doc-8e01e4/source-8e01e478.pdf",
    "files": [
     "meta.json",
@@ -23752,6 +24795,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-arcos-1-usa-inc-letter-of-agreement-team-telecom-dcf181/source-dcf1812e.pdf",
    "files": [
     "meta.json",
@@ -23795,6 +24839,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
@@ -23837,6 +24882,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-docomo-pacific-inc-letter-of-agreement-team-tele-16ab96/source-16ab969a.pdf",
    "files": [
     "meta.json",
@@ -23880,6 +24926,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-murosa-development-s-a-r-1-letter-of-agreement-t-ca35ed/source-ca35ed96.pdf",
    "files": [
     "meta.json",
@@ -23923,6 +24970,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telekomunikasi-indonesia-international-usa-inc-l-cd5d0a/source-cd5d0abf.pdf",
    "files": [
     "meta.json",
@@ -23966,6 +25014,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-2562b0/source-2562b08e.pdf",
    "files": [
     "meta.json",
@@ -24008,6 +25057,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-proposed-acquisition-of-a-co-a2d7dd/source-01e354e7.pdf",
    "files": [
     "meta.json",
@@ -24051,6 +25101,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-seabras-1-usa-llc-letter-of-agreement-team-telec-f25dc5/source-f25dc558.pdf",
    "files": [
     "meta.json",
@@ -24094,6 +25145,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-telecom-services-network-ltd-letter-of-agreement-abcc09/source-abcc0995.pdf",
    "files": [
     "meta.json",
@@ -24137,6 +25189,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-letter-of-agreement-team-telecom-docket-itc-t-c-59bbf5/source-59bbf56d.pdf",
    "files": [
     "meta.json",
@@ -24180,6 +25233,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-dsci-llc-d-b-a-tpx-communications-letter-of-agre-e1a408/source-e1a40871.pdf",
    "files": [
     "meta.json",
@@ -24223,6 +25277,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-redes-modernas-de-la-frontera-sa-de-cv-letter-of-419b45/source-419b457a.pdf",
    "files": [
     "meta.json",
@@ -24266,6 +25321,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-reliance-jio-infocomm-usa-letter-of-agreement-te-d01e54/source-d01e546b.pdf",
    "files": [
     "meta.json",
@@ -24309,6 +25365,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-ip-network-america-llc-letter-of-agreement-team-e74703/source-e7470381.pdf",
    "files": [
     "meta.json",
@@ -24352,6 +25409,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-us-matrix-telecommunications-inc-letter-of-agree-bc7a9b/source-bc7a9bdd.pdf",
    "files": [
     "meta.json",
@@ -24395,6 +25453,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
@@ -24437,6 +25496,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hibernia-atlantic-u-s-llc-letter-of-agreement-te-bf27dc/source-bf27dcef.pdf",
    "files": [
     "meta.json",
@@ -24480,6 +25540,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-first-technology-development-inc-letter-of-agree-038207/source-038207bf.pdf",
    "files": [
     "meta.json",
@@ -24523,6 +25584,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-10-13-5315-2014-07-15-4e83d8/source-4e83d805.pdf",
    "files": [
     "meta.json",
@@ -24568,6 +25630,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-act-telecommunications-inc-letter-of-agreement-t-35cb5b/source-35cb5bc0.pdf",
    "files": [
     "meta.json",
@@ -24611,6 +25674,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-satcom-global-inc-letter-of-agreement-team-telec-dee7ea/source-dee7eab0.pdf",
    "files": [
     "meta.json",
@@ -24654,6 +25718,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-speed-telco-llc-letter-of-agreement-team-telecom-d30189/source-d3018921.pdf",
    "files": [
     "meta.json",
@@ -24697,6 +25762,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-company-letter-of-agreement-team-telecom-docket-e5c2ac/source-e5c2acb2.pdf",
    "files": [
     "meta.json",
@@ -24739,6 +25805,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-acquisition-of-four-u-s-wind-d40430/source-ce30abfa.pdf",
    "files": [
     "meta.json",
@@ -24782,6 +25849,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hibernia-media-llc-letter-of-agreement-team-tele-9b90d7/source-9b90d7ed.pdf",
    "files": [
     "meta.json",
@@ -24825,6 +25893,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hibernia-atlantic-u-s-llc-letter-of-agreement-te-89468b/source-89468b2d.pdf",
    "files": [
     "meta.json",
@@ -24868,6 +25937,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hibernia-atlantic-u-s-llc-letter-of-agreement-te-400f3a/source-400f3a82.pdf",
    "files": [
     "meta.json",
@@ -24910,6 +25980,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-executive-order-13456-further-amendment-of-execu-c00b44/source-c8a34d32.pdf",
    "files": [
     "meta.json",
@@ -24952,6 +26023,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-proposed-merger-of-alcatel-a-4081f6/source-4170aded.pdf",
    "files": [
     "meta.json",
@@ -24997,6 +26069,7 @@
    "hearing_date": "",
    "witnesses": [],
    "addressee": "",
+   "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-acquisition-of-mamco-manufac-fd5f8e/source-fd5f8e53.pdf",
    "files": [
     "meta.json",

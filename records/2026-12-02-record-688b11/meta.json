@@ -35,5 +35,112 @@
   "hearing_date": "",
   "witnesses": [],
   "addressee": "",
+  "ecf": {
+    "case": "3:25-cv-09514-MMC",
+    "document": "142",
+    "filed": "2026-11-30",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 20,
+        "pageid": 2680
+      },
+      "2": {
+        "page": 2,
+        "of": 20,
+        "pageid": 2681
+      },
+      "3": {
+        "page": 3,
+        "of": 20,
+        "pageid": 2682
+      },
+      "4": {
+        "page": 4,
+        "of": 20,
+        "pageid": 2683
+      },
+      "5": {
+        "page": 5,
+        "of": 20,
+        "pageid": 2684
+      },
+      "6": {
+        "page": 6,
+        "of": 20,
+        "pageid": 2685
+      },
+      "7": {
+        "page": 7,
+        "of": 20,
+        "pageid": 2686
+      },
+      "8": {
+        "page": 8,
+        "of": 20,
+        "pageid": 2687
+      },
+      "9": {
+        "page": 9,
+        "of": 20,
+        "pageid": 2688
+      },
+      "10": {
+        "page": 10,
+        "of": 20,
+        "pageid": 2689
+      },
+      "11": {
+        "page": 11,
+        "of": 20,
+        "pageid": 2690
+      },
+      "12": {
+        "page": 12,
+        "of": 20,
+        "pageid": 2691
+      },
+      "13": {
+        "page": 13,
+        "of": 20,
+        "pageid": 2692
+      },
+      "14": {
+        "page": 14,
+        "of": 20,
+        "pageid": 2693
+      },
+      "15": {
+        "page": 15,
+        "of": 20,
+        "pageid": 2694
+      },
+      "16": {
+        "page": 16,
+        "of": 20,
+        "pageid": 2695
+      },
+      "17": {
+        "page": 17,
+        "of": 20,
+        "pageid": 2696
+      },
+      "18": {
+        "page": 18,
+        "of": 20,
+        "pageid": 2697
+      },
+      "19": {
+        "page": 19,
+        "of": 20,
+        "pageid": 2698
+      },
+      "20": {
+        "page": 20,
+        "of": 20,
+        "pageid": 2699
+      }
+    }
+  },
   "copy_url": "https://docs.natsecnoir.com/records/2026-12-02-record-688b11/source-1cdb2898.pdf"
 }

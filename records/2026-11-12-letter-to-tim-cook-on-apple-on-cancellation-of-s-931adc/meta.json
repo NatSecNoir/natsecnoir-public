@@ -33,5 +33,6 @@
   "video_urls": [],
   "hearing_date": "",
   "witnesses": [],
-  "addressee": "Tim Cook"
+  "addressee": "Tim Cook",
+  "ecf": {}
 }

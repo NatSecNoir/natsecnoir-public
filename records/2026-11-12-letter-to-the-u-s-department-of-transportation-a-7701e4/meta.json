@@ -33,5 +33,6 @@
   "video_urls": [],
   "hearing_date": "",
   "witnesses": [],
-  "addressee": "U.S. Department of Transportation"
+  "addressee": "U.S. Department of Transportation",
+  "ecf": {}
 }

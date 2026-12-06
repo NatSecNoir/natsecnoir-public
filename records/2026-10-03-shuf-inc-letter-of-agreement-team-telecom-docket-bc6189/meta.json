@@ -34,5 +34,6 @@
   "video_urls": [],
   "hearing_date": "",
   "witnesses": [],
-  "addressee": ""
+  "addressee": "",
+  "ecf": {}
 }

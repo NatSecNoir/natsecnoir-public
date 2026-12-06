@@ -33,5 +33,6 @@
   "video_urls": [],
   "hearing_date": "",
   "witnesses": [],
-  "addressee": "U.S. Environmental Protection Agency"
+  "addressee": "U.S. Environmental Protection Agency",
+  "ecf": {}
 }

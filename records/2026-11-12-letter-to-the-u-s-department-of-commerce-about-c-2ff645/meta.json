@@ -33,5 +33,6 @@
   "video_urls": [],
   "hearing_date": "",
   "witnesses": [],
-  "addressee": "U.S. Department of Commerce"
+  "addressee": "U.S. Department of Commerce",
+  "ecf": {}
 }

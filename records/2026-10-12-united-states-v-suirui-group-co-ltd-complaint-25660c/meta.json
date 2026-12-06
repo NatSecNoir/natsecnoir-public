@@ -35,5 +35,68 @@
   "hearing_date": "",
   "witnesses": [],
   "addressee": "",
+  "ecf": {
+    "case": "1:26-cv-00369-AHA",
+    "document": "1",
+    "filed": "2026-02-09",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 14
+      },
+      "2": {
+        "page": 2,
+        "of": 14
+      },
+      "3": {
+        "page": 3,
+        "of": 14
+      },
+      "4": {
+        "page": 4,
+        "of": 14
+      },
+      "5": {
+        "page": 5,
+        "of": 14
+      },
+      "6": {
+        "page": 6,
+        "of": 14
+      },
+      "7": {
+        "page": 7,
+        "of": 14
+      },
+      "8": {
+        "page": 8,
+        "of": 14
+      },
+      "9": {
+        "page": 9,
+        "of": 14
+      },
+      "10": {
+        "page": 10,
+        "of": 14
+      },
+      "11": {
+        "page": 11,
+        "of": 14
+      },
+      "12": {
+        "page": 12,
+        "of": 14
+      },
+      "13": {
+        "page": 13,
+        "of": 14
+      },
+      "14": {
+        "page": 14,
+        "of": 14
+      }
+    }
+  },
   "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-united-states-v-suirui-group-co-ltd-complaint-25660c/source-25b6b24b.pdf"
 }

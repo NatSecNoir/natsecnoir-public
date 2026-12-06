@@ -38,5 +38,127 @@
   "hearing_date": "",
   "witnesses": [],
   "addressee": "",
+  "ecf": {
+    "case": "1:20-cv-00613-SB",
+    "document": "770",
+    "filed": "2025-02-11",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 23,
+        "pageid": 211672
+      },
+      "2": {
+        "page": 2,
+        "of": 23,
+        "pageid": 211673
+      },
+      "3": {
+        "page": 3,
+        "of": 23,
+        "pageid": 211674
+      },
+      "4": {
+        "page": 4,
+        "of": 23,
+        "pageid": 211675
+      },
+      "5": {
+        "page": 5,
+        "of": 23,
+        "pageid": 211676
+      },
+      "6": {
+        "page": 6,
+        "of": 23,
+        "pageid": 211677
+      },
+      "7": {
+        "page": 7,
+        "of": 23,
+        "pageid": 211678
+      },
+      "8": {
+        "page": 8,
+        "of": 23,
+        "pageid": 211679
+      },
+      "9": {
+        "page": 9,
+        "of": 23,
+        "pageid": 211680
+      },
+      "10": {
+        "page": 10,
+        "of": 23,
+        "pageid": 211681
+      },
+      "11": {
+        "page": 11,
+        "of": 23,
+        "pageid": 211682
+      },
+      "12": {
+        "page": 12,
+        "of": 23,
+        "pageid": 211683
+      },
+      "13": {
+        "page": 13,
+        "of": 23,
+        "pageid": 211684
+      },
+      "14": {
+        "page": 14,
+        "of": 23,
+        "pageid": 211685
+      },
+      "15": {
+        "page": 15,
+        "of": 23,
+        "pageid": 211686
+      },
+      "16": {
+        "page": 16,
+        "of": 23,
+        "pageid": 211687
+      },
+      "17": {
+        "page": 17,
+        "of": 23,
+        "pageid": 211688
+      },
+      "18": {
+        "page": 18,
+        "of": 23,
+        "pageid": 211689
+      },
+      "19": {
+        "page": 19,
+        "of": 23,
+        "pageid": 211690
+      },
+      "20": {
+        "page": 20,
+        "of": 23,
+        "pageid": 211691
+      },
+      "21": {
+        "page": 21,
+        "of": 23,
+        "pageid": 211692
+      },
+      "22": {
+        "page": 22,
+        "of": 23,
+        "pageid": 211693
+      },
+      "23": {
+        "page": 23,
+        "of": 23,
+        "pageid": 211694
+      }
+    }
+  },
   "copy_url": "https://docs.natsecnoir.com/records/2026-09-27-judge-bibas-sj-order-rejects-fair-use-defense-0e2452/source-0e24523d.pdf"
 }
