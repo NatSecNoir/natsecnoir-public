@@ -9684,17 +9684,16 @@
    "doc_date": "2025-07-02",
    "docket": "SB Docket No. 24-267",
    "lists": [
-    "team-telecom"
+    "team-telecom",
+    "mitigation-agreement"
    ],
-   "entities": [
-    "SES S.A."
-   ],
+   "entities": [],
    "source_url": "https://files.fcc.gov/ecfs/download/eae80f11-fe23-40b3-9a84-a39c7b37a96c?orig=true&pk=cb77b2ec-1a58-dbc6-139b-ad192cfd5d9b",
    "source_copy_public": true,
    "notes": "",
    "source_file": "source.pdf",
    "sha256": "c840e8bf8826c8d73a4880714d667223a5bc073c19ab53c4ce5d79135cf85560",
-   "approved_at": "2026-09-19T20:00:13Z",
+   "approved_at": "2026-12-08T03:16:49Z",
    "published_at": "2026-09-19T20:01:01Z",
    "reason": "",
    "error": "",
@@ -23090,7 +23089,7 @@
    "id": "2026-09-17-doj-team-telecom-revoke-china-telecom-623023",
    "status": "approved",
    "ingested_at": "2026-09-17T03:29:56Z",
-   "title": "DOJ Team Telecom Revoke China Telecom",
+   "title": "DOJ Team Telecom Recommends FCC Revoke China Telecom's Authorization",
    "issuing_body": "FCC",
    "doc_type": "",
    "doc_date": "2020-04-09",
@@ -23106,7 +23105,7 @@
    "notes": "",
    "source_file": "source.pdf",
    "sha256": "623023f534df68133b0b491c4487f4ca5ea524eb15ef48ea38e7989361aeafb7",
-   "approved_at": "2026-09-19T20:52:34Z",
+   "approved_at": "2026-12-08T03:16:02Z",
    "published_at": "2026-09-19T20:52:37Z",
    "reason": "",
    "error": "",
