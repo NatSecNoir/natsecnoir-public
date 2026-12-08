@@ -8,18 +8,16 @@
   "doc_date": "2025-06-18",
   "docket": "GN Docket No. 24-286",
   "lists": [
-    "team-telecom"
+    "team-telecom",
+    "mitigation-agreement"
   ],
-  "entities": [
-    "T-Mobile US",
-    "United States Cellular Corporation"
-  ],
+  "entities": [],
   "source_url": "https://files.fcc.gov/ecfs/download/942fd3a3-ba86-4017-94c0-0d8dcbe03d8d?orig=true&pk=cb77b2ec-1a58-dbc6-139b-ad192cfd5d9b",
   "source_copy_public": true,
   "notes": "",
   "source_file": "source.pdf",
   "sha256": "d663f1993792fb29d8e58d4801e9bc209fda73b1d22e522b732ca8e7d5f9d3c8",
-  "approved_at": "2026-09-19T20:01:55Z",
+  "approved_at": "2026-12-08T03:14:20Z",
   "published_at": "2026-09-19T20:01:56Z",
   "reason": "",
   "error": "",
