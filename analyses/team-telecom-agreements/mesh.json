@@ -3748,11 +3748,171 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "2026-09-19-ses-intelsat-nsa-c840e8",
+      "kind": "ingest",
+      "label": "SES.Intelsat NSA",
+      "date": "2026-12-08T18:22:13Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Nominate a U.S. law-enforcement point of contact (LEPOC) within 30 days after the Effective Date, subject to the agencies’ non-objection.\nEnsure the LEPOC is a U.S. citizen residing in the United States and has access needed to perform the role.\nNominate a Security Officer within 30 days after the Effective Date, subject to the agencies’ non-objection.\nEnsure the Security Officer is a U.S. citizen eligible for a Secret-level-or-higher U.S. security clearance and residing in the United States.",
+      "definitions": [],
+      "fields": {
+        "transaction_type": "214 transfer",
+        "agencies": [
+          "DHS",
+          "DOJ",
+          "DoD"
+        ],
+        "country": "Luxembourg"
+      },
+      "record_id": "2026-09-19-ses-intelsat-nsa-c840e8",
+      "citation": {
+        "record_id": "2026-09-19-ses-intelsat-nsa-c840e8",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "2026-09-19-uscellular-t-mobile-letter-to-committee-signed-0-d663f1",
+      "kind": "ingest",
+      "label": "UScellular (T-Mobile) - Letter to Committee - Signed (002)",
+      "date": "2026-12-08T18:22:17Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "T-Mobile will bring the acquired wireless businesses into compliance with its Amended and Restated National Security Agreement.\nT-Mobile will provide reporting to the CFIUS Monitoring Agencies as required.\nT-Mobile and UScellular certify as true and correct the statements made during the review of the applications.\nThe Committee may recommend license conditions or revocation if T-Mobile fails to comply with relevant NSA requirements.",
+      "definitions": [],
+      "fields": {
+        "transaction_type": "214 transfer",
+        "agencies": [
+          "DOJ",
+          "DHS",
+          "DoD"
+        ],
+        "country": ""
+      },
+      "record_id": "2026-09-19-uscellular-t-mobile-letter-to-committee-signed-0-d663f1",
+      "citation": {
+        "record_id": "2026-09-19-uscellular-t-mobile-letter-to-committee-signed-0-d663f1",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "2026-10-03-edge-cable-holdings-usa-llc-letter-of-agreement-a96eb2",
+      "kind": "ingest",
+      "label": "Bifrost Cable",
+      "date": "2026-12-08T18:22:17Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Appoint and maintain Security and Compliance Points of Contact subject to CMA review and non-objection.\nMaintain the ability to promptly interrupt traffic to and from the United States on Bifrost.\nProvide cable-system, equipment, and service-provider information to the CMAs within the specified deadlines.\nObtain CMA non-objection before deploying specified equipment or adding or testing sensing technology.",
+      "definitions": [],
+      "fields": {
+        "transaction_type": "cable landing",
+        "agencies": [
+          "DHS",
+          "DOJ",
+          "DoD"
+        ],
+        "country": "Indonesia"
+      },
+      "record_id": "2026-10-03-edge-cable-holdings-usa-llc-letter-of-agreement-a96eb2",
+      "citation": {
+        "record_id": "2026-10-03-edge-cable-holdings-usa-llc-letter-of-agreement-a96eb2",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-cc375d",
+      "kind": "ingest",
+      "label": "Apricot Cable",
+      "date": "2026-12-08T18:22:17Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Appoint U.S.-citizen Security Points of Contact who are eligible for a Secret-level or higher security clearance.\nMaintain at least one Security Point of Contact available 24 hours per day, 7 days per week.\nProvide cable system information, including network maps, operational plans, facility locations, contracts, and a restoration plan.\nPromptly interrupt traffic to and from the United States on Apricot when required by lawful U.S. process.",
+      "definitions": [],
+      "fields": {
+        "transaction_type": "cable landing",
+        "agencies": [
+          "DHS",
+          "DOJ",
+          "DoD"
+        ],
+        "country": "Philippines"
+      },
+      "record_id": "2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-cc375d",
+      "citation": {
+        "record_id": "2026-10-03-gu-holdings-inc-letter-of-agreement-team-telecom-cc375d",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "2026-12-01-boc-la1-llc-letter-of-agreement-team-telecom-doc-01ff48",
+      "kind": "ingest",
+      "label": "BOC-LA1 LLC",
+      "date": "2026-12-08T18:22:17Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Provide cable-system information, including network topology, operations, ownership, maintenance contracts, restoration plans, and customers.\nMaintain the ability to interrupt U.S.-bound traffic and suspend the cable system's optical carrier signal.\nObtain CMA review and approval for specified principal equipment, managed service providers, vendors, and related changes.\nImplement cybersecurity, physical-security, personnel-screening, and security-policy measures.\nReport qualifying incidents or breaches to the CMAs within 48 hours and submit follow-up reports.",
+      "definitions": [],
+      "fields": {
+        "transaction_type": "cable landing",
+        "agencies": [
+          "DHS",
+          "DOJ",
+          "DoD"
+        ],
+        "country": "Singapore"
+      },
+      "record_id": "2026-12-01-boc-la1-llc-letter-of-agreement-team-telecom-doc-01ff48",
+      "citation": {
+        "record_id": "2026-12-01-boc-la1-llc-letter-of-agreement-team-telecom-doc-01ff48",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "2026-12-08-channel-51-license-co-llc-letter-of-agreement-te-9e7bbb",
+      "kind": "ingest",
+      "label": "Channel 51 License Co LLC",
+      "date": "2026-12-08T18:22:17Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Maintain company headquarters in the United States.\nIdentify a DOJ-approved point of contact who oversees compliance and liaises with DOJ.\nStore or make available all U.S. Records in the United States.\nComply with applicable lawful interception requirements, including CALEA, and lawful U.S. process.",
+      "definitions": [],
+      "fields": {
+        "transaction_type": "PDR",
+        "agencies": [
+          "DOJ"
+        ],
+        "country": ""
+      },
+      "record_id": "2026-12-08-channel-51-license-co-llc-letter-of-agreement-te-9e7bbb",
+      "citation": {
+        "record_id": "2026-12-08-channel-51-license-co-llc-letter-of-agreement-te-9e7bbb",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
   "published_at": "2026-11-15T01:19:31Z",
-  "currency_date": "2026-11-07",
-  "last_changed": "2026-11-15T01:18:23Z"
+  "currency_date": "2026-12-08",
+  "last_changed": "2026-12-08T18:22:17Z"
 }

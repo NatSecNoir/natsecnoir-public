@@ -2,11 +2,18 @@
  "count": 5,
  "analyses": [
   {
+   "id": "team-telecom-agreements",
+   "kind": "analysis",
+   "title": "Team Telecom Mitigation Agreements",
+   "last_changed": "2026-12-08T18:22:17Z",
+   "published_at": "2026-11-15T01:19:31Z"
+  },
+  {
    "id": "conditional-approvals",
    "kind": "analysis",
    "title": "Conditional Approvals",
    "last_changed": "2026-12-05T17:36:28Z",
-   "published_at": "2026-12-05T17:36:27Z"
+   "published_at": "2026-12-05T17:36:29Z"
   },
   {
    "id": "select-committee-on-china",
@@ -14,13 +21,6 @@
    "title": "Select Committee on China",
    "last_changed": "2026-12-03T07:06:41Z",
    "published_at": "2026-12-03T07:06:41Z"
-  },
-  {
-   "id": "team-telecom-agreements",
-   "kind": "analysis",
-   "title": "Team Telecom Mitigation Agreements",
-   "last_changed": "2026-11-15T01:18:23Z",
-   "published_at": "2026-11-15T01:19:31Z"
   },
   {
    "id": "cfius-presidential-orders",
