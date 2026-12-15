@@ -1,6 +1,6 @@
 {
   "schema": "natsecnoir/ledger@1",
-  "compiled_at": "2026-12-01T09:37:45.914658+00:00",
+  "compiled_at": "2026-12-15T09:36:09.444392+00:00",
   "lists": [
     {
       "slug": "covered-list",
@@ -29,7 +29,7 @@
       "gloss": "Foreign parties subject to specific export-license requirements under the Export Administration Regulations.",
       "authority_cite": "15 CFR 744 Supp. No. 4",
       "source_url": "https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list",
-      "currency_date": "2026-12-01",
+      "currency_date": "2026-12-15",
       "count": 3426
     },
     {
@@ -479,7 +479,11 @@
     },
     {
       "canonical": "54th Research Institute of China",
-      "aka": [],
+      "aka": [
+        "China Electronics Technology Group Corp. (CETC) 54th Research Institute",
+        "Communication, Telemetry and Telecontrol Research Institute (CTI)",
+        "Shijiazhuang Communication Observation and Control Technology Institute"
+      ],
       "country": "",
       "subsidiaries": [],
       "subsidiaries_note": false,
@@ -487,14 +491,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "2008-09-22",
-          "cite": "73 FR 54503",
+          "date_added": "2001-05-14",
+          "cite": "66 FR 24266; 75 FR 78883; 77 FR 58006; 81 FR 64696",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
-      "search": "54th research institute of china bis entity list",
-      "date_added_first": "2008-09-22"
+      "search": "54th research institute of china china electronics technology group corp. (cetc) 54th research institute communication, telemetry and telecontrol research institute (cti) shijiazhuang communication observation and control technology institute bis entity list",
+      "date_added_first": "2001-05-14"
     },
     {
       "canonical": "558 Aircraft Repair Plant JSC",
@@ -6961,14 +6965,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "",
-          "cite": "",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
       "search": "apex enterprise solutions (singapore) private limited apex bis entity list",
-      "date_added_first": ""
+      "date_added_first": "2026-11-25"
     },
     {
       "canonical": "Aquanika",
@@ -48099,14 +48103,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "",
-          "cite": "",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
       "search": "msfusion sdn. bhd. bis entity list",
-      "date_added_first": ""
+      "date_added_first": "2026-11-25"
     },
     {
       "canonical": "MSN International",
@@ -49321,14 +49325,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "",
-          "cite": "",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
       "search": "megaspeed (thailand) co., ltd. 7road international 7road international pte. ltd. bis entity list",
-      "date_added_first": ""
+      "date_added_first": "2026-11-25"
     },
     {
       "canonical": "Megaspeed International Pte. Ltd.",
@@ -49344,14 +49348,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "",
-          "cite": "",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
       "search": "megaspeed international pte. ltd. megaspeed international 7road international 7road international pte. ltd. bis entity list",
-      "date_added_first": ""
+      "date_added_first": "2026-11-25"
     },
     {
       "canonical": "Megatek Ltd.",
@@ -59775,14 +59779,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "",
-          "cite": "",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
       "search": "pt megaspeed international bis entity list",
-      "date_added_first": ""
+      "date_added_first": "2026-11-25"
     },
     {
       "canonical": "Public Joint Stock Company Agregat",
@@ -71056,14 +71060,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "",
-          "cite": "",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
       "search": "speedmatrix sdn bhd. speedmatrix bis entity list",
-      "date_added_first": ""
+      "date_added_first": "2026-11-25"
     },
     {
       "canonical": "SpekElectronGroup",
@@ -73084,14 +73088,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "",
-          "cite": "",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
       "search": "swiftdata pte. ltd. bis entity list",
-      "date_added_first": ""
+      "date_added_first": "2026-11-25"
     },
     {
       "canonical": "Syarikat Penghantaran TWW Sdn Bhd",
@@ -87608,7 +87612,8 @@
     "2026-11-14.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-14-0d693c8f.html",
     "2026-11-21.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-21-01576c9c.html",
     "2026-11-23.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-23-df2b1fd8.html",
-    "2026-12-01.html": "https://docs.natsecnoir.com/ledger/archive/2026-12-01-f2d08ea6.html"
+    "2026-12-01.html": "https://docs.natsecnoir.com/ledger/archive/2026-12-01-f2d08ea6.html",
+    "2026-12-15.html": "https://docs.natsecnoir.com/ledger/archive/2026-12-15-20c13c3d.html"
   },
-  "newest_archive_url": "https://docs.natsecnoir.com/ledger/archive/2026-12-01-f2d08ea6.html"
+  "newest_archive_url": "https://docs.natsecnoir.com/ledger/archive/2026-12-15-20c13c3d.html"
 }
