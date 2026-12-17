@@ -1,5 +1,5 @@
 {
- "count": 566,
+ "count": 567,
  "records": [
   {
    "id": "2026-12-15-eaglecrest-cub-gp-inc-letter-of-agreement-team-t-0969ea",
@@ -232,6 +232,54 @@
    "files": [
     "meta.json",
     "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-17-scc-dems-civil-service-report-ff330e",
+   "status": "approved",
+   "ingested_at": "2026-12-17T11:45:09Z",
+   "title": "scc-dems-civil-service-report",
+   "issuing_body": "Select Committee Minority, House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+   "doc_type": "",
+   "doc_date": "2026-12-01",
+   "docket": "",
+   "lists": [
+    "ai",
+    "privacy",
+    "select-committee",
+    "bis"
+   ],
+   "entities": [],
+   "source_url": "https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/scc-dems-civil-service-report.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "ff330eab02cf7afda5bfe8a117b27c8be61757d77634993215a3dbbbfd484ef0",
+   "approved_at": "2026-12-17T12:37:21Z",
+   "published_at": "2026-12-17T12:38:44Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-17T11:45:45Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-17-scc-dems-civil-service-report-ff330e/source-ff330eab.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
