@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-2423011-alphabetinc-complaint-10f3dc",
+  "status": "approved",
+  "ingested_at": "2026-12-17T09:54:13Z",
+  "title": "FTC Says Google Turned Gemini On for Children Without Parental Consent",
+  "issuing_body": "FTC",
+  "doc_type": "",
+  "doc_date": "2026-12-16",
+  "docket": "Case No. 5:26-cv-16100 (ND Cal)",
+  "lists": [
+    "litigation",
+    "ai",
+    "privacy"
+  ],
+  "entities": [
+    "Google"
+  ],
+  "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf",
+  "source_copy_public": true,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "10f3dc9e71d36f782f44aec3e2ea45d656397836bc9b5bf7dbc4a1814b032a50",
+  "approved_at": "2026-12-17T12:39:35Z",
+  "published_at": "2026-12-17T12:41:14Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-17T09:54:41Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {},
+  "copy_url": "https://docs.natsecnoir.com/records/2026-12-17-2423011-alphabetinc-complaint-10f3dc/source-10f3dc9e.pdf"
+}
