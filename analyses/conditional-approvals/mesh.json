@@ -2004,11 +2004,59 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "da-26-850-zyxel-communications-inc-routers",
+      "kind": "ingest",
+      "label": "Zyxel Communications, Inc.",
+      "date": "2026-12-18T05:43:42Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "EE4210-00\nEE6610-00\n5GNR (NR5331)",
+      "definitions": [],
+      "fields": {
+        "category": "routers",
+        "issuer": "DoW",
+        "termination_date": "2028-02-03",
+        "record_id": "2026-12-18-da-26-850-efe202"
+      },
+      "record_id": "2026-12-18-da-26-850-efe202",
+      "citation": {
+        "record_id": "2026-12-18-da-26-850-efe202",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "da-26-850-askey-computer-corp-routers",
+      "kind": "ingest",
+      "label": "Askey Computer, Corp.",
+      "date": "2026-12-18T05:43:42Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "ASK-NCM1100\nASK-NCM1100E\nASK-NCM3000\nASKNCQ8000",
+      "definitions": [],
+      "fields": {
+        "category": "routers",
+        "issuer": "DoW",
+        "termination_date": "2028-02-03",
+        "record_id": "2026-12-18-da-26-850-efe202"
+      },
+      "record_id": "2026-12-18-da-26-850-efe202",
+      "citation": {
+        "record_id": "2026-12-18-da-26-850-efe202",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
   "published_at": "2026-12-05T17:36:29Z",
-  "currency_date": "2026-12-07",
-  "last_changed": "2026-12-05T17:36:28Z"
+  "currency_date": "2026-12-18",
+  "last_changed": "2026-12-18T05:43:42Z"
 }
