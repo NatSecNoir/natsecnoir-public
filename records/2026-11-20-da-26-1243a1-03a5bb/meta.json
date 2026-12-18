@@ -8,7 +8,6 @@
   "doc_date": "2026-11-18",
   "docket": "WC Docket No. 18-89, ET Docket No. 21-232, EA Docket No. 21-233; DA 26-1243",
   "lists": [
-    "covered-list",
     "conditional-approval"
   ],
   "entities": [],
@@ -17,7 +16,7 @@
   "notes": "",
   "source_file": "source.pdf",
   "sha256": "03a5bba9bb6a60f6f4a9c33032728dacaac43b4a7f6c19ab65dbd6f79080daed",
-  "approved_at": "2026-11-20T15:04:34Z",
+  "approved_at": "2026-12-18T01:56:10Z",
   "published_at": "2026-11-20T15:05:36Z",
   "reason": "",
   "error": "",

@@ -8,23 +8,15 @@
   "doc_date": "2026-12-02",
   "docket": "DA 26-1284; WC Docket No. 18-89; ET Docket No. 21-232; EA Docket No. 21-233",
   "lists": [
-    "covered-list",
     "conditional-approval"
   ],
-  "entities": [
-    "xCraft Enterprises",
-    "Avridh Technologies",
-    "Fabmatics",
-    "Federal Communications Commission",
-    "Public Safety and Homeland Security Bureau",
-    "Department of War"
-  ],
+  "entities": [],
   "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1284A1.pdf",
   "source_copy_public": true,
   "notes": "",
   "source_file": "source.pdf",
   "sha256": "e40deeeeb7faf991bd18ef527255f0f2f7b312222b512fedbd7250d14d20767f",
-  "approved_at": "2026-12-04T02:18:06Z",
+  "approved_at": "2026-12-18T01:56:21Z",
   "published_at": "2026-12-04T02:18:52Z",
   "reason": "",
   "error": "",
