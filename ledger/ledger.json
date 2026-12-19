@@ -1,6 +1,6 @@
 {
   "schema": "natsecnoir/ledger@1",
-  "compiled_at": "2026-12-15T09:36:09.444392+00:00",
+  "compiled_at": "2026-12-19T09:33:49.693374+00:00",
   "lists": [
     {
       "slug": "covered-list",
@@ -29,8 +29,8 @@
       "gloss": "Foreign parties subject to specific export-license requirements under the Export Administration Regulations.",
       "authority_cite": "15 CFR 744 Supp. No. 4",
       "source_url": "https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list",
-      "currency_date": "2026-12-15",
-      "count": 3426
+      "currency_date": "2026-12-19",
+      "count": 3474
     },
     {
       "slug": "bis-meu-list",
@@ -543,6 +543,27 @@
       ],
       "search": "5th shipyard 5-y sudoremontnyy zavod 5 srz jsc gf 5 srz jsc tss zvezdochka bis entity list",
       "date_added_first": "2022-04-07"
+    },
+    {
+      "canonical": "A-Speed Infotech Pte. Ltd.",
+      "aka": [
+        "ASI"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "a-speed infotech pte. ltd. asi bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "A. Leib Ltd.",
@@ -4424,6 +4445,29 @@
       "date_added_first": ""
     },
     {
+      "canonical": "Air Tiger Express Logistics (Taiwan) Co. Ltd.",
+      "aka": [
+        "Taiwan Tianhu International Logistics Co. Ltd.",
+        "Taiwan Sky Tiger International Logistics Co. Ltd.",
+        "Air Tiger Logistics (Hong Kong) Limited"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "air tiger express logistics (taiwan) co. ltd. taiwan tianhu international logistics co. ltd. taiwan sky tiger international logistics co. ltd. air tiger logistics (hong kong) limited bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Air Weapons Complex (AWC)",
       "aka": [],
       "country": "",
@@ -6168,6 +6212,29 @@
       "date_added_first": "2023-10-06"
     },
     {
+      "canonical": "Alprotek Technology Limited",
+      "aka": [
+        "Alprotek-tech Co., Ltd",
+        "Alprotek Electronics Co., Ltd.",
+        "APL Technology Co., Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "alprotek technology limited alprotek-tech co., ltd alprotek electronics co., ltd. apl technology co., ltd. bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Altay Municipality Public Security Bureau",
       "aka": [],
       "country": "",
@@ -6954,6 +7021,75 @@
       "date_added_first": "2013-12-12"
     },
     {
+      "canonical": "Aolani Cloud Pte Ltd.",
+      "aka": [
+        "Aolani Cloud",
+        "Aolani Cloud II Pte Ltd.",
+        "Aolani Cloud IV Pte Ltd.",
+        "Aolani Management Pte Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "aolani cloud pte ltd. aolani cloud aolani cloud ii pte ltd. aolani cloud iv pte ltd. aolani management pte ltd. bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Aolani Cloud Sdn Bhd",
+      "aka": [
+        "Aolani Cloud",
+        "Aolani Management Sdn Bhd",
+        "Aolani Cloud II Sdn Bhd",
+        "Aolani Cloud IV Sdn Bhd"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "aolani cloud sdn bhd aolani cloud aolani management sdn bhd aolani cloud ii sdn bhd aolani cloud iv sdn bhd bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Aperia International Pte. Ltd.",
+      "aka": [
+        "Aperia Cloud Services"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "aperia international pte. ltd. aperia cloud services bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Apex Enterprise Solutions (Singapore) Private Limited",
       "aka": [
         "Apex"
@@ -7489,6 +7625,25 @@
       "date_added_first": "2023-03-06"
     },
     {
+      "canonical": "Arun Raj",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "arun raj bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Arvin Fan Avar Vira Company",
       "aka": [
         "Arvin Fanavar Vira Company"
@@ -7922,6 +8077,25 @@
         }
       ],
       "search": "atrilor, ltd atrilor llc ooo atrilor bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Aurica Pte. Ltd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "aurica pte. ltd. bis entity list",
       "date_added_first": ""
     },
     {
@@ -12865,6 +13039,27 @@
         }
       ],
       "search": "china shipbuilding industry group power company limited china shipbuilding industry group power co ltd china shipbuilding industry group power csic power csicp fengfan co., ltd. treasury ns-cmic",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "CHK Trading Sdn Bhd",
+      "aka": [
+        "Computility Sdn Bhd"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "chk trading sdn bhd computility sdn bhd bis entity list",
       "date_added_first": ""
     },
     {
@@ -21042,6 +21237,29 @@
       "date_added_first": "2020-12-18"
     },
     {
+      "canonical": "Cosmos International Consultancy",
+      "aka": [
+        "Cosmos Group",
+        "Cosmos Borneo",
+        "Borneo Cosmos"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "cosmos international consultancy cosmos group cosmos borneo borneo cosmos bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Cozum Yazilim Donanim Elektronik Ic Ve Dis Tic A S",
       "aka": [
         "Cozum Yazilim Donanim A S"
@@ -21468,6 +21686,25 @@
       ],
       "search": "dmt trading llc bis entity list",
       "date_added_first": "2023-03-06"
+    },
+    {
+      "canonical": "DSPA-Asia Pte. Ltd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "dspa-asia pte. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Daesung International Trading",
@@ -26597,6 +26834,29 @@
       "date_added_first": "2020-12-23"
     },
     {
+      "canonical": "Flying Tiger Technology Co. Ltd.",
+      "aka": [
+        "Feihu Technology Co. Ltd.",
+        "High Praise Co. Ltd",
+        "Gaosong Enterprise Co. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "flying tiger technology co. ltd. feihu technology co. ltd. high praise co. ltd gaosong enterprise co. ltd. bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Foang Tech Inc.",
       "aka": [
         "Ofogh Electronics Co."
@@ -26774,6 +27034,29 @@
       ],
       "search": "forss technology ltd. ft ltd forss marine ooo smart marin ooo forss teknologii bis entity list",
       "date_added_first": "2022-03-09"
+    },
+    {
+      "canonical": "Fortune Global Logistics Co.",
+      "aka": [
+        "Huayun International Logistics Co. Ltd.",
+        "Huayun International Co. Ltd.",
+        "Accton Technology Corporation"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "fortune global logistics co. huayun international logistics co. ltd. huayun international co. ltd. accton technology corporation bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Fortune Source Electronics Co. Ltd.",
@@ -27093,6 +27376,28 @@
       "date_added_first": "2014-05-01"
     },
     {
+      "canonical": "Fusion Digital Sdn. Bhd.",
+      "aka": [
+        "Fusion Logistics Sdn Bhd",
+        "Anu Creations Sdn Bhd"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "fusion digital sdn. bhd. fusion logistics sdn bhd anu creations sdn bhd bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Future Systems Pvt. Ltd.",
       "aka": [],
       "country": "",
@@ -27363,6 +27668,25 @@
       ],
       "search": "galaxy electronics bis entity list",
       "date_added_first": "2023-03-06"
+    },
+    {
+      "canonical": "Gamma Ilham Sdn. Bhd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "gamma ilham sdn. bhd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Gansu Shuili Hoisting Equipment Co., Ltd.",
@@ -28737,6 +29061,27 @@
       "date_added_first": "2023-10-06"
     },
     {
+      "canonical": "Global Chip Limited",
+      "aka": [
+        "Global Chip Industrial"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "global chip limited global chip industrial bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Global Merchant General Trading LLC",
       "aka": [],
       "country": "",
@@ -29047,6 +29392,25 @@
       ],
       "search": "greater pioneer operating co. ltd. gpoc bis entity list",
       "date_added_first": "2018-03-22"
+    },
+    {
+      "canonical": "Greaterheat Pte. Ltd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "greaterheat pte. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Ground Force Command College",
@@ -35273,6 +35637,25 @@
       "date_added_first": "2023-09-27"
     },
     {
+      "canonical": "ICool Pte. Ltd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "icool pte. ltd. bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "ICsole Technology Limited",
       "aka": [
         "ICSOLE"
@@ -35482,6 +35865,28 @@
       ],
       "search": "impex trade & services bis entity list",
       "date_added_first": "2019-05-14"
+    },
+    {
+      "canonical": "IP Management Service Pte. Ltd.",
+      "aka": [
+        "Infra Pro Pte. Ltd.",
+        "Lesser Heat Pte. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "ip management service pte. ltd. infra pro pte. ltd. lesser heat pte. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "IPP Oil Products (Cyprus) Limited",
@@ -44711,6 +45116,25 @@
       "date_added_first": ""
     },
     {
+      "canonical": "Keerthi Prasannakumar",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "keerthi prasannakumar bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Kelamayi Municipality Public Security Bureau",
       "aka": [
         "Karamay Municipality Public Security Bureau",
@@ -47443,6 +47867,27 @@
       "date_added_first": ""
     },
     {
+      "canonical": "Long Wins Ltd.",
+      "aka": [
+        "Chang Ying International Trading Co. Ltd"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "long wins ltd. chang ying international trading co. ltd bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Longford Engineering (Pvt) Ltd.",
       "aka": [],
       "country": "",
@@ -49358,6 +49803,25 @@
       "date_added_first": "2026-11-25"
     },
     {
+      "canonical": "Megaspeed International Sdn. Bhd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "megaspeed international sdn. bhd. bis entity list",
+      "date_added_first": "2026-11-25"
+    },
+    {
       "canonical": "Megatek Ltd.",
       "aka": [],
       "country": "",
@@ -49790,6 +50254,25 @@
       ],
       "search": "mesbah energy company mec bis entity list",
       "date_added_first": "2007-07-12"
+    },
+    {
+      "canonical": "Metacarbon Pte. Ltd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "metacarbon pte. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Metal Paint Products (Pvt) Ltd",
@@ -50311,6 +50794,29 @@
       ],
       "search": "milur sa bis entity list",
       "date_added_first": "2022-12-08"
+    },
+    {
+      "canonical": "Mind SJ Corporation",
+      "aka": [
+        "Mind PC",
+        "YK Business",
+        "YKBH"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "mind sj corporation mind pc yk business ykbh bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Minhoo Logistics Limited",
@@ -52061,6 +52567,28 @@
       ],
       "search": "nel electronics nel electronics pte ltd bis entity list",
       "date_added_first": "2011-10-31"
+    },
+    {
+      "canonical": "NHP Solution Co., Ltd.",
+      "aka": [
+        "NHP Solution",
+        "NHP Solution Hambai K.K."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "nhp solution co., ltd. nhp solution nhp solution hambai k.k. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "NIO, Inc.",
@@ -54662,6 +55190,108 @@
         }
       ],
       "search": "nova technologies novie technologies nova spb new technology nova technologies co. ltd. novyye tekhnologii llc bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Novagate Cloud",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "novagate cloud bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Novagate Cloud Brazil LTDA",
+      "aka": [
+        "Novagate Cloud Brazil"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "novagate cloud brazil ltda novagate cloud brazil bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Novagate Cloud Company Limited",
+      "aka": [
+        "Novagate Cloud Co. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "novagate cloud company limited novagate cloud co. ltd. bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Novagate Cloud Pte. Ltd.",
+      "aka": [
+        "Novagate Cloud",
+        "Novagate"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "novagate cloud pte. ltd. novagate cloud novagate bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Novagate Cloud Sdn Bhd",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "novagate cloud sdn bhd bis entity list",
       "date_added_first": ""
     },
     {
@@ -57906,6 +58536,25 @@
       "date_added_first": "2020-08-27"
     },
     {
+      "canonical": "PT. Novagate Cloud Indonesia",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "pt. novagate cloud indonesia bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "PXW Semiconductor Manufactory Co., Ltd.",
       "aka": [
         "Peng Chip",
@@ -58575,6 +59224,28 @@
       "date_added_first": "2025-01-06"
     },
     {
+      "canonical": "Peng Zhilong",
+      "aka": [
+        "Nick Peng",
+        "Peng Chih-Lung"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "peng zhilong nick peng peng chih-lung bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "People's Steel Mills",
       "aka": [],
       "country": "",
@@ -58799,6 +59470,27 @@
       "date_added_first": "2020-08-27"
     },
     {
+      "canonical": "Phoenix Aviation FZ-LLC",
+      "aka": [
+        "Phoenix Aviation"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "phoenix aviation fz-llc phoenix aviation bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Photon Pro LLP",
       "aka": [
         "Photon Pro"
@@ -58841,6 +59533,25 @@
       ],
       "search": "physike technology co., ltd. beijing feisco technology co., ltd. physike hong kong tech co., ltd. physike hk technology co., ltd. bis entity list",
       "date_added_first": "2025-03-28"
+    },
+    {
+      "canonical": "Pilot Cloud Pte. Ltd.",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "pilot cloud pte. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Pinky Trading Co., Ltd.",
@@ -59770,7 +60481,7 @@
       "date_added_first": "2018-02-16"
     },
     {
-      "canonical": "Pt Megaspeed International",
+      "canonical": "Pt Megaspeed International Indonesia",
       "aka": [],
       "country": "",
       "subsidiaries": [],
@@ -59779,14 +60490,14 @@
         {
           "list": "bis-entity-list",
           "category": "Entity List (EL) - Bureau of Industry and Security",
-          "date_added": "2026-11-25",
-          "cite": "91 FR 76149",
+          "date_added": "",
+          "cite": "",
           "listing_basis": "direct",
           "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
         }
       ],
-      "search": "pt megaspeed international bis entity list",
-      "date_added_first": "2026-11-25"
+      "search": "pt megaspeed international indonesia bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Public Joint Stock Company Agregat",
@@ -60508,6 +61219,28 @@
       ],
       "search": "qtech bis entity list",
       "date_added_first": "2020-08-27"
+    },
+    {
+      "canonical": "Quality Solutions",
+      "aka": [
+        "QS Tech",
+        "Quality Solutions Technologies Pvt. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "quality solutions qs tech quality solutions technologies pvt. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Quanjiao Nanda Optoelectronic Materials Ltd.",
@@ -61440,6 +62173,27 @@
       ],
       "search": "razryad, jsc bis entity list",
       "date_added_first": "2022-04-07"
+    },
+    {
+      "canonical": "Redstone Auto Electrics Co. Ltd.",
+      "aka": [
+        "Ruishitong Technology Co. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "redstone auto electrics co. ltd. ruishitong technology co. ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Reekay Technology Ltd.",
@@ -66054,6 +66808,27 @@
       "date_added_first": "2025-10-08"
     },
     {
+      "canonical": "Shang Fu Co. Ltd.",
+      "aka": [
+        "Shang Fu Company"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "shang fu co. ltd. shang fu company bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Shanghai AGM Gas Co., Ltd.",
       "aka": [
         "AGM Gas"
@@ -69892,6 +70667,28 @@
       "date_added_first": "2009-07-21"
     },
     {
+      "canonical": "Skardin Industrial Corporation",
+      "aka": [
+        "Chih-Chen Enterprise Co. Ltd.",
+        "Dejin Technology Co. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "skardin industrial corporation chih-chen enterprise co. ltd. dejin technology co. ltd. bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Skolkovo Foundation",
       "aka": [
         "Foundation for the Development of the Center for Elaboration and Commercialization of New Technologies",
@@ -72483,6 +73280,29 @@
       ],
       "search": "super alloys bis entity list",
       "date_added_first": "2019-08-14"
+    },
+    {
+      "canonical": "Super Pendl Technology Co. Ltd.",
+      "aka": [
+        "Seychelles Business Speedy Technology Co. Ltd.",
+        "Seychelles Business Speedy Technology Co. Ltd. Taiwan Branch",
+        "Powerbrothers International Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "super pendl technology co. ltd. seychelles business speedy technology co. ltd. seychelles business speedy technology co. ltd. taiwan branch powerbrothers international ltd. bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Superburning Semiconductor (Nanjing) Co., Ltd.",
@@ -76027,6 +76847,27 @@
       "date_added_first": ""
     },
     {
+      "canonical": "Titan AI Tech Pte Ltd.",
+      "aka": [
+        "Etdao Tech Pte. Ltd."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "titan ai tech pte ltd. etdao tech pte. ltd. bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Toga Networks",
       "aka": [],
       "country": "",
@@ -76831,6 +77672,50 @@
       ],
       "search": "ums ankara kalibrasyon muhendislik musavirlik mumessillik sanayi ve ticaret, limited sirketi ums istanbul kalibrasyon muhendislik musavirlik mumessillik sanayi ve ums kalite elektriksel kalibrasyon deney egitim danismanlik muhendislik san. ve tic. ltd. sti. ums medikal test kalibrasyon sanayi ve ticaret limited sirketi bis entity list",
       "date_added_first": "2025-10-08"
+    },
+    {
+      "canonical": "Ubitus KK",
+      "aka": [
+        "Ubitus KK Tokyo",
+        "Ubitus Japan",
+        "Ubitus K.K."
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "ubitus kk ubitus kk tokyo ubitus japan ubitus k.k. bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "Ubitus Taiwan Limited",
+      "aka": [
+        "Ubitus Taiwan"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "ubitus taiwan limited ubitus taiwan bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Ugolnye Tekhnologii, OOO",
@@ -78204,6 +79089,30 @@
       "date_added_first": "2023-02-27"
     },
     {
+      "canonical": "Visual Technology Inc.",
+      "aka": [
+        "Visual Technology Co. Ltd.",
+        "Visual Technology",
+        "VT Inc.",
+        "Supercomputer Sales"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "visual technology inc. visual technology co. ltd. visual technology vt inc. supercomputer sales bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Vitaliy Dankov",
       "aka": [],
       "country": "",
@@ -78624,6 +79533,25 @@
       "date_added_first": "2021-07-06"
     },
     {
+      "canonical": "Wang Kai-Ping",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "wang kai-ping bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "Wang Wei",
       "aka": [
         "Jack Wang"
@@ -79016,6 +79944,25 @@
       ],
       "search": "white seal holdings limited bis entity list",
       "date_added_first": "2015-12-28"
+    },
+    {
+      "canonical": "Wild Bidder Limited",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "wild bidder limited bis entity list",
+      "date_added_first": ""
     },
     {
       "canonical": "Win Key Limited",
@@ -82824,6 +83771,51 @@
       "date_added_first": "2018-02-16"
     },
     {
+      "canonical": "ZData Cloud Technology Pte. Ltd.",
+      "aka": [
+        "Tera Global Technology Pte. Ltd.",
+        "ZData Cloud Technology"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "zdata cloud technology pte. ltd. tera global technology pte. ltd. zdata cloud technology bis entity list",
+      "date_added_first": ""
+    },
+    {
+      "canonical": "ZData Computility",
+      "aka": [
+        "Computility Technology (Malaysia) Sdn Bhd.",
+        "ZData Cloud Technology Pte. Ltd.",
+        "AIGC Technology (Malaysia) Sdn Bhd"
+      ],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "",
+          "cite": "",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "search": "zdata computility computility technology (malaysia) sdn bhd. zdata cloud technology pte. ltd. aigc technology (malaysia) sdn bhd bis entity list",
+      "date_added_first": ""
+    },
+    {
       "canonical": "ZM International Company Ltd.",
       "aka": [],
       "country": "",
@@ -84560,6 +85552,29 @@
       "last_archive": "",
       "search": "wuxi apptec co., ltd. wuxi apptec china dow § 1260h",
       "date_added_first": ""
+    },
+    {
+      "canonical": "Pt Megaspeed International",
+      "aka": [],
+      "country": "",
+      "subsidiaries": [],
+      "subsidiaries_note": false,
+      "memberships": [
+        {
+          "list": "bis-entity-list",
+          "category": "Entity List (EL) - Bureau of Industry and Security",
+          "date_added": "2026-11-25",
+          "cite": "91 FR 76149",
+          "listing_basis": "direct",
+          "source_url": "https://www.bis.gov/regulations/ear/744#supplement-4-744"
+        }
+      ],
+      "formerly_listed": true,
+      "removed_on": "2026-12-19",
+      "last_archive": "archive/2026-12-15.html",
+      "search": "pt megaspeed international bis entity list",
+      "date_added_first": "2026-11-25",
+      "last_archive_url": "https://docs.natsecnoir.com/ledger/archive/2026-12-15-20c13c3d.html"
     }
   ],
   "list_histories": {
@@ -87613,7 +88628,8 @@
     "2026-11-21.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-21-01576c9c.html",
     "2026-11-23.html": "https://docs.natsecnoir.com/ledger/archive/2026-11-23-df2b1fd8.html",
     "2026-12-01.html": "https://docs.natsecnoir.com/ledger/archive/2026-12-01-f2d08ea6.html",
-    "2026-12-15.html": "https://docs.natsecnoir.com/ledger/archive/2026-12-15-20c13c3d.html"
+    "2026-12-15.html": "https://docs.natsecnoir.com/ledger/archive/2026-12-15-20c13c3d.html",
+    "2026-12-19.html": "https://docs.natsecnoir.com/ledger/archive/2026-12-19-69b70ff5.html"
   },
-  "newest_archive_url": "https://docs.natsecnoir.com/ledger/archive/2026-12-15-20c13c3d.html"
+  "newest_archive_url": "https://docs.natsecnoir.com/ledger/archive/2026-12-19-69b70ff5.html"
 }
