@@ -393,6 +393,12 @@ body.col-resizing { cursor: col-resize; user-select: none; }
 .orders-page #ledger .src { display: block; margin-top: 3px; font: 11px var(--mono); color: var(--muted); }
 .orders-page #ledger .dl { font-family: var(--mono); font-size: 12px; }
 .orders-page #ledger thead th.wrap { white-space: normal; }
+/* FTC Privacy, Security & AI Orders (plan 2026-12-17-001 U12) */
+.ftc-page #ledger .topic { display: inline-block; margin: 0 4px 3px 0; font: 10.5px var(--sans); letter-spacing: .06em; text-transform: uppercase; border: 1px solid var(--line); padding: 1px 6px; }
+.ftc-page #ledger .topic.t-ai { border-color: var(--navy); }
+.ftc-page #ledger .basis { display: block; margin-top: 3px; font: 11px var(--sans); color: var(--muted); }
+.ftc-page #ledger tr.detail .order-missing { margin: 0 0 10px; font-style: italic; color: var(--muted); }
+.ftc-page #ledger tr.detail .case-link { margin: 10px 0 0; }
 .orders-page #ledger td.nobreak { overflow-wrap: normal; }
 #ledger tr.detail .history .rel.related { background: var(--navy); }
 /* notes under the orders table: break out to the table panel's width, like the header */

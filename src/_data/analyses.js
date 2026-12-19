@@ -8,7 +8,8 @@ const root = process.env.ANALYSES_DIR || "analyses";
 
 // The /analyses/ index lists cards in this editorial order, after the Supply-Chain Watch Lists card
 // (hard-coded first in analyses-index.njk). Unlisted analyses follow, newest first.
-const INDEX_ORDER = ["conditional-approvals", "team-telecom-agreements", "cfius-presidential-orders", "covered-list"];
+const INDEX_ORDER = ["conditional-approvals", "team-telecom-agreements", "cfius-presidential-orders",
+  "ftc-privacy-security-ai-orders", "covered-list"];
 
 function excerpt(mesh) {
   if (mesh.excerpt) return mesh.excerpt;

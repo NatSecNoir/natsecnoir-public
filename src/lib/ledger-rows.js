@@ -276,3 +276,60 @@ export function committeeRows(mesh, records) {
   rows.sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
   return rows;
 }
+
+// FTC Privacy, Security & AI Orders (profile "ftc-order", plan 2026-12-17-001 U12): case grain — one row per
+// matter from the accepted mesh entry, with every attached Record that is mirrored. A published member Record
+// that no row names yet shows as a pending placeholder, as on the other ledgers. "What it requires" says where
+// it comes from until the order text itself is in the file (R9); the row links the live ftc.gov case page only
+// once the editor has confirmed it (`case_url`).
+export const FTC_TOPIC_LABELS = { privacy: "Privacy", security: "Security", ai: "AI & algorithms" };
+const FTC_AUTHORITY_LABELS = { coppa: "COPPA", glba: "GLBA", "safeguards-rule": "Safeguards Rule",
+  hbnr: "Health Breach Notification Rule", fcra: "FCRA", rosca: "ROSCA", authority: "FTC authority" };
+const FTC_SOURCE_PHRASE = {
+  order: "", "FTC analysis": "per the FTC's analysis of the proposed order",
+  "DOJ announcement": "per the Justice Department's announcement", "court opinion": "per the court's opinion",
+  editor: "per the editor",
+};
+const FTC_KIND_LABEL = { order: "order", analysis: "FTC analysis", announcement: "DOJ announcement",
+  opinion: "court opinion", complaint: "complaint", other: "document" };
+
+export function ftcRows(mesh, records) {
+  const byId = new Map(records.map((r) => [r.id, r]));
+  const isMember = memberTest(mesh);
+  const named = new Set();
+  const rows = [];
+  for (const e of mesh.entries || []) {
+    const f = e.fields || {};
+    const docs = (f.documents || []).map((d) => {
+      named.add(d.record_id);
+      const r = byId.get(d.record_id);
+      if (!r) return null; // not mirrored (unpublished): never a dead link
+      return { id: r.id, kind: d.kind, kind_label: FTC_KIND_LABEL[d.kind] || "document", date: d.date || r.doc_date,
+               title: r.title, record_url: r.url, pdf_url: pdfOf(r) };
+    }).filter(Boolean);
+    if (!docs.length) continue; // a row whose Records are all unpublished stays off the page
+    const topics = (f.topics || []).map((t) => ({ slug: t, label: FTC_TOPIC_LABELS[t] || t }));
+    const authorities = (f.authorities || []).map((a) => FTC_AUTHORITY_LABELS[a] || a.toUpperCase());
+    const hasOrder = (f.documents || []).some((d) => d.kind === "order");
+    const company = f.company || e.label || docs[0].title;
+    rows.push({
+      id: e.key, date: f.date || docs[0].date, company, topics, authorities,
+      order_type: f.order_type || "", forum: f.forum || "", requires: e.text || "",
+      requires_source: FTC_SOURCE_PHRASE[f.requires_source] ?? "", order_missing: !hasOrder,
+      case_url: e.case_url || "", documents: docs.sort((a, b) => (a.date || "").localeCompare(b.date || "")),
+      placeholder: false,
+      search: [company, ...topics.map((t) => t.label), ...authorities, f.order_type, f.forum, e.text, e.key,
+        ...docs.map((d) => d.title)].filter(Boolean).join(" ").toLowerCase().replace(/\s+/g, " "),
+    });
+  }
+  for (const r of records.filter(isMember)) {
+    if (named.has(r.id)) continue;
+    rows.push({ id: r.id, date: r.doc_date, company: r.title, topics: [], authorities: [], order_type: "",
+      forum: "", requires: "", requires_source: "", order_missing: false, case_url: "",
+      documents: [{ id: r.id, kind: "other", kind_label: "document", date: r.doc_date, title: r.title,
+                    record_url: r.url, pdf_url: pdfOf(r) }],
+      placeholder: true, search: [r.title, r.docket].filter(Boolean).join(" ").toLowerCase() });
+  }
+  rows.sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.id.localeCompare(b.id));
+  return rows;
+}

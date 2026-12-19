@@ -1,0 +1,90 @@
+---
+layout: base.njk
+nav: analysis
+pagination:
+  data: ledgers.ftc
+  size: 1
+  alias: l
+permalink: "{{ l.url }}"
+eleventyComputed:
+  title: "{{ l.title }}"
+  description: "{{ l.excerpt }}"
+---
+<article class="ledger-page orders-page ftc-page">
+  <header class="lhead">
+  <div class="crumb"><a href="/">The file</a> › <a href="/analyses/">Analyses</a></div>
+  <h1>{{ l.title }}</h1>
+  <p class="sub">FTC orders on consumer privacy, data security, and AI and algorithms since December 2016 —
+    administrative consent orders and court-entered orders alike — one row per case, newest first, with each
+    order's documents attached to its case.</p>
+  <div class="meta-col">
+  <p class="stamp">Currency: last accepted change {{ l.currency_date or "—" }} · {{ l.count }} case{{ "s" if l.count != 1 }}{% if l.pending_records %} · {{ l.pending_records }} document{{ "s" if l.pending_records != 1 }} awaiting review{% endif %}.</p>
+  <p class="stamp-note">Topics come from fixed keyword rules applied to the FTC's own description of the case.
+    “What it requires” is the editor's reading of the order; until the order text itself is in the file, it
+    says which document it comes from. Fields not yet reviewed show as <span class="pending">pending</span>.</p>
+  </div>
+  </header>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter by company, topic, law, or what the order requires…" aria-label="Filter cases">
+    {% if l.topics.length %}
+    <div class="chip-group" data-group="topic">
+      <span class="grp-lbl">Topic</span>
+      {% for t in l.topics %}
+      <button class="chip" data-group="topic" data-list="{{ t.slug }}" aria-pressed="false">{{ t.label }}</button>
+      {% endfor %}
+    </div>
+    {% endif %}
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="scroll">
+  <table id="ledger" data-noun="cases">
+    <colgroup>
+      <col style="width:9%"><col style="width:22%"><col style="width:17%"><col style="width:9%">
+      <col style="width:10%"><col style="width:33%">
+    </colgroup>
+    <thead><tr>
+      <th data-key="date" aria-sort="descending"><span class="lab">Date</span></th>
+      <th data-key="company"><span class="lab">Company</span></th>
+      <th data-key="topics"><span class="lab">Topics</span></th>
+      <th data-key="type"><span class="lab">Order</span></th>
+      <th data-key="forum"><span class="lab">Forum</span></th>
+      <th data-key="requires"><span class="lab">What it requires</span></th>
+    </tr></thead>
+    <tbody>
+    {% for row in l.rows %}
+      <tr class="row{% if row.placeholder %} placeholder{% endif %}" data-search="{{ row.search }}" data-lists="{% for t in row.topics %}{{ t.slug }} {% endfor %}">
+        <td class="date">{{ row.date }}</td>
+        <td><button class="expand" aria-expanded="false" aria-label="Show details">+</button> {{ row.company }}</td>
+        <td>{% if row.placeholder %}<span class="pending">pending</span>{% else %}{% for t in row.topics %}<span class="topic t-{{ t.slug }}">{{ t.label }}</span>{% endfor %}{% if row.authorities.length %}<span class="basis">{{ row.authorities | join(" · ") }}</span>{% endif %}{% endif %}</td>
+        <td>{% if row.placeholder or not row.order_type %}<span class="pending">pending</span>{% else %}{{ row.order_type }}{% endif %}</td>
+        <td>{% if row.placeholder or not row.forum %}<span class="pending">pending</span>{% else %}{{ row.forum }}{% endif %}</td>
+        <td>{% if row.placeholder or not row.requires %}<span class="pending">pending</span>{% else %}{{ row.requires }}{% if row.requires_source %}<span class="basis">{{ row.requires_source }}</span>{% endif %}{% endif %}</td>
+      </tr>
+      <tr class="detail" hidden><td colspan="6">
+        {% if row.order_missing %}<p class="order-missing">The order's own text is not yet in the file; “what it requires” is {{ row.requires_source }}.</p>{% endif %}
+        <div class="history"><strong>Documents</strong>
+          <ul>
+          {% for d in row.documents %}
+            <li><span class="rel">{{ d.kind_label }}</span>{{ d.title }} · <span class="date">{{ d.date }}</span> · <a href="{{ d.record_url }}">record</a>{% if d.pdf_url %} · <a href="{{ d.pdf_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}</li>
+          {% endfor %}
+          </ul>
+        </div>
+        {% if row.case_url %}<p class="case-link">FTC case page: <a href="{{ row.case_url }}" target="_blank" rel="noopener">ftc.gov</a></p>{% endif %}
+      </td></tr>
+    {% endfor %}
+      <tr class="noresults" hidden><td colspan="6">No cases match the current filter.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="methodology">
+    <p>Rendered at build time from the mirrored Records and the analysis mesh. A case is keyed by its FTC file
+    number, or by its court docket until the file number is known. Records come from the Federal Register, the
+    Justice Department's press releases, and court filings on CourtListener; the FTC's own site is linked, not
+    copied. Exports (reviewed fields, with build timestamp): <a href="{{ l.url }}{{ l.id }}.csv">CSV</a> ·
+    <a href="{{ l.url }}{{ l.id }}.json">JSON</a>.</p>
+  </div>
+</article>
+<script src="/js/ledger.js" defer></script>

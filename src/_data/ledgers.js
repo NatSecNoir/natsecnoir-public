@@ -14,12 +14,12 @@
 // express a grain test — the same reason analyses.js returns a pre-filtered `pages` array.
 import loadRecords from "./records.js";
 import loadAnalyses from "./analyses.js";
-import { recordGrainRows, rowGrainRows, orderRows, committeeRows } from "../lib/ledger-rows.js";
+import { recordGrainRows, rowGrainRows, orderRows, committeeRows, ftcRows, FTC_TOPIC_LABELS } from "../lib/ledger-rows.js";
 import { EXPIRING_DAYS } from "../lib/approvals-status.js";
 
 export default function () {
   const analyses = loadAnalyses().all.filter((a) => a.kind === "ledger");
-  if (!analyses.length) return { all: [], byId: {}, recordGrain: [], rowGrain: [], orders: [], committee: [] };
+  if (!analyses.length) return { all: [], byId: {}, recordGrain: [], rowGrain: [], orders: [], committee: [], ftc: [] };
 
   const records = loadRecords().all;
   // Compute the build stamp once here, never at module import, so a long-lived process re-derives
@@ -32,13 +32,31 @@ export default function () {
   const rowGrain = [];
   const orders = [];
   const committee = [];
+  const ftc = [];
   for (const mesh of analyses) {
     const grain = mesh.grain || "record";
     // R14: the stamp is the last accepted change; fall back to currency_date only when a mesh has
     // never accepted anything, so a check run that accepts nothing does not move the stamp.
     const currency_date = mesh.last_changed || mesh.currency_date || "";
     let led;
-    if (grain === "row") {
+    if (mesh.profile === "ftc-order") {
+      // FTC Privacy, Security & AI Orders: case grain (one row per matter, many Records), its own template.
+      const rows = ftcRows(mesh, records);
+      const built_at = today.toISOString();
+      const cases = rows.filter((r) => !r.placeholder);
+      const exportRows = cases.map((r) => ({
+        id: r.id, date: r.date, company: r.company, topics: r.topics.map((t) => t.slug), authorities: r.authorities,
+        order_type: r.order_type, forum: r.forum, requires: r.requires, requires_source: r.requires_source || "order",
+        order_text_in_file: !r.order_missing, case_url: r.case_url,
+        documents: r.documents.map((d) => ({ kind: d.kind, date: d.date, record_url: d.record_url, pdf_url: d.pdf_url })),
+      }));
+      const topics = Object.entries(FTC_TOPIC_LABELS)
+        .map(([slug, label]) => ({ slug, label, n: cases.filter((r) => r.topics.some((t) => t.slug === slug)).length }))
+        .filter((t) => t.n);
+      led = { ...mesh, rows, count: cases.length, pending_records: rows.length - cases.length, topics, currency_date,
+              built_at, export_rows: exportRows, export_json: { built_at, currency_date, rows: exportRows } };
+      ftc.push(led);
+    } else if (grain === "row") {
       const rows = rowGrainRows(mesh, records, today);
       // Machine-readable export: accepted rows only (placeholders are un-extracted, so they carry
       // no status or models and are excluded from the CSV/JSON per R12).
@@ -101,5 +119,5 @@ export default function () {
     idIndex[mesh.id] = led;
   }
   all.sort((a, b) => (b.doc_date || "").localeCompare(a.doc_date || "") || b.id.localeCompare(a.id));
-  return { all, byId: idIndex, recordGrain, rowGrain, orders, committee };
+  return { all, byId: idIndex, recordGrain, rowGrain, orders, committee, ftc };
 }

@@ -261,6 +261,34 @@ const card = idx.match(/href="\/analyses\/fixture-ledger\/"[\s\S]*?<\/a>/);
 assert.ok(card, "the ledger has a card on the analyses index");
 assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row count, not the 7 overlay entries");
 
+// ---- FTC Privacy, Security & AI Orders (plan 2026-12-17-001 U12): case grain ----
+{
+  const ftc = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/index.html"), "utf8");
+  const main = (ftc.match(/<tr class="row[^"]*"[\s\S]*?<\/tr>/g) || []).map((r) => r.replace(/\s+/g, " "));
+  assert.equal(main.length, 3, "two cases plus one pending document; the all-unpublished case is left off");
+  assert.ok(!ftc.includes("Unpublished Co."), "a case with no mirrored Record is not shown");
+  assert.ok(!ftc.includes("unpublished-zz9999"), "an unmirrored document is never linked");
+  const bh = main.find((r) => r.includes("BetterHelp"));
+  assert.match(bh, /data-lists="privacy "/, "topic chips filter on the row's topics");
+  assert.ok(!bh.includes("per the FTC"), "a line read from the order carries no source note");
+  const bb = main.find((r) => r.includes("Blackbaud"));
+  assert.match(bb, /per the FTC&#39;s analysis of the proposed order|per the FTC's analysis of the proposed order/);
+  assert.match(bb, /GLBA/, "authority tag shown");
+  const pend = main.find((r) => r.includes("placeholder"));
+  assert.ok(pend && pend.includes("Disney"), "a published member no row names yet is a pending placeholder");
+  assert.match(ftc, /The order(&#39;|')s own text is not yet in the file/, "missing-order note on Blackbaud's detail");
+  assert.match(ftc, /cases-proceedings\/betterhelp/, "confirmed ftc.gov case link shown");
+  assert.match(ftc, /data-list="security"/, "topic chip for a topic in use");
+  assert.ok(!/data-list="ai"/.test(ftc), "no chip for a topic no shown case has");
+  const csv = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.csv"), "utf8").trim().split("\n");
+  assert.equal(csv.length, 3, "CSV: header plus the two shown cases");
+  const json = JSON.parse(fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.json"), "utf8"));
+  assert.deepEqual(json.rows.map((r) => r.order_text_in_file), [false, true]);
+  const card = fs.readFileSync(path.join(outFix, "analyses/index.html"), "utf8").match(/href="\/analyses\/fixture-ftc\/"[\s\S]*?<\/a>/);
+  assert.ok(card, "the FTC ledger has a tile on the analyses index");
+  assert.match(card[0], /<span class="gn">2<\/span>/, "the tile counts cases, not documents");
+}
+
 // ---- CFIUS presidential orders ledger (plan 2026-10-11-001, U4) ----
 const ord = fs.readFileSync(path.join(outFix, "analyses/fixture-orders/index.html"), "utf8");
 const ordMain = ord.match(/<tr class="row"[\s\S]*?<\/tr>/g) || [];

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "title": "FTC Privacy, Security & AI Orders",
+  "kind": "ledger", "grain": "row", "profile": "ftc-order", "feed": false,
+  "excerpt": "FTC orders on consumer privacy, data security, and AI and algorithms since December 2016.",
+  "membership": {"lists_all": ["ftc-order"]},
+  "currency_date": "2026-12-19", "last_changed": "2026-12-19",
+  "entries": [
+    {"key": "ftc-2023169", "kind": "case", "label": "BetterHelp, Inc.", "date": "2026-12-19", "updates": [], "source": "run",
+     "text": "Bans sharing consumers' health information for advertising and requires a $7.8 million payment.",
+     "definitions": [], "case_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/betterhelp",
+     "fields": {"company": "BetterHelp, Inc.", "date": "2023-07-07", "order_type": "consent", "forum": "administrative",
+                "topics": ["privacy"], "authorities": [], "requires_source": "order",
+                "record_id": "2023-03-14-fix-ftc-analysis-ft0001",
+                "documents": [{"record_id": "2023-03-14-fix-ftc-analysis-ft0001", "kind": "analysis", "date": "2023-03-14"},
+                              {"record_id": "2023-07-07-fix-ftc-order-ft0002", "kind": "order", "date": "2023-07-07"},
+                              {"record_id": "2023-08-01-unpublished-zz9999", "kind": "other", "date": "2023-08-01"}]}},
+    {"key": "ftc-2023181", "kind": "case", "label": "Blackbaud, Inc.", "date": "2026-12-19", "updates": [], "source": "run",
+     "text": "Requires deleting data it no longer needs and a comprehensive information security program.",
+     "definitions": [],
+     "fields": {"company": "Blackbaud, Inc.", "date": "2024-02-27", "order_type": "consent", "forum": "administrative",
+                "topics": ["privacy", "security"], "authorities": ["glba"], "requires_source": "FTC analysis",
+                "record_id": "2024-02-27-fix-ftc-analysis-ft0003",
+                "documents": [{"record_id": "2024-02-27-fix-ftc-analysis-ft0003", "kind": "analysis", "date": "2024-02-27"}]}},
+    {"key": "ftc-9999999", "kind": "case", "label": "Unpublished Co.", "date": "2026-12-19", "updates": [], "source": "run",
+     "text": "x", "definitions": [],
+     "fields": {"company": "Unpublished Co.", "topics": ["ai"], "documents": [{"record_id": "2023-08-01-unpublished-zz9999", "kind": "order"}]}}
+  ]
+}
