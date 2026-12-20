@@ -1,6 +1,51 @@
 {
- "count": 571,
+ "count": 572,
  "records": [
+  {
+   "id": "2026-12-19-select-committee-report-lays-out-roadmap-for-rev-9d3ef7",
+   "status": "approved",
+   "ingested_at": "2026-12-19T07:12:31Z",
+   "title": "Select Committee Report Lays Out Roadmap For Revitalizing Manufacturing in Critical Industries",
+   "issuing_body": "House Select Committee on the CCP",
+   "doc_type": "report",
+   "doc_date": "2026-12-18",
+   "docket": "",
+   "lists": [
+    "select-committee"
+   ],
+   "entities": [],
+   "source_url": "https://chinaselectcommittee.house.gov/media/reports/select-committee-report-lays-out-roadmap-for-revitalizing-manufacturing-in-critical-industries",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "9d3ef7d9f8d4e3d1e4dfd9ccec60b778e6df140b261dc33727d7cfb81408c9fd",
+   "approved_at": "2026-12-20T19:22:49Z",
+   "published_at": "2026-12-20T19:23:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-19T07:14:52Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-19-select-committee-report-lays-out-roadmap-for-rev-9d3ef7/source-9d3ef7d9.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
+   ]
+  },
   {
    "id": "2026-12-17-2423011-alphabetinc-complaint-10f3dc",
    "status": "approved",
