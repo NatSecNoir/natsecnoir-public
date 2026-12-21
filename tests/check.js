@@ -6,7 +6,7 @@ import vm from "node:vm";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
-import { rowGrainRows, partyOf } from "../src/lib/ledger-rows.js";
+import { rowGrainRows, partyOf, ftcMoney } from "../src/lib/ledger-rows.js";
 import { firstSentence } from "../src/lib/text.js";
 import { statusOf, daOfDocket, EXPIRING_DAYS, NO_MODELS_SENTINEL } from "../src/lib/approvals-status.js";
 
@@ -260,6 +260,69 @@ const idx = fs.readFileSync(path.join(outFix, "analyses/index.html"), "utf8");
 const card = idx.match(/href="\/analyses\/fixture-ledger\/"[\s\S]*?<\/a>/);
 assert.ok(card, "the ledger has a card on the analyses index");
 assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row count, not the 7 overlay entries");
+
+{
+  const cases = [["Civil penalty of FIVE BILLION dollars ($5,000,000,000.00), payable", "$5B"],
+    ["Civil penalty of two million two hundred and fifty thousand dollars ($2,250,000).", "$2.25M"],
+    ["Civil penalty: $275,000,000.", "$275M"], ["Consumer redress of $7.8 million.", "$7.8M"],
+    ["No money", "None"], ["Establish a data security program.", ""]];
+  for (const [line, want] of cases) assert.equal(ftcMoney(line), want, line);
+}
+// ---- FTC Privacy, Security & AI Orders (plans 2026-12-17-001, 2026-12-19-001): case grain ----
+{
+  const ftc = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/index.html"), "utf8");
+  const main = (ftc.match(/<tr class="row[^"]*"[\s\S]*?<\/tr>/g) || []).map((r) => r.replace(/\s+/g, " "));
+  const details = (ftc.match(/<tr class="detail"[\s\S]*?<\/tr>/g) || []).map((r) => r.replace(/\s+/g, " "));
+  assert.equal(main.length, 3, "three published cases; the all-unpublished case is left off");
+  assert.ok(!ftc.includes("Unpublished Co."), "a case with no mirrored Record is not shown");
+  assert.ok(!ftc.includes("unpublished-zz9999"), "an unmirrored document is never linked");
+  assert.ok(!ftc.includes("Conditional Approvals") && !ftc.includes("Docket / TT case"), "its own template, not another ledger's");
+  for (const h of ["Date", "Company", "Forum", "Legal authority", "Topics", "Money", "Links"]) {
+    assert.match(ftc, new RegExp(`<span class="lab">${h}</span>`), `column ${h}`);
+  }
+  assert.ok(!/<span class="lab">Order<\/span>/.test(ftc), "no Order column");
+  const bh = main.find((r) => r.includes("BetterHelp"));
+  const bhD = details[main.indexOf(bh)];
+  assert.match(bh, /<td class="money">\$7\.8M<\/td>/, "Money column: the first line's figure, shortened");
+  assert.match(main.find((r) => r.includes("Blackbaud")), /<td class="money">None<\/td>/, "\"No money\" shows None");
+  assert.match(main.find((r) => r.includes("Lab Co.")), /<td class="money">—<\/td>/, "no figure in the first line: a dash");
+  assert.ok(!/<span class="lab">What it requires<\/span>/.test(ftc) && !bh.includes("tcount"), "no What it requires column");
+  assert.match(bhD, /<strong>What it requires<\/strong>\s*<ul><li>Monetary judgment of \$7,800,000\.<\/li><li>Do not share/, "the lines in the detail row, money first");
+  assert.match(bh, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/">record<\/a>/, "Links: the current order, not the earlier analysis");
+  assert.match(bh, /FTC Act § 5 \(deception\); FTC Act § 5 \(unfairness\)/, "legal authority column");
+  assert.ok(!bh.includes("foldnote"), "a final consent order carries no badge");
+  assert.ok(!bhD.includes("source-note"), "a row read from the order carries no source note");
+  assert.match(bhD, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">Covered Information<\/a> · <span class="date">p\. 2<\/span>/,
+    "a key definition links to its page once the order's text is public");
+  assert.match(bhD, /earlier FTC analysis<\/span>[^<]*· <span class="date">2023-03-14/, "the superseded document is listed as earlier");
+  assert.match(bhD, /cases-proceedings\/betterhelp/, "confirmed ftc.gov case link shown");
+  const bb = main.find((r) => r.includes("Blackbaud"));
+  const bbD = details[main.indexOf(bb)];
+  assert.match(bb, /<span class="foldnote"><span class="b-proposed">Proposed<\/span> 2024-02-27 · comments by 2024-03-28<\/span>/, "Proposed under the company, with dates");
+  assert.match(bbD, /From the FTC(&#39;|')s analysis of the proposed order; the order(&#39;|')s text is not in yet\./, "analysis-only note");
+  assert.match(bbD, /<a href="\/records\/2024-02-27-fix-ftc-analysis-ft0003\/">Covered Information<\/a>/, "no public text: the link goes to the record");
+  assert.match(bbD, /worded differently from <a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">BetterHelp, Inc\. \(2023\)<\/a>/, "worded differently, linked");
+  const lab = main.find((r) => r.includes("Lab Co."));
+  assert.match(lab, /class="row withdrawn"/);
+  assert.match(lab, /b-withdrawn">Withdrawn<\/span> · <span class="b-vacated">Vacated<\/span>/, "Withdrawn and Vacated under the company");
+  assert.match(lab, /FTC → 11th Cir\./, "forum with its appeal");
+  assert.match(bb, /<td class="c-topics">Privacy · Security<\/td>/, "topics as plain text");
+  assert.ok(!/class="chip"/.test(ftc), "no chips: search only, as on the Team Telecom table");
+  assert.ok(!/stamp-note|methodology/.test(ftc), "only the opening paragraph of page copy");
+  const csv = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.csv"), "utf8").trim().split("\n");
+  assert.equal(csv.length, 4, "CSV: header plus the three shown cases");
+  assert.match(csv[0], /^id,date,company,status,order_type,forum,legal_authority,money,topics,requires,requires_from,key_definitions,case_url,record_url$/);
+  assert.ok(csv.some((l) => l.includes("Covered Information (p. 4) worded differently from BetterHelp, Inc. (2023)")), "CSV key definitions");
+  const json = JSON.parse(fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.json"), "utf8"));
+  const jb = json.rows.find((r) => r.company === "Blackbaud, Inc.");
+  assert.equal(jb.status, "proposed");
+  assert.equal(jb.requires_from, "From the FTC's analysis of the proposed order");
+  assert.deepEqual(jb.requires, ["No money", "Delete data it no longer needs.", "Maintain an information security program."]);
+  assert.equal(json.rows.find((r) => r.company === "BetterHelp, Inc.").requires_from, "order");
+  const card = fs.readFileSync(path.join(outFix, "analyses/index.html"), "utf8").match(/href="\/analyses\/fixture-ftc\/"[\s\S]*?<\/a>/);
+  assert.ok(card, "the FTC ledger has a tile on the analyses index");
+  assert.match(card[0], /<span class="gn">3<\/span>/, "the tile counts cases, not documents");
+}
 
 // ---- CFIUS presidential orders ledger (plan 2026-10-11-001, U4) ----
 const ord = fs.readFileSync(path.join(outFix, "analyses/fixture-orders/index.html"), "utf8");
