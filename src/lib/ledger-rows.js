@@ -277,21 +277,40 @@ export function committeeRows(mesh, records) {
   return rows;
 }
 
-// FTC Privacy, Security & AI Orders (profile "ftc-order", plan 2026-12-17-001 U12): case grain — one row per
-// matter from the accepted mesh entry, with every attached Record that is mirrored. A published member Record
-// that no row names yet shows as a pending placeholder, as on the other ledgers. "What it requires" says where
-// it comes from until the order text itself is in the file (R9); the row links the live ftc.gov case page only
-// once the editor has confirmed it (`case_url`).
+// FTC Privacy, Security & AI Orders (profile "ftc-order"; plans 2026-12-17-001, 2026-12-19-001): case grain —
+// one row per case from the accepted mesh entry, with every attached Record that is mirrored. Columns: Date ·
+// Company (badges) · Forum · Legal authority · Topics · What it requires (the entry's lines, money first). A
+// published member Record that no row names yet shows as a pending placeholder, as on the other ledgers.
+// Key definitions link to the order's page on its text view once the text is public, else to the record.
 export const FTC_TOPIC_LABELS = { privacy: "Privacy", security: "Security", ai: "AI & algorithms" };
-const FTC_AUTHORITY_LABELS = { coppa: "COPPA", glba: "GLBA", "safeguards-rule": "Safeguards Rule",
-  hbnr: "Health Breach Notification Rule", fcra: "FCRA", rosca: "ROSCA", authority: "FTC authority" };
-const FTC_SOURCE_PHRASE = {
-  order: "", "FTC analysis": "per the FTC's analysis of the proposed order",
-  "DOJ announcement": "per the Justice Department's announcement", "court opinion": "per the court's opinion",
-  editor: "per the editor",
+const FTC_SOURCE_NOTE = {
+  "FTC analysis": "From the FTC's analysis of the proposed order",
+  "DOJ announcement": "From the Justice Department's announcement",
+  "court opinion": "From the court's opinion",
 };
 const FTC_KIND_LABEL = { order: "order", analysis: "FTC analysis", announcement: "DOJ announcement",
   opinion: "court opinion", complaint: "complaint", other: "document" };
+
+function ftcPageLink(r, page) {
+  if (!r) return "";
+  return r.textUrl && page ? `${r.textUrl}#p${page}` : r.url;
+}
+
+function ftcBadges(f) {
+  const out = [];
+  const status = f.case_status === "withdrawn" ? "withdrawn"
+    : (f.documents || []).some((d) => d.kind === "order" && d.stage === "final" && (d.status || "current") === "current")
+      ? "final" : (f.documents || []).length ? "proposed" : "";
+  if (status === "proposed") {
+    const bits = [f.proposed_date, f.comment_by ? `comments by ${f.comment_by}` : ""].filter(Boolean);
+    out.push({ cls: "proposed", label: "Proposed", note: bits.join(" · ") });
+  }
+  if (status === "withdrawn") out.push({ cls: "withdrawn", label: "Withdrawn", note: "" });
+  if (f.order_type === "litigated" || f.order_type === "vacated") {
+    out.push({ cls: f.order_type, label: f.order_type === "vacated" ? "Vacated" : "Litigated", note: "" });
+  }
+  return { status, badges: out };
+}
 
 export function ftcRows(mesh, records) {
   const byId = new Map(records.map((r) => [r.id, r]));
@@ -305,29 +324,39 @@ export function ftcRows(mesh, records) {
       const r = byId.get(d.record_id);
       if (!r) return null; // not mirrored (unpublished): never a dead link
       return { id: r.id, kind: d.kind, kind_label: FTC_KIND_LABEL[d.kind] || "document", date: d.date || r.doc_date,
-               title: r.title, record_url: r.url, pdf_url: pdfOf(r) };
+               title: r.title, record_url: r.url, pdf_url: pdfOf(r), earlier: (d.status || "current") !== "current" };
     }).filter(Boolean);
     if (!docs.length) continue; // a row whose Records are all unpublished stays off the page
+    docs.sort((a, b) => (a.date || "").localeCompare(b.date || ""));
     const topics = (f.topics || []).map((t) => ({ slug: t, label: FTC_TOPIC_LABELS[t] || t }));
-    const authorities = (f.authorities || []).map((a) => FTC_AUTHORITY_LABELS[a] || a.toUpperCase());
-    const hasOrder = (f.documents || []).some((d) => d.kind === "order");
+    const lines = (e.text || "").split("\n").map((l) => l.trim()).filter(Boolean);
+    const { status, badges } = ftcBadges(f);
+    const keyDefs = (f.key_definitions || []).filter((k) => byId.has(k.record_id)).map((k) => {
+      const c = k.changed_from;
+      const was = c && byId.has(c.record_id)
+        ? { label: c.label, year: (c.date || "").slice(0, 4), url: ftcPageLink(byId.get(c.record_id), c.page) } : null;
+      return { term: k.term, page: k.page, url: ftcPageLink(byId.get(k.record_id), k.page), was };
+    });
     const company = f.company || e.label || docs[0].title;
+    const source_note = f.requires_source && f.requires_source !== "order" && f.requires_source !== "editor"
+      ? `${FTC_SOURCE_NOTE[f.requires_source] || `From the ${f.requires_source}`}; the order's text is not in yet.` : "";
     rows.push({
-      id: e.key, date: f.date || docs[0].date, company, topics, authorities,
-      order_type: f.order_type || "", forum: f.forum || "", requires: e.text || "",
-      requires_source: FTC_SOURCE_PHRASE[f.requires_source] ?? "", order_missing: !hasOrder,
-      case_url: e.case_url || "", documents: docs.sort((a, b) => (a.date || "").localeCompare(b.date || "")),
-      placeholder: false,
-      search: [company, ...topics.map((t) => t.label), ...authorities, f.order_type, f.forum, e.text, e.key,
-        ...docs.map((d) => d.title)].filter(Boolean).join(" ").toLowerCase().replace(/\s+/g, " "),
+      id: e.key, date: f.date || docs[0].date, company, badges, status, topics,
+      forum: f.forum_label || (f.forum === "administrative" ? "FTC" : ""), authority: f.authority || "",
+      lines, source_note, key_definitions: keyDefs, order_type: f.order_type || "",
+      case_url: e.case_url || "", documents: docs.filter((d) => !d.earlier), earlier: docs.filter((d) => d.earlier),
+      record_url: docs[0].record_url, placeholder: false,
+      search: [company, ...topics.map((t) => t.label), f.authority, f.forum_label, ...lines, e.key,
+        ...badges.map((b) => b.label), ...keyDefs.map((k) => k.term), ...docs.map((d) => d.title)]
+        .filter(Boolean).join(" ").toLowerCase().replace(/\s+/g, " "),
     });
   }
   for (const r of records.filter(isMember)) {
     if (named.has(r.id)) continue;
-    rows.push({ id: r.id, date: r.doc_date, company: r.title, topics: [], authorities: [], order_type: "",
-      forum: "", requires: "", requires_source: "", order_missing: false, case_url: "",
+    rows.push({ id: r.id, date: r.doc_date, company: r.title, badges: [], status: "", topics: [], forum: "",
+      authority: "", lines: [], source_note: "", key_definitions: [], order_type: "", case_url: "",
       documents: [{ id: r.id, kind: "other", kind_label: "document", date: r.doc_date, title: r.title,
-                    record_url: r.url, pdf_url: pdfOf(r) }],
+                    record_url: r.url, pdf_url: pdfOf(r) }], earlier: [], record_url: r.url,
       placeholder: true, search: [r.title, r.docket].filter(Boolean).join(" ").toLowerCase() });
   }
   rows.sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.id.localeCompare(b.id));

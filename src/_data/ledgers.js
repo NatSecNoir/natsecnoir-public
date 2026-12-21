@@ -45,16 +45,26 @@ export default function () {
       const built_at = today.toISOString();
       const cases = rows.filter((r) => !r.placeholder);
       const exportRows = cases.map((r) => ({
-        id: r.id, date: r.date, company: r.company, topics: r.topics.map((t) => t.slug), authorities: r.authorities,
-        order_type: r.order_type, forum: r.forum, requires: r.requires, requires_source: r.requires_source || "order",
-        order_text_in_file: !r.order_missing, case_url: r.case_url,
-        documents: r.documents.map((d) => ({ kind: d.kind, date: d.date, record_url: d.record_url, pdf_url: d.pdf_url })),
+        id: r.id, date: r.date, company: r.company, status: r.status, order_type: r.order_type, forum: r.forum,
+        legal_authority: r.authority, topics: r.topics.map((t) => t.slug), requires: r.lines,
+        requires_from: r.source_note ? r.source_note.split(";")[0] : "order",
+        key_definitions: r.key_definitions.map((k) => ({ term: k.term, page: k.page, url: k.url,
+          worded_differently_from: k.was ? `${k.was.label} (${k.was.year})` : "" })),
+        case_url: r.case_url,
+        documents: [...r.documents, ...r.earlier].map((d) => ({ kind: d.kind, date: d.date, earlier: d.earlier,
+          record_url: d.record_url, pdf_url: d.pdf_url })),
       }));
+      // CSV: one cell per field, lists joined (lines with " | ", topics and terms with "; ").
+      const csvRows = exportRows.map((r) => [r.id, r.date, r.company, r.status, r.order_type, r.forum,
+        r.legal_authority, r.topics.join("; "), r.requires.join(" | "), r.requires_from,
+        r.key_definitions.map((k) => `${k.term}${k.page ? ` (p. ${k.page})` : ""}`
+          + (k.worded_differently_from ? ` worded differently from ${k.worded_differently_from}` : "")).join("; "),
+        r.case_url, (r.documents.find((d) => !d.earlier) || {}).record_url || ""]);
       const topics = Object.entries(FTC_TOPIC_LABELS)
         .map(([slug, label]) => ({ slug, label, n: cases.filter((r) => r.topics.some((t) => t.slug === slug)).length }))
         .filter((t) => t.n);
       led = { ...mesh, rows, count: cases.length, pending_records: rows.length - cases.length, topics, currency_date,
-              built_at, export_rows: exportRows, export_json: { built_at, currency_date, rows: exportRows } };
+              built_at, export_rows: exportRows, csv_rows: csvRows, export_json: { built_at, currency_date, rows: exportRows } };
       ftc.push(led);
     } else if (grain === "row") {
       const rows = rowGrainRows(mesh, records, today);

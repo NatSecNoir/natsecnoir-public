@@ -261,32 +261,56 @@ const card = idx.match(/href="\/analyses\/fixture-ledger\/"[\s\S]*?<\/a>/);
 assert.ok(card, "the ledger has a card on the analyses index");
 assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row count, not the 7 overlay entries");
 
-// ---- FTC Privacy, Security & AI Orders (plan 2026-12-17-001 U12): case grain ----
+// ---- FTC Privacy, Security & AI Orders (plans 2026-12-17-001, 2026-12-19-001): case grain ----
 {
   const ftc = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/index.html"), "utf8");
   const main = (ftc.match(/<tr class="row[^"]*"[\s\S]*?<\/tr>/g) || []).map((r) => r.replace(/\s+/g, " "));
-  assert.equal(main.length, 3, "two cases plus one pending document; the all-unpublished case is left off");
+  const details = (ftc.match(/<tr class="detail"[\s\S]*?<\/tr>/g) || []).map((r) => r.replace(/\s+/g, " "));
+  assert.equal(main.length, 3, "three published cases; the all-unpublished case is left off");
   assert.ok(!ftc.includes("Unpublished Co."), "a case with no mirrored Record is not shown");
   assert.ok(!ftc.includes("unpublished-zz9999"), "an unmirrored document is never linked");
+  assert.ok(!ftc.includes("Conditional Approvals") && !ftc.includes("Docket / TT case"), "its own template, not another ledger's");
+  for (const h of ["Date", "Company", "Forum", "Legal authority", "Topics", "What it requires"]) {
+    assert.match(ftc, new RegExp(`<span class="lab">${h}</span>`), `column ${h}`);
+  }
+  assert.ok(!/<span class="lab">Order<\/span>/.test(ftc), "no Order column");
   const bh = main.find((r) => r.includes("BetterHelp"));
+  const bhD = details[main.indexOf(bh)];
   assert.match(bh, /data-lists="privacy "/, "topic chips filter on the row's topics");
-  assert.ok(!bh.includes("per the FTC"), "a line read from the order carries no source note");
+  assert.match(bh, /<ul class="lines"><li>Monetary judgment of \$7,800,000\.<\/li><li>Do not share/, "the lines, money first");
+  assert.match(bh, /FTC Act § 5 \(deception\); FTC Act § 5 \(unfairness\)/, "legal authority column");
+  assert.ok(!bh.includes("badge"), "a final consent order carries no badge");
+  assert.ok(!bh.includes("source-note"), "a row read from the order carries no source note");
+  assert.match(bhD, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">Covered Information<\/a> <span class="date">p\. 2<\/span>/,
+    "a key definition links to its page once the order's text is public");
+  assert.match(bhD, /Earlier documents[\s\S]*fix-ftc-analysis-ft0001/, "the superseded document is under Earlier documents");
+  assert.match(bhD, /cases-proceedings\/betterhelp/, "confirmed ftc.gov case link shown");
   const bb = main.find((r) => r.includes("Blackbaud"));
-  assert.match(bb, /per the FTC&#39;s analysis of the proposed order|per the FTC's analysis of the proposed order/);
-  assert.match(bb, /GLBA/, "authority tag shown");
-  const pend = main.find((r) => r.includes("placeholder"));
-  assert.ok(pend && pend.includes("Disney"), "a published member no row names yet is a pending placeholder");
-  assert.match(ftc, /The order(&#39;|')s own text is not yet in the file/, "missing-order note on Blackbaud's detail");
-  assert.match(ftc, /cases-proceedings\/betterhelp/, "confirmed ftc.gov case link shown");
+  const bbD = details[main.indexOf(bb)];
+  assert.match(bb, /<span class="badge b-proposed">Proposed<\/span><span class="basis">2024-02-27 · comments by 2024-03-28<\/span>/, "Proposed badge with dates");
+  assert.match(bb, /From the FTC(&#39;|')s analysis of the proposed order; the order(&#39;|')s text is not in yet\./, "analysis-only note");
+  assert.match(bbD, /<a href="\/records\/2024-02-27-fix-ftc-analysis-ft0003\/">Covered Information<\/a>/, "no public text: the link goes to the record");
+  assert.match(bbD, /worded differently from <a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">BetterHelp, Inc\. \(2023\)<\/a>/, "worded differently, linked");
+  const lab = main.find((r) => r.includes("Lab Co."));
+  assert.match(lab, /class="row withdrawn"/);
+  assert.match(lab, /b-withdrawn">Withdrawn<\/span>.*b-vacated">Vacated<\/span>/, "Withdrawn and Vacated badges");
+  assert.match(lab, /FTC → 11th Cir\./, "forum with its appeal");
   assert.match(ftc, /data-list="security"/, "topic chip for a topic in use");
   assert.ok(!/data-list="ai"/.test(ftc), "no chip for a topic no shown case has");
+  assert.ok(!/stamp-note|methodology/.test(ftc), "only the opening paragraph of page copy");
   const csv = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.csv"), "utf8").trim().split("\n");
-  assert.equal(csv.length, 3, "CSV: header plus the two shown cases");
+  assert.equal(csv.length, 4, "CSV: header plus the three shown cases");
+  assert.match(csv[0], /^id,date,company,status,order_type,forum,legal_authority,topics,requires,requires_from,key_definitions,case_url,record_url$/);
+  assert.ok(csv.some((l) => l.includes("Covered Information (p. 4) worded differently from BetterHelp, Inc. (2023)")), "CSV key definitions");
   const json = JSON.parse(fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.json"), "utf8"));
-  assert.deepEqual(json.rows.map((r) => r.order_text_in_file), [false, true]);
+  const jb = json.rows.find((r) => r.company === "Blackbaud, Inc.");
+  assert.equal(jb.status, "proposed");
+  assert.equal(jb.requires_from, "From the FTC's analysis of the proposed order");
+  assert.deepEqual(jb.requires, ["No money", "Delete data it no longer needs.", "Maintain an information security program."]);
+  assert.equal(json.rows.find((r) => r.company === "BetterHelp, Inc.").requires_from, "order");
   const card = fs.readFileSync(path.join(outFix, "analyses/index.html"), "utf8").match(/href="\/analyses\/fixture-ftc\/"[\s\S]*?<\/a>/);
   assert.ok(card, "the FTC ledger has a tile on the analyses index");
-  assert.match(card[0], /<span class="gn">2<\/span>/, "the tile counts cases, not documents");
+  assert.match(card[0], /<span class="gn">3<\/span>/, "the tile counts cases, not documents");
 }
 
 // ---- CFIUS presidential orders ledger (plan 2026-10-11-001, U4) ----

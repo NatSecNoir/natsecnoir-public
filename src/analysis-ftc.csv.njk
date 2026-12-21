@@ -6,7 +6,7 @@ pagination:
 permalink: "{{ l.url }}{{ l.id }}.csv"
 eleventyExcludeFromCollections: true
 ---
-{{ ["id","date","company","topics","authorities","order_type","forum","requires","requires_source","order_text_in_file","case_url"] | csv | safe }}
-{%- for r in l.export_rows %}
-{{ [r.id, r.date, r.company, r.topics | join("; "), r.authorities | join("; "), r.order_type, r.forum, r.requires, r.requires_source, r.order_text_in_file, r.case_url] | csv | safe }}
+{{ ["id","date","company","status","order_type","forum","legal_authority","topics","requires","requires_from","key_definitions","case_url","record_url"] | csv | safe }}
+{%- for r in l.csv_rows %}
+{{ r | csv | safe }}
 {%- endfor %}

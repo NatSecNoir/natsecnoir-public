@@ -393,12 +393,22 @@ body.col-resizing { cursor: col-resize; user-select: none; }
 .orders-page #ledger .src { display: block; margin-top: 3px; font: 11px var(--mono); color: var(--muted); }
 .orders-page #ledger .dl { font-family: var(--mono); font-size: 12px; }
 .orders-page #ledger thead th.wrap { white-space: normal; }
-/* FTC Privacy, Security & AI Orders (plan 2026-12-17-001 U12) */
+/* FTC Privacy, Security & AI Orders (plans 2026-12-17-001, 2026-12-19-001) */
 .ftc-page #ledger .topic { display: inline-block; margin: 0 4px 3px 0; font: 10.5px var(--sans); letter-spacing: .06em; text-transform: uppercase; border: 1px solid var(--line); padding: 1px 6px; }
 .ftc-page #ledger .topic.t-ai { border-color: var(--navy); }
+.ftc-page #ledger .badge { display: inline-block; margin: 0 0 0 6px; font: 10.5px var(--sans); letter-spacing: .06em; text-transform: uppercase; padding: 1px 6px; border: 1px solid var(--navy); color: var(--navy); vertical-align: 1px; }
+.ftc-page #ledger .badge.b-vacated, .ftc-page #ledger .badge.b-withdrawn { border-color: var(--muted); color: var(--muted); }
 .ftc-page #ledger .basis { display: block; margin-top: 3px; font: 11px var(--sans); color: var(--muted); }
-.ftc-page #ledger tr.detail .order-missing { margin: 0 0 10px; font-style: italic; color: var(--muted); }
+.ftc-page #ledger ul.lines { margin: 0; padding-left: 1.1em; }
+.ftc-page #ledger ul.lines li { margin: 0 0 3px; }
+.ftc-page #ledger tr.withdrawn td { color: var(--muted); }
+.ftc-page #ledger tr.detail .keydefs { margin: 0 0 10px; }
 .ftc-page #ledger tr.detail .case-link { margin: 10px 0 0; }
+.ftc-page #ledger tr.detail .topics-mobile { display: none; margin: 0 0 10px; }
+@media (max-width: 720px) {
+  .ftc-page #ledger .c-topics { display: none; }
+  .ftc-page #ledger tr.detail .topics-mobile { display: block; }
+}
 .orders-page #ledger td.nobreak { overflow-wrap: normal; }
 #ledger tr.detail .history .rel.related { background: var(--navy); }
 /* notes under the orders table: break out to the table panel's width, like the header */
