@@ -270,33 +270,34 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.ok(!ftc.includes("Unpublished Co."), "a case with no mirrored Record is not shown");
   assert.ok(!ftc.includes("unpublished-zz9999"), "an unmirrored document is never linked");
   assert.ok(!ftc.includes("Conditional Approvals") && !ftc.includes("Docket / TT case"), "its own template, not another ledger's");
-  for (const h of ["Date", "Company", "Forum", "Legal authority", "Topics", "What it requires"]) {
+  for (const h of ["Date", "Company", "Forum", "Legal authority", "Topics", "What it requires", "Links"]) {
     assert.match(ftc, new RegExp(`<span class="lab">${h}</span>`), `column ${h}`);
   }
   assert.ok(!/<span class="lab">Order<\/span>/.test(ftc), "no Order column");
   const bh = main.find((r) => r.includes("BetterHelp"));
   const bhD = details[main.indexOf(bh)];
-  assert.match(bh, /data-lists="privacy "/, "topic chips filter on the row's topics");
-  assert.match(bh, /<ul class="lines"><li>Monetary judgment of \$7,800,000\.<\/li><li>Do not share/, "the lines, money first");
+  assert.match(bh, /<span class="tcount">3 lines<\/span>/, "the cell counts the lines, as Team Telecom counts bullets");
+  assert.match(bhD, /<strong>What it requires<\/strong>\s*<ul><li>Monetary judgment of \$7,800,000\.<\/li><li>Do not share/, "the lines in the detail row, money first");
+  assert.match(bh, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/">record<\/a>/, "Links: the current order, not the earlier analysis");
   assert.match(bh, /FTC Act § 5 \(deception\); FTC Act § 5 \(unfairness\)/, "legal authority column");
-  assert.ok(!bh.includes("badge"), "a final consent order carries no badge");
-  assert.ok(!bh.includes("source-note"), "a row read from the order carries no source note");
-  assert.match(bhD, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">Covered Information<\/a> <span class="date">p\. 2<\/span>/,
+  assert.ok(!bh.includes("foldnote"), "a final consent order carries no badge");
+  assert.ok(!bhD.includes("source-note"), "a row read from the order carries no source note");
+  assert.match(bhD, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">Covered Information<\/a> · <span class="date">p\. 2<\/span>/,
     "a key definition links to its page once the order's text is public");
-  assert.match(bhD, /Earlier documents[\s\S]*fix-ftc-analysis-ft0001/, "the superseded document is under Earlier documents");
+  assert.match(bhD, /earlier FTC analysis<\/span>[^<]*· <span class="date">2023-03-14/, "the superseded document is listed as earlier");
   assert.match(bhD, /cases-proceedings\/betterhelp/, "confirmed ftc.gov case link shown");
   const bb = main.find((r) => r.includes("Blackbaud"));
   const bbD = details[main.indexOf(bb)];
-  assert.match(bb, /<span class="badge b-proposed">Proposed<\/span><span class="basis">2024-02-27 · comments by 2024-03-28<\/span>/, "Proposed badge with dates");
-  assert.match(bb, /From the FTC(&#39;|')s analysis of the proposed order; the order(&#39;|')s text is not in yet\./, "analysis-only note");
+  assert.match(bb, /<span class="foldnote"><span class="b-proposed">Proposed<\/span> 2024-02-27 · comments by 2024-03-28<\/span>/, "Proposed under the company, with dates");
+  assert.match(bbD, /From the FTC(&#39;|')s analysis of the proposed order; the order(&#39;|')s text is not in yet\./, "analysis-only note");
   assert.match(bbD, /<a href="\/records\/2024-02-27-fix-ftc-analysis-ft0003\/">Covered Information<\/a>/, "no public text: the link goes to the record");
   assert.match(bbD, /worded differently from <a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">BetterHelp, Inc\. \(2023\)<\/a>/, "worded differently, linked");
   const lab = main.find((r) => r.includes("Lab Co."));
   assert.match(lab, /class="row withdrawn"/);
-  assert.match(lab, /b-withdrawn">Withdrawn<\/span>.*b-vacated">Vacated<\/span>/, "Withdrawn and Vacated badges");
+  assert.match(lab, /b-withdrawn">Withdrawn<\/span> · <span class="b-vacated">Vacated<\/span>/, "Withdrawn and Vacated under the company");
   assert.match(lab, /FTC → 11th Cir\./, "forum with its appeal");
-  assert.match(ftc, /data-list="security"/, "topic chip for a topic in use");
-  assert.ok(!/data-list="ai"/.test(ftc), "no chip for a topic no shown case has");
+  assert.match(bb, /<td class="c-topics">Privacy · Security<\/td>/, "topics as plain text");
+  assert.ok(!/class="chip"/.test(ftc), "no chips: search only, as on the Team Telecom table");
   assert.ok(!/stamp-note|methodology/.test(ftc), "only the opening paragraph of page copy");
   const csv = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.csv"), "utf8").trim().split("\n");
   assert.equal(csv.length, 4, "CSV: header plus the three shown cases");

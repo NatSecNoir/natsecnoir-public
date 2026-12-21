@@ -10,13 +10,14 @@ eleventyComputed:
   title: "{{ l.title }}"
   description: "{{ l.excerpt }}"
 ---
-<article class="ledger-page orders-page ftc-page">
+<article class="ledger-page ftc-page">
   <header class="lhead">
   <div class="crumb"><a href="/">The file</a> › <a href="/analyses/">Analyses</a></div>
   <h1>{{ l.title }}</h1>
   <p class="sub">FTC orders on privacy, data security, and AI and algorithms, from administrative decisions and
     federal courts. One row per case, newest first. A row follows the case's final order. Until the order is
     final, the proposed order stands in and is marked Proposed.</p>
+
   <div class="meta-col">
   <p class="stamp">Currency: last accepted change {{ l.currency_date or "—" }} · {{ l.count }} case{{ "s" if l.count != 1 }}{% if l.pending_records %} · {{ l.pending_records }} document{{ "s" if l.pending_records != 1 }} awaiting review{% endif %} · <a href="{{ l.url }}{{ l.id }}.csv">CSV</a> · <a href="{{ l.url }}{{ l.id }}.json">JSON</a></p>
   </div>
@@ -24,22 +25,14 @@ eleventyComputed:
 
   <div class="controls">
     <input id="q" type="search" placeholder="Filter by company, court, law, topic, or what the order requires…" aria-label="Filter cases">
-    {% if l.topics.length %}
-    <div class="chip-group" data-group="topic">
-      <span class="grp-lbl">Topic</span>
-      {% for t in l.topics %}
-      <button class="chip" data-group="topic" data-list="{{ t.slug }}" aria-pressed="false">{{ t.label }}</button>
-      {% endfor %}
-    </div>
-    {% endif %}
     <span class="count" id="count"></span>
   </div>
 
   <div class="scroll">
   <table id="ledger" data-noun="cases">
     <colgroup>
-      <col style="width:9%"><col style="width:17%"><col style="width:9%"><col style="width:16%">
-      <col class="c-topics" style="width:10%"><col style="width:39%">
+      <col style="width:9%"><col style="width:23%"><col style="width:11%"><col style="width:22%">
+      <col class="c-topics" style="width:12%"><col style="width:12%"><col style="width:11%">
     </colgroup>
     <thead><tr>
       <th data-key="date" aria-sort="descending"><span class="lab">Date</span></th>
@@ -48,24 +41,31 @@ eleventyComputed:
       <th data-key="authority"><span class="lab">Legal authority</span></th>
       <th data-key="topics" class="c-topics"><span class="lab">Topics</span></th>
       <th data-key="requires"><span class="lab">What it requires</span></th>
+      <th data-key="links"><span class="lab">Links</span></th>
     </tr></thead>
     <tbody>
     {% for row in l.rows %}
-      <tr class="row{% if row.placeholder %} placeholder{% endif %}{% if row.status == 'withdrawn' %} withdrawn{% endif %}" data-search="{{ row.search }}" data-lists="{% for t in row.topics %}{{ t.slug }} {% endfor %}">
+      <tr class="row{% if row.status == 'withdrawn' %} withdrawn{% endif %}" data-search="{{ row.search }}">
         <td class="date">{{ row.date }}</td>
-        <td><button class="expand" aria-expanded="false" aria-label="Show details">+</button> {{ row.company }}{% for b in row.badges %}<span class="badge b-{{ b.cls }}">{{ b.label }}</span>{% if b.note %}<span class="basis">{{ b.note }}</span>{% endif %}{% endfor %}</td>
-        <td class="nobreak">{% if row.placeholder or not row.forum %}<span class="pending">pending</span>{% else %}{{ row.forum }}{% endif %}</td>
+        <td><button class="expand" aria-expanded="false" aria-label="Show details">+</button> {{ row.company }}{% if row.badges.length %}<span class="foldnote">{% for b in row.badges %}<span class="b-{{ b.cls }}">{{ b.label }}</span>{% if b.note %} {{ b.note }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</span>{% endif %}</td>
+        <td>{% if row.placeholder or not row.forum %}<span class="pending">pending</span>{% else %}{{ row.forum }}{% endif %}</td>
         <td>{% if row.placeholder or not row.authority %}<span class="pending">pending</span>{% else %}{{ row.authority }}{% endif %}</td>
-        <td class="c-topics">{% if row.placeholder %}<span class="pending">pending</span>{% else %}{% for t in row.topics %}<span class="topic t-{{ t.slug }}">{{ t.label }}</span>{% endfor %}{% endif %}</td>
-        <td>{% if row.placeholder or not row.lines.length %}<span class="pending">pending</span>{% else %}<ul class="lines">{% for x in row.lines %}<li>{{ x }}</li>{% endfor %}</ul>{% if row.source_note %}<span class="basis source-note">{{ row.source_note }}</span>{% endif %}{% endif %}</td>
+        <td class="c-topics">{% if row.placeholder %}<span class="pending">pending</span>{% else %}{% for t in row.topics %}{{ t.label }}{% if not loop.last %} · {% endif %}{% endfor %}{% if not row.topics.length %}—{% endif %}{% endif %}</td>
+        <td>{% if row.placeholder or not row.lines.length %}<span class="pending">pending</span>{% else %}<span class="tcount">{{ row.lines.length }} line{{ "s" if row.lines.length != 1 }}</span>{% endif %}</td>
+        <td><a href="{{ row.record_url }}">record</a>{% if row.pdf_url %} · <a href="{{ row.pdf_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}</td>
       </tr>
-      <tr class="detail" hidden><td colspan="6">
-        {% if row.topics.length %}<p class="topics-mobile"><strong>Topics</strong> {% for t in row.topics %}<span class="topic t-{{ t.slug }}">{{ t.label }}</span>{% endfor %}</p>{% endif %}
+      <tr class="detail" hidden><td colspan="7">
+        <div class="terms{% if row.placeholder or not row.lines.length %} pending-note{% endif %}">
+          <strong>What it requires</strong>
+          {% if row.placeholder or not row.lines.length %}<span class="pending">Not yet read or accepted.</span>
+          {% else %}<ul>{% for x in row.lines %}<li>{{ x }}</li>{% endfor %}</ul>{% if row.source_note %}<p class="mute source-note">{{ row.source_note }}</p>{% endif %}{% endif %}
+        </div>
+        {% if row.topics.length %}<p class="topics-mobile"><strong>Topics</strong> {% for t in row.topics %}{{ t.label }}{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
         {% if row.key_definitions.length %}
-        <div class="keydefs"><strong>Key definitions</strong>
+        <div class="history keydefs"><strong>Key definitions</strong>
           <ul>
           {% for k in row.key_definitions %}
-            <li><a href="{{ k.url }}">{{ k.term }}</a>{% if k.page %} <span class="date">p. {{ k.page }}</span>{% endif %}{% if k.was %} · worded differently from <a href="{{ k.was.url }}">{{ k.was.label }}{% if k.was.year %} ({{ k.was.year }}){% endif %}</a>{% endif %}</li>
+            <li><a href="{{ k.url }}">{{ k.term }}</a>{% if k.page %} · <span class="date">p. {{ k.page }}</span>{% endif %}{% if k.was %} · worded differently from <a href="{{ k.was.url }}">{{ k.was.label }}{% if k.was.year %} ({{ k.was.year }}){% endif %}</a>{% endif %}</li>
           {% endfor %}
           </ul>
         </div>
@@ -75,21 +75,15 @@ eleventyComputed:
           {% for d in row.documents %}
             <li><span class="rel">{{ d.kind_label }}</span>{{ d.title }} · <span class="date">{{ d.date }}</span> · <a href="{{ d.record_url }}">record</a>{% if d.pdf_url %} · <a href="{{ d.pdf_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}</li>
           {% endfor %}
-          </ul>
-        </div>
-        {% if row.earlier.length %}
-        <div class="history earlier"><strong>Earlier documents</strong>
-          <ul>
           {% for d in row.earlier %}
-            <li><span class="rel superseded">{{ d.kind_label }}</span>{{ d.title }} · <span class="date">{{ d.date }}</span> · <a href="{{ d.record_url }}">record</a>{% if d.pdf_url %} · <a href="{{ d.pdf_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}</li>
+            <li><span class="rel companion">earlier {{ d.kind_label }}</span>{{ d.title }} · <span class="date">{{ d.date }}</span> · <a href="{{ d.record_url }}">record</a>{% if d.pdf_url %} · <a href="{{ d.pdf_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}</li>
           {% endfor %}
           </ul>
         </div>
-        {% endif %}
         {% if row.case_url %}<p class="case-link">FTC case page: <a href="{{ row.case_url }}" target="_blank" rel="noopener">ftc.gov</a></p>{% endif %}
       </td></tr>
     {% endfor %}
-      <tr class="noresults" hidden><td colspan="6">No cases match the current filter.</td></tr>
+      <tr class="noresults" hidden><td colspan="7">No cases match the current filter.</td></tr>
     </tbody>
   </table>
   </div>

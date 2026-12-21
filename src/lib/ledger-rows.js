@@ -337,6 +337,9 @@ export function ftcRows(mesh, records) {
         ? { label: c.label, year: (c.date || "").slice(0, 4), url: ftcPageLink(byId.get(c.record_id), c.page) } : null;
       return { term: k.term, page: k.page, url: ftcPageLink(byId.get(k.record_id), k.page), was };
     });
+    // Links column: the current order if it is in, else the newest current document.
+    const current = docs.filter((d) => !d.earlier);
+    const main = current.find((d) => d.kind === "order") || current[current.length - 1];
     const company = f.company || e.label || docs[0].title;
     const source_note = f.requires_source && f.requires_source !== "order" && f.requires_source !== "editor"
       ? `${FTC_SOURCE_NOTE[f.requires_source] || `From the ${f.requires_source}`}; the order's text is not in yet.` : "";
@@ -345,7 +348,7 @@ export function ftcRows(mesh, records) {
       forum: f.forum_label || (f.forum === "administrative" ? "FTC" : ""), authority: f.authority || "",
       lines, source_note, key_definitions: keyDefs, order_type: f.order_type || "",
       case_url: e.case_url || "", documents: docs.filter((d) => !d.earlier), earlier: docs.filter((d) => d.earlier),
-      record_url: docs[0].record_url, placeholder: false,
+      record_url: (main || docs[0]).record_url, pdf_url: (main || docs[0]).pdf_url, placeholder: false,
       search: [company, ...topics.map((t) => t.label), f.authority, f.forum_label, ...lines, e.key,
         ...badges.map((b) => b.label), ...keyDefs.map((k) => k.term), ...docs.map((d) => d.title)]
         .filter(Boolean).join(" ").toLowerCase().replace(/\s+/g, " "),
@@ -356,7 +359,7 @@ export function ftcRows(mesh, records) {
     rows.push({ id: r.id, date: r.doc_date, company: r.title, badges: [], status: "", topics: [], forum: "",
       authority: "", lines: [], source_note: "", key_definitions: [], order_type: "", case_url: "",
       documents: [{ id: r.id, kind: "other", kind_label: "document", date: r.doc_date, title: r.title,
-                    record_url: r.url, pdf_url: pdfOf(r) }], earlier: [], record_url: r.url,
+                    record_url: r.url, pdf_url: pdfOf(r) }], earlier: [], record_url: r.url, pdf_url: pdfOf(r),
       placeholder: true, search: [r.title, r.docket].filter(Boolean).join(" ").toLowerCase() });
   }
   rows.sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.id.localeCompare(b.id));
