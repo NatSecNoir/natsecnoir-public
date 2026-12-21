@@ -291,6 +291,22 @@ const FTC_SOURCE_NOTE = {
 const FTC_KIND_LABEL = { order: "order", analysis: "FTC analysis", announcement: "DOJ announcement",
   opinion: "court opinion", complaint: "complaint", other: "document" };
 
+// The Money column: the first dollar figure of the first line (the reading puts money first), shortened
+// ("$275M", "$5B", "$2.25M"); "None" when the line says no money; blank when neither. Code only.
+export function ftcMoney(first) {
+  const line = first || "";
+  if (/^\s*no (money|monetary)/i.test(line)) return "None";
+  const m = line.match(/\$\s?([\d,]+(?:\.\d+)?)(?:\s*(million|billion|thousand))?/i);
+  if (!m) return "";
+  const mult = { thousand: 1e3, million: 1e6, billion: 1e9 }[(m[2] || "").toLowerCase()] || 1;
+  const n = parseFloat(m[1].replace(/,/g, "")) * mult;
+  const short = (v, unit) => `$${+(v.toFixed(2))}${unit}`;
+  if (n >= 1e9) return short(n / 1e9, "B");
+  if (n >= 1e6) return short(n / 1e6, "M");
+  if (n >= 1e3) return short(n / 1e3, "K");
+  return `$${n}`;
+}
+
 function ftcPageLink(r, page) {
   if (!r) return "";
   return r.textUrl && page ? `${r.textUrl}#p${page}` : r.url;
@@ -346,7 +362,7 @@ export function ftcRows(mesh, records) {
     rows.push({
       id: e.key, date: f.date || docs[0].date, company, badges, status, topics,
       forum: f.forum_label || (f.forum === "administrative" ? "FTC" : ""), authority: f.authority || "",
-      lines, source_note, key_definitions: keyDefs, order_type: f.order_type || "",
+      lines, money: ftcMoney(lines[0]), source_note, key_definitions: keyDefs, order_type: f.order_type || "",
       case_url: e.case_url || "", documents: docs.filter((d) => !d.earlier), earlier: docs.filter((d) => d.earlier),
       record_url: (main || docs[0]).record_url, pdf_url: (main || docs[0]).pdf_url, placeholder: false,
       search: [company, ...topics.map((t) => t.label), f.authority, f.forum_label, ...lines, e.key,
@@ -357,7 +373,7 @@ export function ftcRows(mesh, records) {
   for (const r of records.filter(isMember)) {
     if (named.has(r.id)) continue;
     rows.push({ id: r.id, date: r.doc_date, company: r.title, badges: [], status: "", topics: [], forum: "",
-      authority: "", lines: [], source_note: "", key_definitions: [], order_type: "", case_url: "",
+      authority: "", lines: [], money: "", source_note: "", key_definitions: [], order_type: "", case_url: "",
       documents: [{ id: r.id, kind: "other", kind_label: "document", date: r.doc_date, title: r.title,
                     record_url: r.url, pdf_url: pdfOf(r) }], earlier: [], record_url: r.url, pdf_url: pdfOf(r),
       placeholder: true, search: [r.title, r.docket].filter(Boolean).join(" ").toLowerCase() });

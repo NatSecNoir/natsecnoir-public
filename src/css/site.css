@@ -396,6 +396,7 @@ body.col-resizing { cursor: col-resize; user-select: none; }
 /* FTC Privacy, Security & AI Orders: the Team Telecom table's look (editor 2026-12-20) */
 .ftc-page #ledger .foldnote .b-proposed { color: var(--navy); font-weight: 600; }
 .ftc-page #ledger tr.withdrawn td { color: var(--muted); }
+.ftc-page #ledger td.money { font: 12px var(--mono); white-space: nowrap; }
 .ftc-page #ledger tr.detail .source-note { margin: 4px 0 0; font-size: 13px; }
 .ftc-page #ledger tr.detail .case-link { margin: 10px 0 0; }
 .ftc-page #ledger tr.detail .topics-mobile { display: none; margin: 0 0 10px; }

@@ -6,7 +6,7 @@ import vm from "node:vm";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
-import { rowGrainRows, partyOf } from "../src/lib/ledger-rows.js";
+import { rowGrainRows, partyOf, ftcMoney } from "../src/lib/ledger-rows.js";
 import { firstSentence } from "../src/lib/text.js";
 import { statusOf, daOfDocket, EXPIRING_DAYS, NO_MODELS_SENTINEL } from "../src/lib/approvals-status.js";
 
@@ -261,6 +261,13 @@ const card = idx.match(/href="\/analyses\/fixture-ledger\/"[\s\S]*?<\/a>/);
 assert.ok(card, "the ledger has a card on the analyses index");
 assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row count, not the 7 overlay entries");
 
+{
+  const cases = [["Civil penalty of FIVE BILLION dollars ($5,000,000,000.00), payable", "$5B"],
+    ["Civil penalty of two million two hundred and fifty thousand dollars ($2,250,000).", "$2.25M"],
+    ["Civil penalty: $275,000,000.", "$275M"], ["Consumer redress of $7.8 million.", "$7.8M"],
+    ["No money", "None"], ["Establish a data security program.", ""]];
+  for (const [line, want] of cases) assert.equal(ftcMoney(line), want, line);
+}
 // ---- FTC Privacy, Security & AI Orders (plans 2026-12-17-001, 2026-12-19-001): case grain ----
 {
   const ftc = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/index.html"), "utf8");
@@ -270,12 +277,15 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.ok(!ftc.includes("Unpublished Co."), "a case with no mirrored Record is not shown");
   assert.ok(!ftc.includes("unpublished-zz9999"), "an unmirrored document is never linked");
   assert.ok(!ftc.includes("Conditional Approvals") && !ftc.includes("Docket / TT case"), "its own template, not another ledger's");
-  for (const h of ["Date", "Company", "Forum", "Legal authority", "Topics", "What it requires", "Links"]) {
+  for (const h of ["Date", "Company", "Forum", "Legal authority", "Topics", "Money", "What it requires", "Links"]) {
     assert.match(ftc, new RegExp(`<span class="lab">${h}</span>`), `column ${h}`);
   }
   assert.ok(!/<span class="lab">Order<\/span>/.test(ftc), "no Order column");
   const bh = main.find((r) => r.includes("BetterHelp"));
   const bhD = details[main.indexOf(bh)];
+  assert.match(bh, /<td class="money">\$7\.8M<\/td>/, "Money column: the first line's figure, shortened");
+  assert.match(main.find((r) => r.includes("Blackbaud")), /<td class="money">None<\/td>/, "\"No money\" shows None");
+  assert.match(main.find((r) => r.includes("Lab Co.")), /<td class="money">—<\/td>/, "no figure in the first line: a dash");
   assert.match(bh, /<span class="tcount">3 lines<\/span>/, "the cell counts the lines, as Team Telecom counts bullets");
   assert.match(bhD, /<strong>What it requires<\/strong>\s*<ul><li>Monetary judgment of \$7,800,000\.<\/li><li>Do not share/, "the lines in the detail row, money first");
   assert.match(bh, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/">record<\/a>/, "Links: the current order, not the earlier analysis");
@@ -301,7 +311,7 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.ok(!/stamp-note|methodology/.test(ftc), "only the opening paragraph of page copy");
   const csv = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.csv"), "utf8").trim().split("\n");
   assert.equal(csv.length, 4, "CSV: header plus the three shown cases");
-  assert.match(csv[0], /^id,date,company,status,order_type,forum,legal_authority,topics,requires,requires_from,key_definitions,case_url,record_url$/);
+  assert.match(csv[0], /^id,date,company,status,order_type,forum,legal_authority,money,topics,requires,requires_from,key_definitions,case_url,record_url$/);
   assert.ok(csv.some((l) => l.includes("Covered Information (p. 4) worded differently from BetterHelp, Inc. (2023)")), "CSV key definitions");
   const json = JSON.parse(fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.json"), "utf8"));
   const jb = json.rows.find((r) => r.company === "Blackbaud, Inc.");

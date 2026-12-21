@@ -46,7 +46,7 @@ export default function () {
       const cases = rows.filter((r) => !r.placeholder);
       const exportRows = cases.map((r) => ({
         id: r.id, date: r.date, company: r.company, status: r.status, order_type: r.order_type, forum: r.forum,
-        legal_authority: r.authority, topics: r.topics.map((t) => t.slug), requires: r.lines,
+        legal_authority: r.authority, money: r.money, topics: r.topics.map((t) => t.slug), requires: r.lines,
         requires_from: r.source_note ? r.source_note.split(";")[0] : "order",
         key_definitions: r.key_definitions.map((k) => ({ term: k.term, page: k.page, url: k.url,
           worded_differently_from: k.was ? `${k.was.label} (${k.was.year})` : "" })),
@@ -56,7 +56,7 @@ export default function () {
       }));
       // CSV: one cell per field, lists joined (lines with " | ", topics and terms with "; ").
       const csvRows = exportRows.map((r) => [r.id, r.date, r.company, r.status, r.order_type, r.forum,
-        r.legal_authority, r.topics.join("; "), r.requires.join(" | "), r.requires_from,
+        r.legal_authority, r.money, r.topics.join("; "), r.requires.join(" | "), r.requires_from,
         r.key_definitions.map((k) => `${k.term}${k.page ? ` (p. ${k.page})` : ""}`
           + (k.worded_differently_from ? ` worded differently from ${k.worded_differently_from}` : "")).join("; "),
         r.case_url, (r.documents.find((d) => !d.earlier) || {}).record_url || ""]);
