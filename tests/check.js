@@ -277,7 +277,7 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.ok(!ftc.includes("Unpublished Co."), "a case with no mirrored Record is not shown");
   assert.ok(!ftc.includes("unpublished-zz9999"), "an unmirrored document is never linked");
   assert.ok(!ftc.includes("Conditional Approvals") && !ftc.includes("Docket / TT case"), "its own template, not another ledger's");
-  for (const h of ["Date", "Company", "Forum", "Legal authority", "Topics", "Money", "What it requires", "Links"]) {
+  for (const h of ["Date", "Company", "Forum", "Legal authority", "Topics", "Money", "Links"]) {
     assert.match(ftc, new RegExp(`<span class="lab">${h}</span>`), `column ${h}`);
   }
   assert.ok(!/<span class="lab">Order<\/span>/.test(ftc), "no Order column");
@@ -286,7 +286,7 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.match(bh, /<td class="money">\$7\.8M<\/td>/, "Money column: the first line's figure, shortened");
   assert.match(main.find((r) => r.includes("Blackbaud")), /<td class="money">None<\/td>/, "\"No money\" shows None");
   assert.match(main.find((r) => r.includes("Lab Co.")), /<td class="money">—<\/td>/, "no figure in the first line: a dash");
-  assert.match(bh, /<span class="tcount">3 lines<\/span>/, "the cell counts the lines, as Team Telecom counts bullets");
+  assert.ok(!/<span class="lab">What it requires<\/span>/.test(ftc) && !bh.includes("tcount"), "no What it requires column");
   assert.match(bhD, /<strong>What it requires<\/strong>\s*<ul><li>Monetary judgment of \$7,800,000\.<\/li><li>Do not share/, "the lines in the detail row, money first");
   assert.match(bh, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/">record<\/a>/, "Links: the current order, not the earlier analysis");
   assert.match(bh, /FTC Act § 5 \(deception\); FTC Act § 5 \(unfairness\)/, "legal authority column");
