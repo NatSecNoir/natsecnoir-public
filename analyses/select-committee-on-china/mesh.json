@@ -6970,11 +6970,37 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "2026-12-19-select-committee-report-lays-out-roadmap-for-rev-9d3ef7",
+      "kind": "ingest",
+      "label": "",
+      "date": "2026-12-21T07:06:28Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "report",
+      "definitions": [],
+      "fields": {
+        "date": "2026-12-18",
+        "type": "report",
+        "who": "",
+        "committee_url": "https://chinaselectcommittee.house.gov/media/reports/select-committee-report-lays-out-roadmap-for-revitalizing-manufacturing-in-critical-industries",
+        "video_urls": [],
+        "record_id": "2026-12-19-select-committee-report-lays-out-roadmap-for-rev-9d3ef7"
+      },
+      "record_id": "2026-12-19-select-committee-report-lays-out-roadmap-for-rev-9d3ef7",
+      "citation": {
+        "record_id": "2026-12-19-select-committee-report-lays-out-roadmap-for-rev-9d3ef7",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
   "published_at": "2026-12-03T07:06:41Z",
-  "currency_date": "2026-12-17",
-  "last_changed": "2026-12-03T07:06:41Z"
+  "currency_date": "2026-12-21",
+  "last_changed": "2026-12-21T07:06:28Z"
 }
