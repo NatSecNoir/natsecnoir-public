@@ -440,7 +440,9 @@
       "kind": "ingest",
       "label": "Askey Computer Corp.",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2026-12-23T15:33:03Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "ASK-NCM300\nASK-NCQ8000 (Wi-Fi 8 Gateways)",
@@ -448,16 +450,23 @@
       "fields": {
         "category": "routers",
         "issuer": "DoW",
-        "termination_date": "2028-01-17",
+        "termination_date": "2028-02-03",
         "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf"
       },
       "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
       "citation": {
         "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "amendments": [
+        {
+          "record_id": "2026-12-18-da-26-850-efe202",
+          "page": null,
+          "note": "This notice grants a new Conditional Approval for Askey's listed routers; it supersedes an earlier National Security Determination but does not amend an earlier approval termination date."
+        }
+      ]
     },
     {
       "key": "da-26-390-eero-llc-routers",
@@ -2057,6 +2066,6 @@
   "sources": {},
   "manifest": [],
   "published_at": "2026-12-18T05:43:42Z",
-  "currency_date": "2026-12-18",
-  "last_changed": "2026-12-18T05:43:42Z"
+  "currency_date": "2026-12-23",
+  "last_changed": "2026-12-23T15:33:03Z"
 }

@@ -1,0 +1,20 @@
+{
+  "title": "FTC Privacy, Security & AI Orders",
+  "excerpt": "FTC orders on privacy, data security, and AI and algorithms, from administrative decisions and federal courts, one row per case.",
+  "kind": "ledger",
+  "feed": false,
+  "grain": "row",
+  "profile": "ftc-order",
+  "membership": {
+    "lists_all": [
+      "ftc-order"
+    ]
+  },
+  "currency_date": "2026-12-21",
+  "last_changed": "2026-12-21",
+  "schema_version": 1,
+  "entries": [],
+  "sources": {},
+  "manifest": [],
+  "published_at": ""
+}
