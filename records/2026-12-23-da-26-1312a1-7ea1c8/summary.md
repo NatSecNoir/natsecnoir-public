@@ -1,0 +1,14 @@
+The FCC adopted a Consent Decree resolving its investigation into whether AT&T Services violated federal customer-proprietary-network-information (CPNI) privacy and data-security requirements in connection with an April 2024 breach of an AT&T workspace on a third-party cloud platform (Snowflake). Under the decree, AT&T must implement an information security program that considers—as applicable, alongside three NIST frameworks—the FedRAMP Moderate Impact standard, the baseline federal agencies use for cloud services holding sensitive, unclassified government data, to protect CPNI on AT&T cloud platforms.
+
+**What it does** The order terminates the investigation and incorporates the Consent Decree, under which AT&T admits the factual account set out in the decree, pays a $15 million voluntary contribution, and implements a compliance program. AT&T must maintain a comprehensive Information Security Program for covered data on its cloud platforms, including controls for cloud security, phishing-resistant multifactor authentication or compensating measures, compromised-credential monitoring, malicious software and code, and logging and monitoring. The program must consider the NIST Cybersecurity Framework, NIST SP 800-53, NIST SP 800-207, and FedRAMP Moderate. AT&T must also invest at least $75 million in privacy and data-protection enhancements during the decree’s term and submit compliance reports.
+
+**Who it affects** The requirements bind AT&T Services, its affiliates, subsidiaries, successors, covered employees, agents, and relevant vendors as defined in the decree. They respond to exposure of call and text interaction records involving nearly all AT&T wireless customers and MVNO customers using AT&T’s network. The data did not include call or text content, Social Security numbers, dates of birth, or other personally identifiable information, according to the decree.
+
+**Why it matters** The FCC describes the incident as the largest known CPNI exposure in United States history. The settlement applies concrete cloud, identity, credential, malware, and monitoring safeguards to a carrier’s handling of highly sensitive customer data while preserving the FCC’s ability to address new evidence and section 208 complaints.
+
+**Key dates and numbers**
+- December 18, 2026: order adopted and released; the Consent Decree becomes effective on the release date.
+- April 2024: breach occurred; July 2024: AT&T disclosed it.
+- $15 million: voluntary contribution due within 30 calendar days after the Effective Date.
+- At least $75 million: required privacy and data-protection investment during the decree’s three-year term.
+- 30, 90, 120, and 180 days after effectiveness: deadlines for designation of a compliance officer, compliance-plan updates, compliance-manual updates, and implementation or revision of the Information Security Program, respectively.
