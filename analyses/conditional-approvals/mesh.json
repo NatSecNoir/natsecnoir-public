@@ -2061,11 +2061,35 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "2026-12-23-da-26-1382a1-778db6-windracers-limited-uas",
+      "kind": "ingest",
+      "label": "Windracers Limited",
+      "date": "2026-12-23T15:55:48Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "ULTRA Uncrewed Aircraft Systems (including ULTRA MK1 and ULTRA MK2)",
+      "definitions": [],
+      "fields": {
+        "category": "uas",
+        "issuer": "DoW",
+        "termination_date": null,
+        "record_id": "2026-12-23-da-26-1382a1-778db6"
+      },
+      "record_id": "2026-12-23-da-26-1382a1-778db6",
+      "citation": {
+        "record_id": "2026-12-23-da-26-1382a1-778db6",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-18T05:43:42Z",
+  "published_at": "2026-12-23T15:33:35Z",
   "currency_date": "2026-12-23",
-  "last_changed": "2026-12-23T15:33:03Z"
+  "last_changed": "2026-12-23T15:55:48Z"
 }
