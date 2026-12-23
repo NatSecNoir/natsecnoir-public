@@ -2109,11 +2109,35 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "2026-12-23-da-26-1382a1-778db6-rainbow-robotics-robotics",
+      "kind": "ingest",
+      "label": "Rainbow Robotics",
+      "date": "2026-12-23T15:55:57Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "RB-Y1 robotics platform",
+      "definitions": [],
+      "fields": {
+        "category": "robotics",
+        "issuer": "DoW",
+        "termination_date": null,
+        "record_id": "2026-12-23-da-26-1382a1-778db6"
+      },
+      "record_id": "2026-12-23-da-26-1382a1-778db6",
+      "citation": {
+        "record_id": "2026-12-23-da-26-1382a1-778db6",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-23T15:55:48Z",
+  "published_at": "2026-12-23T15:55:54Z",
   "currency_date": "2026-12-23",
-  "last_changed": "2026-12-23T15:55:54Z"
+  "last_changed": "2026-12-23T15:55:57Z"
 }
