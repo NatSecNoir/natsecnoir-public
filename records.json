@@ -1,5 +1,5 @@
 {
- "count": 572,
+ "count": 573,
  "records": [
   {
    "id": "2026-12-19-select-committee-report-lays-out-roadmap-for-rev-9d3ef7",
@@ -613,6 +613,50 @@
     "summary.md",
     "text.json",
     "document.json"
+   ]
+  },
+  {
+   "id": "2026-12-22-telecom-italia-sparkle-of-north-america-letter-o-2b0f69",
+   "status": "approved",
+   "ingested_at": "2026-12-22T10:05:33Z",
+   "title": "Telecom Italia Sparkle of North America — Letter of Agreement (Team Telecom, Docket ITC-T/C-20251118-00134)",
+   "issuing_body": "DOJ",
+   "doc_type": "",
+   "doc_date": "2026-11-25",
+   "docket": "ITC-T/C-20251118-00134; ITC-T/C-20251118-00135; ITC-T/C-20251118-00136",
+   "lists": [
+    "team-telecom",
+    "mitigation-agreement"
+   ],
+   "entities": [],
+   "source_url": "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/f994ed483bd5d710264ea2d964e45a64",
+   "source_copy_public": true,
+   "notes": "ICFS: status of mitigation not exposed to guest portal (editor to set); pleading PC0118323",
+   "source_file": "source.pdf",
+   "sha256": "2b0f69ea9b2f71715e96c701946f4b30252c7bba43dcd5c0aaf7ec0a9fd4053f",
+   "approved_at": "2026-12-23T13:55:37Z",
+   "published_at": "2026-12-23T13:56:20Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-22T10:06:45Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-22-telecom-italia-sparkle-of-north-america-letter-o-2b0f69/source-2b0f69ea.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
