@@ -1,4 +1,4 @@
-The FCC Public Safety and Homeland Security Bureau updates the Covered List to exempt Windracers’ ULTRA uncrewed aircraft systems and Meanwhile SAS’s and Rainbow Robotics’ specified advanced robotic devices after receiving the Department of War’s Conditional Approvals.
+The FCC updates the Covered List to exempt Windracers’ ULTRA uncrewed aircraft systems and Meanwhile SAS’s and Rainbow Robotics’ specified advanced robotic devices after receiving the Department of War’s Conditional Approvals.
 
 **What it does** The notice treats the Department of War’s device-specific National Security Determinations as the “specific determinations” required to remove the identified equipment from the Covered List. The newly exempt devices are Windracers Limited’s ULTRA systems, including ULTRA MK1 and ULTRA MK2; Meanwhile SAS’s XuP-Stacker Autonomous Mobile Robots; and Rainbow Robotics’ RB-Y1 robotics platform. The notice also updates the appendix listing devices with Conditional Approvals and explains that FCC staff will guide test labs, certification bodies, and equipment-authorization applicants on the changes.
 
