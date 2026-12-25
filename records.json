@@ -1,5 +1,5 @@
 {
- "count": 680,
+ "count": 682,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -19457,6 +19457,865 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-25-avast-limited-et-al-analysis-of-proposed-consent-bb538e/source-c206d61e.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:49:28Z",
+   "title": "FEDERAL TRADE COMMISSION v. RITE AID CORPORATION",
+   "issuing_body": "ED Pa",
+   "doc_type": "court order",
+   "doc_date": "2024-02-26",
+   "docket": "2:23-cv-05023",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.paed.617005/gov.uscourts.paed.617005.19.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "cab7e3e8e72462d40fac367da2d58066c8560bbe59e249e0c084deaa602df7c4",
+   "approved_at": "2026-12-25T15:50:48Z",
+   "published_at": "2026-12-25T15:51:27Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:50:48Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:23-cv-05023-KBH",
+    "document": "19",
+    "filed": "2024-02-26",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 138
+     },
+     "2": {
+      "page": 2,
+      "of": 138
+     },
+     "3": {
+      "page": 3,
+      "of": 138
+     },
+     "4": {
+      "page": 4,
+      "of": 138
+     },
+     "5": {
+      "page": 5,
+      "of": 138
+     },
+     "6": {
+      "page": 6,
+      "of": 138
+     },
+     "7": {
+      "page": 7,
+      "of": 138
+     },
+     "8": {
+      "page": 8,
+      "of": 138
+     },
+     "9": {
+      "page": 9,
+      "of": 138
+     },
+     "10": {
+      "page": 10,
+      "of": 138
+     },
+     "11": {
+      "page": 11,
+      "of": 138
+     },
+     "12": {
+      "page": 12,
+      "of": 138
+     },
+     "13": {
+      "page": 13,
+      "of": 138
+     },
+     "14": {
+      "page": 14,
+      "of": 138
+     },
+     "15": {
+      "page": 15,
+      "of": 138
+     },
+     "16": {
+      "page": 16,
+      "of": 138
+     },
+     "17": {
+      "page": 17,
+      "of": 138
+     },
+     "18": {
+      "page": 18,
+      "of": 138
+     },
+     "19": {
+      "page": 19,
+      "of": 138
+     },
+     "20": {
+      "page": 20,
+      "of": 138
+     },
+     "21": {
+      "page": 21,
+      "of": 138
+     },
+     "22": {
+      "page": 22,
+      "of": 138
+     },
+     "23": {
+      "page": 23,
+      "of": 138
+     },
+     "24": {
+      "page": 24,
+      "of": 138
+     },
+     "25": {
+      "page": 25,
+      "of": 138
+     },
+     "26": {
+      "page": 26,
+      "of": 138
+     },
+     "27": {
+      "page": 27,
+      "of": 138
+     },
+     "28": {
+      "page": 28,
+      "of": 138
+     },
+     "29": {
+      "page": 29,
+      "of": 138
+     },
+     "30": {
+      "page": 30,
+      "of": 138
+     },
+     "31": {
+      "page": 31,
+      "of": 138
+     },
+     "32": {
+      "page": 32,
+      "of": 138
+     },
+     "33": {
+      "page": 33,
+      "of": 138
+     },
+     "34": {
+      "page": 34,
+      "of": 138
+     },
+     "35": {
+      "page": 35,
+      "of": 138
+     },
+     "36": {
+      "page": 36,
+      "of": 138
+     },
+     "37": {
+      "page": 37,
+      "of": 138
+     },
+     "38": {
+      "page": 38,
+      "of": 138
+     },
+     "39": {
+      "page": 39,
+      "of": 138
+     },
+     "40": {
+      "page": 40,
+      "of": 138
+     },
+     "41": {
+      "page": 1,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "42": {
+      "page": 42,
+      "of": 138
+     },
+     "43": {
+      "page": 3,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "44": {
+      "page": 44,
+      "of": 138
+     },
+     "45": {
+      "page": 5,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "46": {
+      "page": 6,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "47": {
+      "page": 47,
+      "of": 138
+     },
+     "48": {
+      "page": 8,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "49": {
+      "page": 9,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "50": {
+      "page": 10,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "51": {
+      "page": 11,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "52": {
+      "page": 12,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "53": {
+      "page": 13,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "54": {
+      "page": 14,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "55": {
+      "page": 15,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "56": {
+      "page": 16,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "57": {
+      "page": 17,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "58": {
+      "page": 18,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "59": {
+      "page": 19,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "60": {
+      "page": 20,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "61": {
+      "page": 21,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "62": {
+      "page": 22,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "63": {
+      "page": 23,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "64": {
+      "page": 24,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "65": {
+      "page": 25,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "66": {
+      "page": 26,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "67": {
+      "page": 27,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "68": {
+      "page": 28,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "69": {
+      "page": 29,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "70": {
+      "page": 30,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "71": {
+      "page": 31,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "72": {
+      "page": 32,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "73": {
+      "page": 33,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "74": {
+      "page": 34,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "75": {
+      "page": 35,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "76": {
+      "page": 36,
+      "of": 36,
+      "case": "2:23-cv-05023",
+      "document": "2-2",
+      "filed": "2023-12-19"
+     },
+     "77": {
+      "page": 77,
+      "of": 138
+     },
+     "78": {
+      "page": 1,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "79": {
+      "page": 2,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "80": {
+      "page": 3,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "81": {
+      "page": 4,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "82": {
+      "page": 5,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "83": {
+      "page": 6,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "84": {
+      "page": 7,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "85": {
+      "page": 8,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "86": {
+      "page": 9,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "87": {
+      "page": 10,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "88": {
+      "page": 11,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "89": {
+      "page": 12,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "90": {
+      "page": 13,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "91": {
+      "page": 14,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "92": {
+      "page": 15,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "93": {
+      "page": 16,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "94": {
+      "page": 17,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "95": {
+      "page": 95,
+      "of": 138
+     },
+     "96": {
+      "page": 19,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "97": {
+      "page": 20,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "98": {
+      "page": 21,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "99": {
+      "page": 22,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "100": {
+      "page": 23,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "101": {
+      "page": 24,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "102": {
+      "page": 25,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "103": {
+      "page": 26,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "104": {
+      "page": 27,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "105": {
+      "page": 105,
+      "of": 138
+     },
+     "106": {
+      "page": 106,
+      "of": 138
+     },
+     "107": {
+      "page": 30,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "108": {
+      "page": 31,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "109": {
+      "page": 32,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "110": {
+      "page": 33,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "111": {
+      "page": 34,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "112": {
+      "page": 35,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "113": {
+      "page": 36,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "114": {
+      "page": 37,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "115": {
+      "page": 38,
+      "of": 38,
+      "case": "2:23-cv-05023",
+      "document": "1",
+      "filed": "2023-12-19"
+     },
+     "116": {
+      "page": 116,
+      "of": 138
+     },
+     "117": {
+      "page": 117,
+      "of": 138
+     },
+     "118": {
+      "page": 118,
+      "of": 138
+     },
+     "119": {
+      "page": 119,
+      "of": 138
+     },
+     "120": {
+      "page": 120,
+      "of": 138
+     },
+     "121": {
+      "page": 121,
+      "of": 138
+     },
+     "122": {
+      "page": 1,
+      "of": 4,
+      "case": "2:23-cv-05023",
+      "document": "1-2",
+      "filed": "2023-12-19"
+     },
+     "124": {
+      "page": 2,
+      "of": 4,
+      "case": "2:23-cv-05023",
+      "document": "1-2",
+      "filed": "2023-12-19"
+     },
+     "125": {
+      "page": 3,
+      "of": 4,
+      "case": "2:23-cv-05023",
+      "document": "1-2",
+      "filed": "2023-12-19"
+     },
+     "126": {
+      "page": 1,
+      "of": 2,
+      "case": "2:23-cv-05023",
+      "document": "1-3",
+      "filed": "2023-12-19"
+     },
+     "127": {
+      "page": 127,
+      "of": 138
+     },
+     "128": {
+      "page": 2,
+      "of": 2,
+      "case": "2:23-cv-05023",
+      "document": "1-3",
+      "filed": "2023-12-19"
+     },
+     "129": {
+      "page": 129,
+      "of": 138
+     },
+     "130": {
+      "page": 1,
+      "of": 1,
+      "case": "2:23-cv-05023",
+      "document": "1-5",
+      "filed": "2023-12-19"
+     },
+     "131": {
+      "page": 1,
+      "of": 1,
+      "case": "2:23-cv-05023",
+      "document": "1-6",
+      "filed": "2023-12-19"
+     },
+     "132": {
+      "page": 132,
+      "of": 138
+     },
+     "133": {
+      "page": 133,
+      "of": 138
+     },
+     "134": {
+      "page": 134,
+      "of": 138
+     },
+     "135": {
+      "page": 136,
+      "of": 138
+     },
+     "137": {
+      "page": 137,
+      "of": 138
+     },
+     "138": {
+      "page": 138,
+      "of": 138
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-automators-llc-84baf6",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:49:04Z",
+   "title": "Federal Trade Commission v. Automators LLC",
+   "issuing_body": "SD Cal",
+   "doc_type": "court order",
+   "doc_date": "2024-02-26",
+   "docket": "3:23-cv-01444",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.casd.765384/gov.uscourts.casd.765384.98.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "84baf6d1f68cdfbc14d38ab457621303d70ad0d9f292fbc284c5e07ad1f45129",
+   "approved_at": "2026-12-25T15:50:48Z",
+   "published_at": "2026-12-25T15:51:27Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:49:23Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
