@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-a2043c",
+  "status": "approved",
+  "ingested_at": "2026-12-25T15:55:38Z",
+  "title": "Federal Trade Commission v. Evolv Technologies Holdings, Inc. (complaint)",
+  "issuing_body": "D Mass",
+  "doc_type": "complaint",
+  "doc_date": "2024-11-26",
+  "docket": "1:24-cv-12940",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.278060/gov.uscourts.mad.278060.1.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "a2043cecc0086ec02bb4da555f58be17f3fea40cb028821ab4fc8da4fd55c3ac",
+  "approved_at": "2026-12-25T15:55:51Z",
+  "published_at": "2026-12-25T15:56:22Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T15:55:51Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:24-cv-12940",
+    "document": "1",
+    "filed": "2024-11-26",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 17
+      },
+      "2": {
+        "page": 2,
+        "of": 17
+      },
+      "3": {
+        "page": 3,
+        "of": 17
+      },
+      "4": {
+        "page": 4,
+        "of": 17
+      },
+      "5": {
+        "page": 5,
+        "of": 17
+      },
+      "6": {
+        "page": 6,
+        "of": 17
+      },
+      "7": {
+        "page": 7,
+        "of": 17
+      },
+      "8": {
+        "page": 8,
+        "of": 17
+      },
+      "9": {
+        "page": 9,
+        "of": 17
+      },
+      "10": {
+        "page": 10,
+        "of": 17
+      },
+      "11": {
+        "page": 11,
+        "of": 17
+      },
+      "12": {
+        "page": 12,
+        "of": 17
+      },
+      "13": {
+        "page": 13,
+        "of": 17
+      },
+      "14": {
+        "page": 14,
+        "of": 17
+      },
+      "15": {
+        "page": 15,
+        "of": 17
+      },
+      "16": {
+        "page": 16,
+        "of": 17
+      },
+      "17": {
+        "page": 17,
+        "of": 17
+      }
+    }
+  }
+}

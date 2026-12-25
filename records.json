@@ -1,5 +1,5 @@
 {
- "count": 682,
+ "count": 689,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -15513,6 +15513,122 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-a2043c",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:55:38Z",
+   "title": "Federal Trade Commission v. Evolv Technologies Holdings, Inc. (complaint)",
+   "issuing_body": "D Mass",
+   "doc_type": "complaint",
+   "doc_date": "2024-11-26",
+   "docket": "1:24-cv-12940",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.278060/gov.uscourts.mad.278060.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "a2043cecc0086ec02bb4da555f58be17f3fea40cb028821ab4fc8da4fd55c3ac",
+   "approved_at": "2026-12-25T15:55:51Z",
+   "published_at": "2026-12-25T15:56:22Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:55:51Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:24-cv-12940",
+    "document": "1",
+    "filed": "2024-11-26",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 17
+     },
+     "2": {
+      "page": 2,
+      "of": 17
+     },
+     "3": {
+      "page": 3,
+      "of": 17
+     },
+     "4": {
+      "page": 4,
+      "of": 17
+     },
+     "5": {
+      "page": 5,
+      "of": 17
+     },
+     "6": {
+      "page": 6,
+      "of": 17
+     },
+     "7": {
+      "page": 7,
+      "of": 17
+     },
+     "8": {
+      "page": 8,
+      "of": 17
+     },
+     "9": {
+      "page": 9,
+      "of": 17
+     },
+     "10": {
+      "page": 10,
+      "of": 17
+     },
+     "11": {
+      "page": 11,
+      "of": 17
+     },
+     "12": {
+      "page": 12,
+      "of": 17
+     },
+     "13": {
+      "page": 13,
+      "of": 17
+     },
+     "14": {
+      "page": 14,
+      "of": 17
+     },
+     "15": {
+      "page": 15,
+      "of": 17
+     },
+     "16": {
+      "page": 16,
+      "of": 17
+     },
+     "17": {
+      "page": 17,
+      "of": 17
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-letter-to-fcc-chair-on-potential-evasion-of-fcc-23113d",
    "status": "approved",
    "ingested_at": "2026-11-12T13:33:41Z",
@@ -17596,6 +17712,214 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-complain-bfe328",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:54:52Z",
+   "title": "Federal Trade Commission v. NGL Labs, LLC (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2024-07-09",
+   "docket": "2:24-cv-05753",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.932731/gov.uscourts.cacd.932731.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "bfe3280bc00beb850744748b39f696372f1e2bba000072a7d1906379cbedffba",
+   "approved_at": "2026-12-25T15:55:51Z",
+   "published_at": "2026-12-25T15:56:22Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:55:16Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:24-cv-05753",
+    "document": "1",
+    "filed": "2024-07-09",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 33,
+      "pageid": 1
+     },
+     "2": {
+      "page": 2,
+      "of": 33,
+      "pageid": 2
+     },
+     "3": {
+      "page": 3,
+      "of": 33,
+      "pageid": 3
+     },
+     "4": {
+      "page": 4,
+      "of": 33,
+      "pageid": 4
+     },
+     "5": {
+      "page": 5,
+      "of": 33,
+      "pageid": 5
+     },
+     "6": {
+      "page": 6,
+      "of": 33,
+      "pageid": 6
+     },
+     "7": {
+      "page": 7,
+      "of": 33,
+      "pageid": 7
+     },
+     "8": {
+      "page": 8,
+      "of": 33,
+      "pageid": 8
+     },
+     "9": {
+      "page": 9,
+      "of": 33,
+      "pageid": 9
+     },
+     "10": {
+      "page": 10,
+      "of": 33,
+      "pageid": 10
+     },
+     "11": {
+      "page": 11,
+      "of": 33,
+      "pageid": 11
+     },
+     "12": {
+      "page": 12,
+      "of": 33,
+      "pageid": 12
+     },
+     "13": {
+      "page": 13,
+      "of": 33,
+      "pageid": 13
+     },
+     "15": {
+      "page": 15,
+      "of": 33,
+      "pageid": 15
+     },
+     "16": {
+      "page": 16,
+      "of": 33,
+      "pageid": 16
+     },
+     "17": {
+      "page": 17,
+      "of": 33,
+      "pageid": 17
+     },
+     "18": {
+      "page": 18,
+      "of": 33,
+      "pageid": 18
+     },
+     "19": {
+      "page": 19,
+      "of": 33,
+      "pageid": 19
+     },
+     "20": {
+      "page": 20,
+      "of": 33,
+      "pageid": 20
+     },
+     "21": {
+      "page": 21,
+      "of": 33,
+      "pageid": 21
+     },
+     "22": {
+      "page": 22,
+      "of": 33,
+      "pageid": 22
+     },
+     "23": {
+      "page": 23,
+      "of": 33,
+      "pageid": 23
+     },
+     "24": {
+      "page": 24,
+      "of": 33,
+      "pageid": 24
+     },
+     "25": {
+      "page": 25,
+      "of": 33,
+      "pageid": 25
+     },
+     "26": {
+      "page": 26,
+      "of": 33,
+      "pageid": 26
+     },
+     "27": {
+      "page": 27,
+      "of": 33,
+      "pageid": 27
+     },
+     "28": {
+      "page": 28,
+      "of": 33,
+      "pageid": 28
+     },
+     "29": {
+      "page": 29,
+      "of": 33,
+      "pageid": 29
+     },
+     "30": {
+      "page": 30,
+      "of": 33,
+      "pageid": 30
+     },
+     "31": {
+      "page": 31,
+      "of": 33,
+      "pageid": 31
+     },
+     "32": {
+      "page": 32,
+      "of": 33,
+      "pageid": 32
+     },
+     "33": {
+      "page": 33,
+      "of": 33,
+      "pageid": 33
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-12-25-federal-trade-commission-v-aqua-finance-inc-6ff0ce",
    "status": "approved",
    "ingested_at": "2026-12-25T15:26:23Z",
@@ -18724,6 +19048,48 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-aqua-finance-inc-comp-62fdb6",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:54:14Z",
+   "title": "Federal Trade Commission v. Aqua Finance, Inc. (complaint)",
+   "issuing_body": "WD Wis",
+   "doc_type": "complaint",
+   "doc_date": "2024-05-01",
+   "docket": "3:24-cv-00288",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.wiwd.52608/gov.uscourts.wiwd.52608.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "62fdb660f1c32d487a42835c8b3dbac606d062cf8c8120ad06e2949bc60c3fac",
+   "approved_at": "2026-12-25T15:55:51Z",
+   "published_at": "2026-12-25T15:56:22Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:54:36Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-investigative-report-american-financial-institut-dadaa8",
    "status": "approved",
    "ingested_at": "2026-11-12T13:38:53Z",
@@ -18954,6 +19320,158 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-united-states-v-monument-inc-complaint-389200",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:53:42Z",
+   "title": "United States v. MONUMENT, INC. (complaint)",
+   "issuing_body": "D DC",
+   "doc_type": "complaint",
+   "doc_date": "2024-04-11",
+   "docket": "1:24-cv-01034",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.267208/gov.uscourts.dcd.267208.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "389200b8b5533acf941853b8017654fd0cbd8099f260418b9fe0a032db4be4ca",
+   "approved_at": "2026-12-25T15:55:51Z",
+   "published_at": "2026-12-25T15:56:22Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:53:59Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:24-cv-01034",
+    "document": "1",
+    "filed": "2024-04-11",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 26
+     },
+     "2": {
+      "page": 2,
+      "of": 26
+     },
+     "3": {
+      "page": 3,
+      "of": 26
+     },
+     "4": {
+      "page": 4,
+      "of": 26
+     },
+     "5": {
+      "page": 5,
+      "of": 26
+     },
+     "6": {
+      "page": 6,
+      "of": 26
+     },
+     "7": {
+      "page": 7,
+      "of": 26
+     },
+     "8": {
+      "page": 8,
+      "of": 26
+     },
+     "9": {
+      "page": 9,
+      "of": 26
+     },
+     "10": {
+      "page": 10,
+      "of": 26
+     },
+     "11": {
+      "page": 11,
+      "of": 26
+     },
+     "12": {
+      "page": 12,
+      "of": 26
+     },
+     "13": {
+      "page": 13,
+      "of": 26
+     },
+     "14": {
+      "page": 14,
+      "of": 26
+     },
+     "15": {
+      "page": 15,
+      "of": 26
+     },
+     "16": {
+      "page": 16,
+      "of": 26
+     },
+     "17": {
+      "page": 17,
+      "of": 26
+     },
+     "18": {
+      "page": 18,
+      "of": 26
+     },
+     "19": {
+      "page": 19,
+      "of": 26
+     },
+     "20": {
+      "page": 20,
+      "of": 26
+     },
+     "21": {
+      "page": 21,
+      "of": 26
+     },
+     "22": {
+      "page": 22,
+      "of": 26
+     },
+     "23": {
+      "page": 23,
+      "of": 26
+     },
+     "24": {
+      "page": 24,
+      "of": 26
+     },
+     "25": {
+      "page": 25,
+      "of": 26
+     },
+     "26": {
+      "page": 26,
+      "of": 26
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
@@ -21440,6 +21958,182 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-floatme-corp-complain-a0c037",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:53:07Z",
+   "title": "Federal Trade Commission v. FloatMe Corp. (complaint)",
+   "issuing_body": "WD Tex",
+   "doc_type": "complaint",
+   "doc_date": "2024-01-02",
+   "docket": "5:24-cv-00001",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172769868/gov.uscourts.txwd.1172769868.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "a0c037871e7d44e7f6da28ab7bf5867f1a7eba92eac87796a3a94abeb2ed88dc",
+   "approved_at": "2026-12-25T15:55:51Z",
+   "published_at": "2026-12-25T15:56:22Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:53:26Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "5:24-cv-00001-XR",
+    "document": "1",
+    "filed": "2024-01-02",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 32
+     },
+     "2": {
+      "page": 2,
+      "of": 32
+     },
+     "3": {
+      "page": 3,
+      "of": 32
+     },
+     "4": {
+      "page": 4,
+      "of": 32
+     },
+     "5": {
+      "page": 5,
+      "of": 32
+     },
+     "6": {
+      "page": 6,
+      "of": 32
+     },
+     "7": {
+      "page": 7,
+      "of": 32
+     },
+     "8": {
+      "page": 8,
+      "of": 32
+     },
+     "9": {
+      "page": 9,
+      "of": 32
+     },
+     "10": {
+      "page": 10,
+      "of": 32
+     },
+     "11": {
+      "page": 11,
+      "of": 32
+     },
+     "12": {
+      "page": 12,
+      "of": 32
+     },
+     "13": {
+      "page": 13,
+      "of": 32
+     },
+     "14": {
+      "page": 14,
+      "of": 32
+     },
+     "15": {
+      "page": 15,
+      "of": 32
+     },
+     "16": {
+      "page": 16,
+      "of": 32
+     },
+     "17": {
+      "page": 17,
+      "of": 32
+     },
+     "18": {
+      "page": 18,
+      "of": 32
+     },
+     "19": {
+      "page": 19,
+      "of": 32
+     },
+     "20": {
+      "page": 20,
+      "of": 32
+     },
+     "21": {
+      "page": 21,
+      "of": 32
+     },
+     "22": {
+      "page": 22,
+      "of": 32
+     },
+     "23": {
+      "page": 23,
+      "of": 32
+     },
+     "24": {
+      "page": 24,
+      "of": 32
+     },
+     "25": {
+      "page": 25,
+      "of": 32
+     },
+     "26": {
+      "page": 26,
+      "of": 32
+     },
+     "27": {
+      "page": 27,
+      "of": 32
+     },
+     "28": {
+      "page": 28,
+      "of": 32
+     },
+     "29": {
+      "page": 29,
+      "of": 32
+     },
+     "30": {
+      "page": 30,
+      "of": 32
+     },
+     "31": {
+      "page": 31,
+      "of": 32
+     },
+     "32": {
+      "page": 32,
+      "of": 32
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-letter-to-secretary-blinken-calling-for-sanction-792d52",
    "status": "approved",
    "ingested_at": "2026-11-12T13:42:00Z",
@@ -21525,6 +22219,206 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-a89188",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:52:21Z",
+   "title": "FEDERAL TRADE COMMISSION v. RITE AID CORPORATION (complaint)",
+   "issuing_body": "ED Pa",
+   "doc_type": "complaint",
+   "doc_date": "2023-12-19",
+   "docket": "2:23-cv-05023",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.paed.617005/gov.uscourts.paed.617005.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "a89188f5ddf5ab4a09b41758f801027782397db97025f0218c91f67d6549102a",
+   "approved_at": "2026-12-25T15:55:51Z",
+   "published_at": "2026-12-25T15:56:22Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:52:48Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:23-cv-05023-KBH",
+    "document": "1",
+    "filed": "2023-12-19",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 38
+     },
+     "2": {
+      "page": 2,
+      "of": 38
+     },
+     "3": {
+      "page": 3,
+      "of": 38
+     },
+     "4": {
+      "page": 4,
+      "of": 38
+     },
+     "5": {
+      "page": 5,
+      "of": 38
+     },
+     "6": {
+      "page": 6,
+      "of": 38
+     },
+     "7": {
+      "page": 7,
+      "of": 38
+     },
+     "8": {
+      "page": 8,
+      "of": 38
+     },
+     "9": {
+      "page": 9,
+      "of": 38
+     },
+     "10": {
+      "page": 10,
+      "of": 38
+     },
+     "11": {
+      "page": 11,
+      "of": 38
+     },
+     "12": {
+      "page": 12,
+      "of": 38
+     },
+     "13": {
+      "page": 13,
+      "of": 38
+     },
+     "14": {
+      "page": 14,
+      "of": 38
+     },
+     "15": {
+      "page": 15,
+      "of": 38
+     },
+     "16": {
+      "page": 16,
+      "of": 38
+     },
+     "17": {
+      "page": 17,
+      "of": 38
+     },
+     "18": {
+      "page": 18,
+      "of": 38
+     },
+     "19": {
+      "page": 19,
+      "of": 38
+     },
+     "20": {
+      "page": 20,
+      "of": 38
+     },
+     "21": {
+      "page": 21,
+      "of": 38
+     },
+     "22": {
+      "page": 22,
+      "of": 38
+     },
+     "23": {
+      "page": 23,
+      "of": 38
+     },
+     "24": {
+      "page": 24,
+      "of": 38
+     },
+     "25": {
+      "page": 25,
+      "of": 38
+     },
+     "26": {
+      "page": 26,
+      "of": 38
+     },
+     "27": {
+      "page": 27,
+      "of": 38
+     },
+     "28": {
+      "page": 28,
+      "of": 38
+     },
+     "29": {
+      "page": 29,
+      "of": 38
+     },
+     "30": {
+      "page": 30,
+      "of": 38
+     },
+     "31": {
+      "page": 31,
+      "of": 38
+     },
+     "32": {
+      "page": 32,
+      "of": 38
+     },
+     "33": {
+      "page": 33,
+      "of": 38
+     },
+     "34": {
+      "page": 34,
+      "of": 38
+     },
+     "35": {
+      "page": 35,
+      "of": 38
+     },
+     "36": {
+      "page": 36,
+      "of": 38
+     },
+     "37": {
+      "page": 37,
+      "of": 38
+     },
+     "38": {
+      "page": 38,
+      "of": 38
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
@@ -23530,6 +24424,48 @@
     "summary.md",
     "text.json",
     "document.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-automators-llc-compla-2caaec",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:51:46Z",
+   "title": "Federal Trade Commission v. Automators LLC (complaint)",
+   "issuing_body": "SD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2023-08-08",
+   "docket": "3:23-cv-01444",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.casd.765384/gov.uscourts.casd.765384.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "2caaecf3778c3b0a05f7629d2259726f4c192ab1a70f9a5cbc9ced42b9aa94d5",
+   "approved_at": "2026-12-25T15:55:51Z",
+   "published_at": "2026-12-25T15:56:22Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:52:06Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
