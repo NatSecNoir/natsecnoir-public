@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-25",
-  "last_changed": "2026-12-25T14:24:22Z",
+  "last_changed": "2026-12-25T14:24:30Z",
   "schema_version": 1,
   "entries": [
     {
@@ -56,9 +56,2795 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-2223156",
+      "kind": "ingest",
+      "label": "accessiBe Inc. and accessiBe Ltd. (collectively, accessiBe)",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary relief of $1,000,000.\nDo not claim that automated products, including accessWidget's artificial intelligence and other automated technology, make any website WCAG compliant or ensure continued compliance without competent and reliable evidence.\nDo not misrepresent material facts about products or services, including their value, cost, restrictions, performance, features, benefits, efficacy, nature, or characteristics.\nDo not misrepresent third-party reviews, articles, or blog posts as independent or impartial, or endorsers as independent users or organizations providing objective information.\nClearly and conspicuously disclose unexpected material connections between endorsers and accessiBe, its products or services, or affiliated persons or entities.\nClearly and conspicuously disclose before consumers incur a financial obligation that the products do not correct barriers on third-party domains or subdomains unless those domains also use the product.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "accessiBe Inc. and accessiBe Ltd. (collectively, accessiBe)",
+        "date": "2025-01-06",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "ai"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-accessibe-analysis-of-proposed-consent-order-to-efa97b",
+        "documents": [
+          {
+            "record_id": "2026-12-25-accessibe-analysis-of-proposed-consent-order-to-efa97b",
+            "kind": "analysis",
+            "date": "2025-01-06",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2025-01-06",
+        "comment_by": "2025-02-05",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-accessibe-analysis-of-proposed-consent-order-to-efa97b",
+      "citation": {
+        "record_id": "2026-12-25-accessibe-analysis-of-proposed-consent-order-to-efa97b",
+        "page": 66,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-2cca62c0",
+      "kind": "ingest",
+      "label": "OpenX Technologies Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: $2 million.\nDelete data OpenX collected in the past.\nMaintain a comprehensive program to protect the privacy of data collected from consumers and their devices.\nObtain express affirmative consent before collecting location information.\nDo not commit future violations of the COPPA Rule.\nDo not make related misrepresentations.",
+      "definitions": [],
+      "fields": {
+        "company": "OpenX Technologies Inc.",
+        "date": "2021-12-28",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
+        "documents": [
+          {
+            "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
+            "kind": "announcement",
+            "date": "2021-12-28"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2021-12-28",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
+      "citation": {
+        "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-0e4bce51",
+      "kind": "ingest",
+      "label": "Amazon.com Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $2.25 million.\nProvide records of transactions alleged to have resulted from identity theft to victims who request them, free of charge within 30 days, subject to verifying the victim’s identity and identity-theft claim.\nPost a website notice explaining how identity-theft victims can request those records.",
+      "definitions": [],
+      "fields": {
+        "company": "Amazon.com Inc.",
+        "date": "2026-08-14",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
+        "documents": [
+          {
+            "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
+            "kind": "announcement",
+            "date": "2026-08-14"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2026-08-14",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
+      "citation": {
+        "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-26df8a5a",
+      "kind": "ingest",
+      "label": "Amazon.com Inc. and Amazon.com Services LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $25 million.\nIdentify and delete inactive child profiles after 18 months unless a parent requests that they be retained.\nNotify parents whose children have accounts about the policy change.\nDo not misrepresent retention, access to, or deletion of geolocation or voice information, including children’s voice information.\nDelete geolocation information, voice information, and children’s personal information upon the user’s or parent’s request, respectively.\nDisclose Alexa App geolocation-information and voice-information retention and deletion practices to consumers.",
+      "definitions": [],
+      "fields": {
+        "company": "Amazon.com Inc. and Amazon.com Services LLC",
+        "date": "2023-07-19",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-amazon-agrees-to-injunctive-relief-and-25-millio-c3f14a",
+        "documents": [
+          {
+            "record_id": "2026-12-25-amazon-agrees-to-injunctive-relief-and-25-millio-c3f14a",
+            "kind": "announcement",
+            "date": "2023-07-19"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-07-19",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-amazon-agrees-to-injunctive-relief-and-25-millio-c3f14a",
+      "citation": {
+        "record_id": "2026-12-25-amazon-agrees-to-injunctive-relief-and-25-millio-c3f14a",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2023033",
+      "kind": "ingest",
+      "label": "Avast Limited et al.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary relief of $16,500,000.\nDo not sell, license, transfer, share, or disclose Avast-product browsing information, derived products or services, or related models or algorithms to third parties for advertising.\nObtain affirmative express consent before using browsing data for third-party advertising, and before selling or sharing non-Avast-product browsing information for advertising.\nDelete Jumpshot browsing information and related models, algorithms, and software, and instruct recipients to delete or destroy them.\nDo not misrepresent data collection, use, disclosure, maintenance, aggregation, anonymization, or privacy and security protections.\nProvide settlement notice to consumers through Avast websites, products, and email.\nEstablish and maintain a comprehensive privacy program, with independent initial and biennial assessments for 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Avast Limited et al.",
+        "date": "2024-02-29",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-avast-limited-et-al-analysis-of-proposed-consent-bb538e",
+        "documents": [
+          {
+            "record_id": "2026-12-25-avast-limited-et-al-analysis-of-proposed-consent-bb538e",
+            "kind": "analysis",
+            "date": "2024-02-29",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-02-29",
+        "comment_by": "2024-04-01",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-avast-limited-et-al-analysis-of-proposed-consent-bb538e",
+      "citation": {
+        "record_id": "2026-12-25-avast-limited-et-al-analysis-of-proposed-consent-bb538e",
+        "page": 2,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2023169",
+      "kind": "ingest",
+      "label": "BetterHelp, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Consumer redress of $7,800,000.\nDo not share consumers' health information with third parties for advertising.\nDo not share consumers' personal information for retargeting.\nObtain affirmative express consent before sharing personal information with third parties for permitted purposes.\nDo not misrepresent privacy practices, information uses, security, or HIPAA compliance.\nEstablish and maintain a comprehensive privacy program and obtain independent privacy assessments for 20 years.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "BetterHelp, Inc.",
+        "date": "2023-03-14",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-betterhelp-inc-analysis-of-proposed-consent-orde-234410",
+        "documents": [
+          {
+            "record_id": "2026-12-25-betterhelp-inc-analysis-of-proposed-consent-orde-234410",
+            "kind": "analysis",
+            "date": "2023-03-14",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-03-14",
+        "comment_by": "2023-04-13",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-betterhelp-inc-analysis-of-proposed-consent-orde-234410",
+      "citation": {
+        "record_id": "2026-12-25-betterhelp-inc-analysis-of-proposed-consent-orde-234410",
+        "page": 80,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2023181",
+      "kind": "ingest",
+      "label": "Blackbaud, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDelete or destroy customer backup files containing consumers' personal information that are not needed to provide products or services, and do not retain unnecessary consumer personal information.\nEstablish and maintain a comprehensive information security program protecting the security, availability, confidentiality, and integrity of consumers' personal information.\nObtain initial and biennial information security assessments by an independent third-party professional for 20 years.\nDo not misrepresent the extent to which consumer personal information is maintained, used, deleted, disclosed, or protected, or the extent of future data security incidents or unauthorized disclosures.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Blackbaud, Inc.",
+        "date": "2024-02-13",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-blackbaud-inc-analysis-of-proposed-consent-order-665529",
+        "documents": [
+          {
+            "record_id": "2026-12-25-blackbaud-inc-analysis-of-proposed-consent-order-665529",
+            "kind": "analysis",
+            "date": "2024-02-13",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-02-13",
+        "comment_by": "2024-03-14",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-blackbaud-inc-analysis-of-proposed-consent-order-665529",
+      "citation": {
+        "record_id": "2026-12-25-blackbaud-inc-analysis-of-proposed-consent-order-665529",
+        "page": 58,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1923209",
+      "kind": "ingest",
+      "label": "CafePress (Residual Pumpkin Entity, LLC and PlanetArt, LLC)",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Residual Pumpkin: $500,000 payment to the Commission.\nEstablish and maintain a comprehensive information security program protecting Personal Information.\nObtain initial and biennial data security assessments for 20 years.\nNotify the Commission of a Covered Incident within 30 days of discovering it.\nPlanetArt: provide consumers notice of the breach and the FTC settlement.\nProhibits misrepresentations about privacy and security measures, privacy choices, deletion and retention practices, and protection of Personal Information.\nLasts 20 years, with exceptions.",
+      "definitions": [],
+      "fields": {
+        "company": "CafePress (Residual Pumpkin Entity, LLC and PlanetArt, LLC)",
+        "date": "2022-03-22",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-cafepress-analysis-of-proposed-consent-orders-to-b67f19",
+        "documents": [
+          {
+            "record_id": "2026-12-25-cafepress-analysis-of-proposed-consent-orders-to-b67f19",
+            "kind": "analysis",
+            "date": "2022-03-22",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2022-03-22",
+        "comment_by": "2022-04-21",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-cafepress-analysis-of-proposed-consent-orders-to-b67f19",
+      "citation": {
+        "record_id": "2026-12-25-cafepress-analysis-of-proposed-consent-orders-to-b67f19",
+        "page": 27,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2023151",
+      "kind": "ingest",
+      "label": "Chegg, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nMaintain a comprehensive information security program protecting consumers' personal information.\nDocument and follow a retention schedule, including collection purposes and deletion timeframes, and let consumers request access to or deletion of their personal information.\nOffer users multi-factor authentication as an option.\nNotify affected consumers whose Social Security numbers, financial information, dates of birth, account credentials, or medical information was exposed, unless they already received notice.\nObtain initial and biennial independent information-security assessments for 20 years.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Chegg, Inc.",
+        "date": "2022-11-14",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-chegg-inc-analysis-of-proposed-consent-order-to-197f27",
+        "documents": [
+          {
+            "record_id": "2026-12-25-chegg-inc-analysis-of-proposed-consent-order-to-197f27",
+            "kind": "analysis",
+            "date": "2022-11-14",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2022-11-14",
+        "comment_by": "2022-12-14",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-chegg-inc-analysis-of-proposed-consent-order-to-197f27",
+      "citation": {
+        "record_id": "2026-12-25-chegg-inc-analysis-of-proposed-consent-order-to-197f27",
+        "page": 39,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-6a484d05",
+      "kind": "ingest",
+      "label": "DISH Network LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalties of $126 million to the United States.\nStrictly prohibits future telemarketing violations.\nSignificantly restricts DISH’s future telemarketing activities.\nRequires DISH to prepare and abide by a telemarketing plan.\nRequires compliance materials to be submitted twice annually until 2027.\nRequires compliance reports requested by the department or the FTC.",
+      "definitions": [],
+      "fields": {
+        "company": "DISH Network LLC",
+        "date": "2020-12-07",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
+        "documents": [
+          {
+            "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
+            "kind": "announcement",
+            "date": "2020-12-07"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2020-12-07",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
+      "citation": {
+        "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-a22c6a73",
+      "kind": "ingest",
+      "label": "Disney Worldwide Services Inc. and Disney Entertainment Operations LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $10 million.\nDo not operate on YouTube in a manner that violates COPPA.\nCreate a program ensuring proper COPPA compliance on YouTube.",
+      "definitions": [],
+      "fields": {
+        "company": "Disney Worldwide Services Inc. and Disney Entertainment Operations LLC",
+        "date": "2025-12-30",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-disney-agrees-to-10m-civil-penalty-and-injunctio-71dc74",
+        "documents": [
+          {
+            "record_id": "2026-12-25-disney-agrees-to-10m-civil-penalty-and-injunctio-71dc74",
+            "kind": "announcement",
+            "date": "2025-12-30"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2025-12-30",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-disney-agrees-to-10m-civil-penalty-and-injunctio-71dc74",
+      "citation": {
+        "record_id": "2026-12-25-disney-agrees-to-10m-civil-penalty-and-injunctio-71dc74",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-43108734",
+      "kind": "ingest",
+      "label": "Ecommerce National LLC d/b/a TollFreeDeals.com and SIP Retail d/b/a sipretail.com",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not carry any VoIP calls destined for phones in the United States.\nDo not provide any U.S. telephone numbers to individuals or entities.\nThe preliminary injunction lasts during the pendency of the litigation.",
+      "definitions": [],
+      "fields": {
+        "company": "Ecommerce National LLC d/b/a TollFreeDeals.com and SIP Retail d/b/a sipretail.com",
+        "date": "2020-03-27",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-district-court-enters-injunctions-against-u-s-ba-04ae4e",
+        "documents": [
+          {
+            "record_id": "2026-12-25-district-court-enters-injunctions-against-u-s-ba-04ae4e",
+            "kind": "announcement",
+            "date": "2020-03-27"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2020-03-27",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-district-court-enters-injunctions-against-u-s-ba-04ae4e",
+      "citation": {
+        "record_id": "2026-12-25-district-court-enters-injunctions-against-u-s-ba-04ae4e",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-76a65851",
+      "kind": "ingest",
+      "label": "KFJ Marketing LLC, Sunlight Solar Leads LLC, and Go Green Education",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: $1.4 million, with all but $155,000 suspended based on inability to pay.\nThe three companies are permanently banned from engaging in telemarketing activity.\nFrancisco Salvat is permanently banned from engaging in telemarketing activity.\nJulio Salvat is prohibited from violating the Telemarketing Sales Rule.\nJulio Salvat's ability to place robocalls is restricted.",
+      "definitions": [],
+      "fields": {
+        "company": "KFJ Marketing LLC, Sunlight Solar Leads LLC, and Go Green Education",
+        "date": "2017-11-08",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
+        "documents": [
+          {
+            "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
+            "kind": "announcement",
+            "date": "2017-11-08"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-11-08",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
+      "citation": {
+        "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-b3ba2d5c",
+      "kind": "ingest",
+      "label": "Ecommerce National LLC d/b/a TollFreeDeals.com and SIP Retail d/b/a sipretail.com",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nPermanently barred from using the U.S. telephone system to deliver prerecorded messages through automatic means.\nPermanently barred from carrying VoIP calls destined for phones in the United States.\nPermanently barred from providing any U.S. phone numbers to other individuals or entities.\nPermanently barred from serving as employees, agents, or consultants to anyone engaged in these activities.",
+      "definitions": [],
+      "fields": {
+        "company": "Ecommerce National LLC d/b/a TollFreeDeals.com and SIP Retail d/b/a sipretail.com",
+        "date": "2020-08-26",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-district-court-enters-permanent-injunction-shutt-07343e",
+        "documents": [
+          {
+            "record_id": "2026-12-25-district-court-enters-permanent-injunction-shutt-07343e",
+            "kind": "announcement",
+            "date": "2020-08-26"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2020-08-26",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-district-court-enters-permanent-injunction-shutt-07343e",
+      "citation": {
+        "record_id": "2026-12-25-district-court-enters-permanent-injunction-shutt-07343e",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-d228c894",
+      "kind": "ingest",
+      "label": "Ecommerce National LLC d/b/a TollFreeDeals.com and SIP Retail d/b/a sipretail.com",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nPermanently barred from using the U.S. telephone system to deliver prerecorded messages through automatic means.\nPermanently barred from carrying voice-over internet protocol calls destined for phones in the United States.\nPermanently barred from providing any U.S. phone numbers to other individuals or entities.\nPermanently barred from serving as employees, agents, or consultants to anyone engaged in these activities.",
+      "definitions": [],
+      "fields": {
+        "company": "Ecommerce National LLC d/b/a TollFreeDeals.com and SIP Retail d/b/a sipretail.com",
+        "date": "2020-08-26",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-district-court-enters-permanent-injunction-shutt-10dbed",
+        "documents": [
+          {
+            "record_id": "2026-12-25-district-court-enters-permanent-injunction-shutt-10dbed",
+            "kind": "announcement",
+            "date": "2020-08-26"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2020-08-26",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-district-court-enters-permanent-injunction-shutt-10dbed",
+      "citation": {
+        "record_id": "2026-12-25-district-court-enters-permanent-injunction-shutt-10dbed",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-a1f30b9c",
+      "kind": "ingest",
+      "label": "Ecommerce National LLC d/b/a TollFreeDeals.com and SIP Retail d/b/a sipretail.com",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nBanned from carrying VoIP calls destined for phones in the United States.\nBanned from providing U.S. telephone numbers to any individuals or entities.\nLasts during the pendency of the litigation.",
+      "definitions": [],
+      "fields": {
+        "company": "Ecommerce National LLC d/b/a TollFreeDeals.com and SIP Retail d/b/a sipretail.com",
+        "date": "2020-03-27",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-district-court-orders-injunctions-against-two-te-a4436b",
+        "documents": [
+          {
+            "record_id": "2026-12-25-district-court-orders-injunctions-against-two-te-a4436b",
+            "kind": "announcement",
+            "date": "2020-03-27"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2020-03-27",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-district-court-orders-injunctions-against-two-te-a4436b",
+      "citation": {
+        "record_id": "2026-12-25-district-court-orders-injunctions-against-two-te-a4436b",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2323042",
+      "kind": "ingest",
+      "label": "DoNotPay, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary relief: $193,000.\nDoNotPay must not represent that its Service operates like a human lawyer or other professional unless the representation is not misleading and it has competent and reliable supporting evidence.\nDoNotPay must not misrepresent that its products can analyze websites or documents for federal or state law violations, save consumers legal fees, or include particular features or benefits.\nDoNotPay must provide eligible customers notice of the consent order and settlement.\nLasts 20 years, with exceptions.",
+      "definitions": [],
+      "fields": {
+        "company": "DoNotPay, Inc.",
+        "date": "2024-09-30",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "ai"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-donotpay-inc-analysis-of-proposed-consent-order-90a67f",
+        "documents": [
+          {
+            "record_id": "2026-12-25-donotpay-inc-analysis-of-proposed-consent-order-90a67f",
+            "kind": "analysis",
+            "date": "2024-09-30",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-09-30",
+        "comment_by": "2024-10-30",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-donotpay-inc-analysis-of-proposed-consent-order-90a67f",
+      "citation": {
+        "record_id": "2026-12-25-donotpay-inc-analysis-of-proposed-consent-order-90a67f",
+        "page": 95,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2023185",
+      "kind": "ingest",
+      "label": "Drizly, LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDelete within 60 days any covered information not used or retained to provide products or services, and do not collect or maintain future covered information when unnecessary for specified purposes.\nCreate and display a retention schedule stating the purpose, business need, and timeframe for eventual deletion of covered information.\nImplement an Information Security Program, including secure-development training, credential protections, access controls, source-code risk assessment and review, and non-SMS multifactor authentication for employees; offer multifactor authentication to consumers.\nObtain initial and biennial third-party assessments of the Information Security Program.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Drizly, LLC",
+        "date": "2022-11-01",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-drizly-llc-analysis-of-proposed-consent-order-to-ac5c1e",
+        "documents": [
+          {
+            "record_id": "2026-12-25-drizly-llc-analysis-of-proposed-consent-order-to-ac5c1e",
+            "kind": "analysis",
+            "date": "2022-11-01",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2022-11-01",
+        "comment_by": "2022-12-01",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-drizly-llc-analysis-of-proposed-consent-order-to-ac5c1e",
+      "citation": {
+        "record_id": "2026-12-25-drizly-llc-analysis-of-proposed-consent-order-to-ac5c1e",
+        "page": 37,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-37ae434f",
+      "kind": "ingest",
+      "label": "Environmental Safety International Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $10.2 million, suspended except for $1.66 million; forfeit real property worth $774,000; forego $164,402 in unpaid customer balances.\nDissolve Environmental Safety International Inc.\nIndividual defendants must forego activities in the company’s name.\nIndividual defendants are enjoined from future telemarketing activities.",
+      "definitions": [],
+      "fields": {
+        "company": "Environmental Safety International Inc.",
+        "date": "2021-07-16",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-environmental-safety-international-inc-and-its-a-9bb866",
+        "documents": [
+          {
+            "record_id": "2026-12-25-environmental-safety-international-inc-and-its-a-9bb866",
+            "kind": "announcement",
+            "date": "2021-07-16"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2021-07-16",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-environmental-safety-international-inc-and-its-a-9bb866",
+      "citation": {
+        "record_id": "2026-12-25-environmental-safety-international-inc-and-its-a-9bb866",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-541ced38",
+      "kind": "ingest",
+      "label": "Epic Games Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: $275 million.\nDo not collect children’s personal information in a manner that violates the COPPA Rule.\nDo not use children’s personal information previously collected unless verifiable parental consent is obtained.\nMaintain default privacy settings that protect children’s and teens’ privacy.\nDelete certain personal information of children previously collected.\nMaintain a comprehensive privacy program that protects certain personal information.",
+      "definitions": [],
+      "fields": {
+        "company": "Epic Games Inc.",
+        "date": "2022-12-19",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
+        "documents": [
+          {
+            "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
+            "kind": "announcement",
+            "date": "2022-12-19"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2022-12-19",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
+      "citation": {
+        "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1923172",
+      "kind": "ingest",
+      "label": "Everalbum, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent the collection, use, disclosure, maintenance, deletion, access, retention, or protection of covered information.\nClearly disclose and obtain affirmative express consent before using or sharing biometric information for face-recognition data, models, or algorithms.\nDelete photos and videos of users who deactivate accounts, face-recognition data created without affirmative express consent, and models or algorithms developed using users' photos.\nLasts 20 years",
+      "definitions": [],
+      "fields": {
+        "company": "Everalbum, Inc.",
+        "date": "2021-01-25",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-everalbum-inc-analysis-of-proposed-consent-order-7afefa",
+        "documents": [
+          {
+            "record_id": "2026-12-25-everalbum-inc-analysis-of-proposed-consent-order-7afefa",
+            "kind": "analysis",
+            "date": "2021-01-25",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2021-01-25",
+        "comment_by": "2021-02-24",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-everalbum-inc-analysis-of-proposed-consent-order-7afefa",
+      "citation": {
+        "record_id": "2026-12-25-everalbum-inc-analysis-of-proposed-consent-order-7afefa",
+        "page": 28,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-1abe612d",
+      "kind": "ingest",
+      "label": "Facebook",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: $5 billion.\nAppoint an independent assessor to monitor Facebook’s conduct.\nConduct privacy reviews for all new or modified Facebook products.\nEstablish a new Independent Privacy Committee on Facebook’s Board of Directors.\nAnnual compliance certifications by Facebook CEO Mark Zuckerberg.",
+      "definitions": [],
+      "fields": {
+        "company": "Facebook",
+        "date": "2019-07-24",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-facebook-agrees-to-pay-5-billion-and-implement-r-9472e1",
+        "documents": [
+          {
+            "record_id": "2026-12-25-facebook-agrees-to-pay-5-billion-and-implement-r-9472e1",
+            "kind": "announcement",
+            "date": "2019-07-24"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2019-07-24",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-facebook-agrees-to-pay-5-billion-and-implement-r-9472e1",
+      "citation": {
+        "record_id": "2026-12-25-facebook-agrees-to-pay-5-billion-and-implement-r-9472e1",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1923133",
+      "kind": "ingest",
+      "label": "Flo Health, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money.\nDo not make false or deceptive statements about the purposes for collecting, using, or disclosing covered information; consumer control over it; privacy or security programs; or protection of its availability, confidentiality, or integrity.\nAsk third parties that received users' health information to destroy it.\nNotify users and the public that it shared information about users' periods and pregnancies with certain third-party analytics divisions.\nObtain express affirmative consent before disclosing a consumer's health information to a third party, including notice of the information categories, recipients, and uses.\nObtain an outside compliance review of Privacy Shield attestations and assertions within 180 days after the order's entry.\nNotify the Commission of covered incidents involving unauthorized disclosure of individually identifiable health information. Lasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Flo Health, Inc.",
+        "date": "2021-01-28",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-flo-health-inc-analysis-of-proposed-consent-orde-1fdbaf",
+        "documents": [
+          {
+            "record_id": "2026-12-25-flo-health-inc-analysis-of-proposed-consent-orde-1fdbaf",
+            "kind": "analysis",
+            "date": "2021-01-28",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2021-01-28",
+        "comment_by": "2021-03-01",
+        "authority": "HBNR",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-flo-health-inc-analysis-of-proposed-consent-orde-1fdbaf",
+      "citation": {
+        "record_id": "2026-12-25-flo-health-inc-analysis-of-proposed-consent-orde-1fdbaf",
+        "page": 31,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-0ef45d29",
+      "kind": "ingest",
+      "label": "Sunkey Publishing Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty judgments of $11.1 million against Sunkey; the judgments are otherwise suspended due to inability to pay.\nTurn over websites used to deceive consumers, including army.com and armyenlist.com.\nDo not misrepresent military affiliation, military endorsement of particular schools, or how consumer information is shared.\nDisclose that sites are not official U.S. military recruiting websites and obtain consumers’ acknowledgement.\nGet permission to disclose consumer information collected for lead generation for any purpose.\nNotify companies that bought consumer data of the FTC’s allegations and instruct them to stop using the information.",
+      "definitions": [],
+      "fields": {
+        "company": "Sunkey Publishing Inc.",
+        "date": "2018-09-06",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
+        "documents": [
+          {
+            "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
+            "kind": "announcement",
+            "date": "2018-09-06"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2018-09-06",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
+      "citation": {
+        "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2423052",
+      "kind": "ingest",
+      "label": "General Motors LLC, General Motors Holdings LLC, and OnStar, LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nFor five years, do not share certain geolocation and driver behavior data with consumer reporting agencies.\nObtain affirmative express consent before collecting, using, or sharing certain geolocation and driver behavior data.\nLet consumers withhold or withdraw affirmative express consent to collection, use, and sharing of covered data.\nLimit data collection to what is reasonably necessary for the specific purpose for which it was collected.\nCreate a purpose-based retention schedule and delete covered data previously collected without affirmative express consent, subject to stated exceptions.\nGive consumers access to copies of their data, deletion requests, and the ability to disable precise geolocation collection and opt out of all data collection, subject to stated exceptions.\nRequest third parties delete previously shared covered data and stop sharing with third parties that do not respond; do not misrepresent collection, use, sharing, or deletion practices.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "General Motors LLC, General Motors Holdings LLC, and OnStar, LLC",
+        "date": "2025-01-30",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-general-motors-and-onstar-llc-analysis-of-propos-1f91b0",
+        "documents": [
+          {
+            "record_id": "2026-12-25-general-motors-and-onstar-llc-analysis-of-propos-1f91b0",
+            "kind": "analysis",
+            "date": "2025-01-30",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2025-01-30",
+        "comment_by": "2025-03-03",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-general-motors-and-onstar-llc-analysis-of-propos-1f91b0",
+      "citation": {
+        "record_id": "2026-12-25-general-motors-and-onstar-llc-analysis-of-propos-1f91b0",
+        "page": 17,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2123012",
+      "kind": "ingest",
+      "label": "Global Tel*Link Corporation",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent privacy and security measures used to prevent unauthorized access to personal information.\nDo not misrepresent covered incidents, including their occurrence, extent, nature, potential consequences, or other related facts.\nDo not misrepresent the extent to which affected parties have been or will be notified of a covered incident.\nDo not misrepresent whether the company meets or exceeds industry-standard security or privacy practices.\nPost incident notices on each respondent website and relevant mobile-app home screens, and send notice to affected consumers who were not previously notified.\nProvide relevant facilities with notice of the incident.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Global Tel*Link Corporation",
+        "date": "2023-11-21",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-global-tel-link-analysis-of-proposed-consent-ord-02dbaa",
+        "documents": [
+          {
+            "record_id": "2026-12-25-global-tel-link-analysis-of-proposed-consent-ord-02dbaa",
+            "kind": "analysis",
+            "date": "2023-11-21",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-11-21",
+        "comment_by": "2023-12-21",
+        "authority": "FTC Act § 5 (unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-global-tel-link-analysis-of-proposed-consent-ord-02dbaa",
+      "citation": {
+        "record_id": "2026-12-25-global-tel-link-analysis-of-proposed-consent-ord-02dbaa",
+        "page": 44,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2023133",
+      "kind": "ingest",
+      "label": "GoDaddy Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent the security, confidentiality, integrity, or availability of hosting services or consumers’ personal information.\nEstablish, implement, and document a comprehensive information security program tailored to the prior data-security shortcomings.\nObtain initial and biennial information-security assessments by an independent third party for 20 years.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "GoDaddy Inc.",
+        "date": "2025-02-13",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-godaddy-inc-analysis-of-proposed-consent-order-t-c57ff5",
+        "documents": [
+          {
+            "record_id": "2026-12-25-godaddy-inc-analysis-of-proposed-consent-order-t-c57ff5",
+            "kind": "analysis",
+            "date": "2025-02-13",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2025-02-13",
+        "comment_by": "2025-03-17",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-godaddy-inc-analysis-of-proposed-consent-order-t-c57ff5",
+      "citation": {
+        "record_id": "2026-12-25-godaddy-inc-analysis-of-proposed-consent-order-t-c57ff5",
+        "page": 16,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2123035",
+      "kind": "ingest",
+      "label": "Gravy Analytics, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not sell, license, transfer, share, disclose, or use sensitive location data in products or services.\nImplement and maintain a program to prevent the use, sale, license, transfer, sharing, or disclosure of sensitive location data.\nPrevent recipients from associating consumers with LGBTQ+ service locations or protests, or using location data to identify or locate a person's home.\nDo not collect, use, maintain, or disclose location data after opt-out or without a prior record of consumer consent; assess suppliers and stop using data without consent.\nProvide consumers ways to identify recipients, request deletion, withdraw consent, and request deletion of previously collected location data.\nDelete or destroy historic location data and data products developed from it, unless consent or qualifying deidentification or nonsensitive treatment permits retention.\nEstablish and maintain a comprehensive privacy program; lasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Gravy Analytics, Inc.",
+        "date": "2024-12-06",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-gravy-analytics-inc-analysis-of-proposed-consent-5afb58",
+        "documents": [
+          {
+            "record_id": "2026-12-25-gravy-analytics-inc-analysis-of-proposed-consent-5afb58",
+            "kind": "analysis",
+            "date": "2024-12-06",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-12-06",
+        "comment_by": "2025-01-06",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-gravy-analytics-inc-analysis-of-proposed-consent-5afb58",
+      "citation": {
+        "record_id": "2026-12-25-gravy-analytics-inc-analysis-of-proposed-consent-5afb58",
+        "page": 53,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2223105",
+      "kind": "ingest",
+      "label": "Illuminate Education, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDelete or destroy covered information not retained to provide products or services under customer contracts or as requested by customers.\nDocument and follow a retention schedule stating purposes for collecting covered information and when it will be deleted.\nEstablish, implement, and maintain a comprehensive information security program protecting covered information.\nObtain initial and biennial independent information-security assessments for 10 years.\nDo not misrepresent protections for covered information or the timing of breach or unintended-disclosure notifications.\nLasts 10 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Illuminate Education, Inc.",
+        "date": "2025-12-04",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-illuminate-education-inc-analysis-of-proposed-co-1b3efd",
+        "documents": [
+          {
+            "record_id": "2026-12-25-illuminate-education-inc-analysis-of-proposed-co-1b3efd",
+            "kind": "analysis",
+            "date": "2025-12-04",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2025-12-04",
+        "comment_by": "2026-01-05",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-illuminate-education-inc-analysis-of-proposed-co-1b3efd",
+      "citation": {
+        "record_id": "2026-12-25-illuminate-education-inc-analysis-of-proposed-co-1b3efd",
+        "page": 24,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2323016",
+      "kind": "ingest",
+      "label": "Illusory Systems, Inc. d/b/a Nomad",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent the extent to which it implements reasonable and appropriate software development practices or secures consumers' financial assets.\nEstablish, implement, and maintain a comprehensive information security program protecting consumers' financial assets.\nObtain initial and biennial data security assessments for ten years, disclose all material facts to assessors, and not misrepresent facts material to the assessments.\nReturn recovered assets to users and submit a report summarizing compliance at the conclusion of the program.\nLasts 10 years, with exceptions.",
+      "definitions": [],
+      "fields": {
+        "company": "Illusory Systems, Inc. d/b/a Nomad",
+        "date": "2025-12-19",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
+        "documents": [
+          {
+            "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
+            "kind": "analysis",
+            "date": "2025-12-19",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2025-12-19",
+        "comment_by": "2026-01-20",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
+      "citation": {
+        "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
+        "page": 38,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2023088",
+      "kind": "ingest",
+      "label": "InMarket Media LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDelete or destroy all historic location data, unless affirmative express consent is obtained or the data is deidentified or rendered non-sensitive.\nDo not sell or license precise location data in exchange for valuable consideration.\nDo not sell, license, transfer, or share products or services that categorize or target consumers based on sensitive location data.\nMaintain a sensitive location data program to prevent use, sale, license, transfer, or disclosure of sensitive location data.\nObtain affirmative express consent before collecting or using location data, and provide a clear reminder every six months.\nAssess SDK data suppliers to verify consumer consent and stop using, selling, or disclosing location data without consent.\nProvide consent withdrawal and deletion methods; stop collection within 7 days after withdrawal and delete requested location data within 30 days.\nDocument and follow a retention schedule, maintain a comprehensive privacy program, and last 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "InMarket Media LLC",
+        "date": "2024-01-23",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-inmarket-media-llc-analysis-of-proposed-consent-6a974b",
+        "documents": [
+          {
+            "record_id": "2026-12-25-inmarket-media-llc-analysis-of-proposed-consent-6a974b",
+            "kind": "analysis",
+            "date": "2024-01-23",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-01-23",
+        "comment_by": "2024-02-22",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-inmarket-media-llc-analysis-of-proposed-consent-6a974b",
+      "citation": {
+        "record_id": "2026-12-25-inmarket-media-llc-analysis-of-proposed-consent-6a974b",
+        "page": 30,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2323023",
+      "kind": "ingest",
+      "label": "IntelliVision Technologies Corp.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent the accuracy or efficacy of its facial recognition technology.\nDo not misrepresent comparative performance across genders, ethnicities, or skin tones, or claims about reducing or eliminating differential performance.\nDo not misrepresent accuracy or efficacy for detecting spoofing or determining liveness.\nMake claims about effectiveness, accuracy, lack of bias, or spoofing detection only when supported by competent and reliable testing, and document that testing.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "IntelliVision Technologies Corp.",
+        "date": "2024-12-06",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "ai"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-intellivision-technologies-corp-analysis-of-prop-561dee",
+        "documents": [
+          {
+            "record_id": "2026-12-25-intellivision-technologies-corp-analysis-of-prop-561dee",
+            "kind": "analysis",
+            "date": "2024-12-06",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-12-06",
+        "comment_by": "2025-01-06",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-intellivision-technologies-corp-analysis-of-prop-561dee",
+      "citation": {
+        "record_id": "2026-12-25-intellivision-technologies-corp-analysis-of-prop-561dee",
+        "page": 50,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-632659d9",
+      "kind": "ingest",
+      "label": "TikTok and ByteDance",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money stated as an order requirement; the text says the settlement includes $300 million paid immediately and an additional $100 million upon entry of an order vacating a prior consent decree.\nImplement stronger safeguards for younger users.\nImprove age-related controls.\nEnhance parental oversight.",
+      "definitions": [],
+      "fields": {
+        "company": "TikTok and ByteDance",
+        "date": "2026-08-21",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
+        "documents": [
+          {
+            "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
+            "kind": "announcement",
+            "date": "2026-08-21"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2026-08-21",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
+      "citation": {
+        "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-6669e871",
+      "kind": "ingest",
+      "label": "TikTok Inc., ByteDance Ltd., and their affiliates",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money stated; the complaint seeks civil penalties and injunctive relief.\nNo FTC or court order requirements are described in the document; it describes a newly filed civil lawsuit and allegations.\nNo duration stated.",
+      "definitions": [],
+      "fields": {
+        "company": "TikTok Inc., ByteDance Ltd., and their affiliates",
+        "date": "2024-08-02",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-justice-department-sues-tiktok-and-parent-compan-c6e557",
+        "documents": [
+          {
+            "record_id": "2026-12-25-justice-department-sues-tiktok-and-parent-compan-c6e557",
+            "kind": "announcement",
+            "date": "2024-08-02"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-08-02",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-justice-department-sues-tiktok-and-parent-compan-c6e557",
+      "citation": {
+        "record_id": "2026-12-25-justice-department-sues-tiktok-and-parent-compan-c6e557",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-dd7cbcdf",
+      "kind": "ingest",
+      "label": "Dish Network",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalties totaling $280 million.\nStrong injunctive relief against Dish Network.",
+      "definitions": [],
+      "fields": {
+        "company": "Dish Network",
+        "date": "2017-06-06",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-justice-department-with-ftc-wins-largest-ever-te-2dfac2",
+        "documents": [
+          {
+            "record_id": "2026-12-25-justice-department-with-ftc-wins-largest-ever-te-2dfac2",
+            "kind": "announcement",
+            "date": "2017-06-06"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-06-06",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-justice-department-with-ftc-wins-largest-ever-te-2dfac2",
+      "citation": {
+        "record_id": "2026-12-25-justice-department-with-ftc-wins-largest-ever-te-2dfac2",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-8e453159",
+      "kind": "ingest",
+      "label": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $3 million, with $100,000 due within a specified timeframe and the remainder suspended pending compliance and ability-to-pay considerations.\nDo not engage in the challenged practices going forward.\nNotify customers about the alleged violations.\nDelete children’s personal information currently in their possession.\nSeek deletion of children’s information held by third-party ad networks.\nAllow refunds requested by current subscribers who were underage at sign-up.",
+      "definitions": [],
+      "fields": {
+        "company": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
+        "date": "2021-07-21",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-kuuhuub-inc-kuu-huub-oy-and-recolor-oy-to-pay-ci-9cecf2",
+        "documents": [
+          {
+            "record_id": "2026-12-25-kuuhuub-inc-kuu-huub-oy-and-recolor-oy-to-pay-ci-9cecf2",
+            "kind": "announcement",
+            "date": "2021-07-21"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2021-07-21",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-kuuhuub-inc-kuu-huub-oy-and-recolor-oy-to-pay-ci-9cecf2",
+      "citation": {
+        "record_id": "2026-12-25-kuuhuub-inc-kuu-huub-oy-and-recolor-oy-to-pay-ci-9cecf2",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1923022",
+      "kind": "ingest",
+      "label": "Marriott International, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent how consumer personal information is collected, maintained, used, deleted, disclosed, or protected.\nEstablish, implement, and document a comprehensive information security program with safeguards addressing prior security shortcomings.\nObtain initial and biennial information security assessments by an independent third party for 20 years.\nProvide U.S. consumers a clear method and website and mobile-app link to request deletion of personal information associated with an email address or Loyalty Rewards Program account number.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Marriott International, Inc.",
+        "date": "2024-10-11",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-marriott-international-inc-analysis-of-proposed-6fcf5b",
+        "documents": [
+          {
+            "record_id": "2026-12-25-marriott-international-inc-analysis-of-proposed-6fcf5b",
+            "kind": "analysis",
+            "date": "2024-10-11",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-10-11",
+        "comment_by": "2024-11-12",
+        "authority": "FTC Act § 5 (unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-marriott-international-inc-analysis-of-proposed-6fcf5b",
+      "citation": {
+        "record_id": "2026-12-25-marriott-international-inc-analysis-of-proposed-6fcf5b",
+        "page": 46,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-498ff289",
+      "kind": "ingest",
+      "label": "Microsoft Corp.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: $20 million.\nClearly communicate with parents about their child’s data.\nLimit what information Microsoft can collect and retain about children.\nNo duration stated in the document.",
+      "definitions": [],
+      "fields": {
+        "company": "Microsoft Corp.",
+        "date": "2023-06-12",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-microsoft-agrees-to-pay-20-million-civil-penalty-ab4264",
+        "documents": [
+          {
+            "record_id": "2026-12-25-microsoft-agrees-to-pay-20-million-civil-penalty-ab4264",
+            "kind": "announcement",
+            "date": "2023-06-12"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-06-12",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-microsoft-agrees-to-pay-20-million-civil-penalty-ab4264",
+      "citation": {
+        "record_id": "2026-12-25-microsoft-agrees-to-pay-20-million-civil-penalty-ab4264",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-64ea7b9c",
+      "kind": "ingest",
+      "label": "Easy Healthcare Corporation",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalties: $100,000.\nImplement a comprehensive privacy and data security program with safeguards to protect consumer data.\nHire an independent third party to regularly assess compliance with the privacy program.\nDo not share health information with third parties for advertising purposes.\nObtain users’ affirmative express consent before sharing health information with third parties for other purposes.\nComply with the Health Breach Notification Rule’s notification provisions for any future security breach.\nLasts 20 years for independent third-party compliance assessments.",
+      "definitions": [],
+      "fields": {
+        "company": "Easy Healthcare Corporation",
+        "date": "2023-06-23",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [
+          "hbnr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-mobile-health-application-developer-ordered-to-m-6f6c1b",
+        "documents": [
+          {
+            "record_id": "2026-12-25-mobile-health-application-developer-ordered-to-m-6f6c1b",
+            "kind": "announcement",
+            "date": "2023-06-23"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-06-23",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-mobile-health-application-developer-ordered-to-m-6f6c1b",
+      "citation": {
+        "record_id": "2026-12-25-mobile-health-application-developer-ordered-to-m-6f6c1b",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2023196",
+      "kind": "ingest",
+      "label": "Mobilewalla Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not sell, license, transfer, share, disclose, or use sensitive location data in products or services.\nDo not collect or retain information obtained from real-time bidding exchanges for purposes other than participating in the auctions.\nDo not sell or disclose location data that may determine an individual's private residence.\nAssess suppliers and verify that consumers consented to the collection and use of location data; stop using, selling, or disclosing data without consent.\nProvide ways to withdraw consent or request deletion, then stop collecting and delete location data as required.\nDelete historic location data, phone numbers, and related work product unless the stated consent or deidentification conditions apply.\nMaintain a comprehensive privacy program and a retention schedule; do not retain covered information indefinitely.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Mobilewalla Inc.",
+        "date": "2024-12-06",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-mobilewalla-inc-analysis-of-proposed-consent-ord-1a1dd2",
+        "documents": [
+          {
+            "record_id": "2026-12-25-mobilewalla-inc-analysis-of-proposed-consent-ord-1a1dd2",
+            "kind": "analysis",
+            "date": "2024-12-06",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-12-06",
+        "comment_by": "2025-01-06",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-mobilewalla-inc-analysis-of-proposed-consent-ord-1a1dd2",
+      "citation": {
+        "record_id": "2026-12-25-mobilewalla-inc-analysis-of-proposed-consent-ord-1a1dd2",
+        "page": 63,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1923000",
+      "kind": "ingest",
+      "label": "MoviePass, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money; the analysis says the FTC did not seek a monetary judgment.\nDo not misrepresent that a service allows one movie per day, any movie in any theater at any time, or reasonable protection of personal information.\nMaintain a comprehensive information security program with risk-based safeguards, annual testing, and documentation and adjustment.\nObtain initial and biennial third-party information security assessments and cooperate with the assessors.\nReport to the FTC any consumer personal-information event reportable to a U.S. federal, state, or local government authority.\nSubmit annual certification of compliance with the data-security requirements.\nLasts 20 years, with MoviePass and Helios exempt from Sections II-X until their bankruptcy cases close.",
+      "definitions": [],
+      "fields": {
+        "company": "MoviePass, Inc.",
+        "date": "2021-06-16",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [
+          "rosca"
+        ],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-moviepass-inc-analysis-of-proposed-consent-order-8e0009",
+        "documents": [
+          {
+            "record_id": "2026-12-25-moviepass-inc-analysis-of-proposed-consent-order-8e0009",
+            "kind": "analysis",
+            "date": "2021-06-16",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2021-06-16",
+        "comment_by": "2021-07-16",
+        "authority": "ROSCA",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-moviepass-inc-analysis-of-proposed-consent-order-8e0009",
+      "citation": {
+        "record_id": "2026-12-25-moviepass-inc-analysis-of-proposed-consent-order-8e0009",
+        "page": 28,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1923050",
+      "kind": "ingest",
+      "label": "Ortho-Clinical Diagnostics, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent membership in any government-sponsored or other privacy or security program, including the EU-U.S. and Swiss-U.S. Privacy Shield frameworks.\nContinue protecting personal information received while participating in the Privacy Shield framework.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Ortho-Clinical Diagnostics, Inc.",
+        "date": "2020-04-07",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-ortho-clinical-diagnostics-inc-analysis-of-propo-6156b0",
+        "documents": [
+          {
+            "record_id": "2026-12-25-ortho-clinical-diagnostics-inc-analysis-of-propo-6156b0",
+            "kind": "analysis",
+            "date": "2020-04-07",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2020-04-07",
+        "comment_by": "2020-05-07",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-ortho-clinical-diagnostics-inc-analysis-of-propo-6156b0",
+      "citation": {
+        "record_id": "2026-12-25-ortho-clinical-diagnostics-inc-analysis-of-propo-6156b0",
+        "page": 61,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-0775e7fe",
+      "kind": "ingest",
+      "label": "Edmodo, LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $6 million, suspended due to Edmodo’s inability to pay.\nDo not collect children’s personal information in violation of the COPPA Rule.\nDo not retain children’s personal information longer than reasonably necessary for the purpose collected.\nDo not collect more personal information than reasonably necessary for a child to participate in an offered activity.\nDestroy personal information improperly collected from children under age 13.",
+      "definitions": [],
+      "fields": {
+        "company": "Edmodo, LLC",
+        "date": "2023-06-28",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
+        "documents": [
+          {
+            "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
+            "kind": "announcement",
+            "date": "2023-06-28"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-06-28",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
+      "citation": {
+        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-ff24c2e1",
+      "kind": "ingest",
+      "label": "Edmodo, LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $6 million, suspended due to Edmodo’s inability to pay.\nDo not collect children’s personal information in violation of the COPPA Rule.\nDo not retain children’s personal information longer than reasonably necessary for the purpose collected.\nDo not collect more personal information than reasonably necessary for a child to participate in an activity offered on the service.\nDestroy personal information improperly collected from children under age 13.",
+      "definitions": [],
+      "fields": {
+        "company": "Edmodo, LLC",
+        "date": "2023-06-28",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-e1cc8f",
+        "documents": [
+          {
+            "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-e1cc8f",
+            "kind": "announcement",
+            "date": "2023-06-28"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-06-28",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-e1cc8f",
+      "citation": {
+        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-e1cc8f",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-aaeb5d06",
+      "kind": "ingest",
+      "label": "RentGrow Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $2.25 million.\nProhibits the alleged misconduct.\nRequires related compliance reporting, monitoring, and recordkeeping.",
+      "definitions": [],
+      "fields": {
+        "company": "RentGrow Inc.",
+        "date": "2026-08-12",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
+        "documents": [
+          {
+            "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
+            "kind": "announcement",
+            "date": "2026-08-12"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2026-08-12",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
+      "citation": {
+        "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2323052",
+      "kind": "ingest",
+      "label": "Rytr LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nRytr must not advertise, promote, market, offer for sale, or sell any service dedicated to or offered as generating consumer or customer reviews or testimonials.\nLasts 20 years",
+      "definitions": [],
+      "fields": {
+        "company": "Rytr LLC",
+        "date": "2024-10-03",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "ai"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-rytr-llc-analysis-of-proposed-consent-order-to-a-b89b6d",
+        "documents": [
+          {
+            "record_id": "2026-12-25-rytr-llc-analysis-of-proposed-consent-order-to-a-b89b6d",
+            "kind": "analysis",
+            "date": "2024-10-03",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-10-03",
+        "comment_by": "2024-11-04",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-rytr-llc-analysis-of-proposed-consent-order-to-a-b89b6d",
+      "citation": {
+        "record_id": "2026-12-25-rytr-llc-analysis-of-proposed-consent-order-to-a-b89b6d",
+        "page": 115,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1623250",
+      "kind": "ingest",
+      "label": "Sentinel Labs, Inc. dba SentinelOne and SentinelOne.com",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent participation in any government-sponsored or self-regulatory privacy or security program, including APEC CBPR and TRUSTe.\nAcknowledge and disseminate the order to people responsible for its subject matter.\nNotify the FTC of corporate-status changes and submit an initial compliance report.\nRetain documents related to compliance with the order.\nProvide information or later compliance reports to the FTC when requested.\nLasts 20 years, with certain exceptions.",
+      "definitions": [],
+      "fields": {
+        "company": "Sentinel Labs, Inc. dba SentinelOne and SentinelOne.com",
+        "date": "2017-02-28",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-sentinel-labs-inc-also-doing-business-as-sentine-217ac8",
+        "documents": [
+          {
+            "record_id": "2026-12-25-sentinel-labs-inc-also-doing-business-as-sentine-217ac8",
+            "kind": "analysis",
+            "date": "2017-02-28",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-02-28",
+        "comment_by": "2017-03-24",
+        "authority": "FTC Act § 5",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-sentinel-labs-inc-also-doing-business-as-sentine-217ac8",
+      "citation": {
+        "record_id": "2026-12-25-sentinel-labs-inc-also-doing-business-as-sentine-217ac8",
+        "page": 26,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1623251",
+      "kind": "ingest",
+      "label": "SpyChatter, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent participation in any government-sponsored or self-regulatory privacy or security program, including the APEC CBPR system.\nLasts 20 years, with certain exceptions.",
+      "definitions": [],
+      "fields": {
+        "company": "SpyChatter, Inc.",
+        "date": "2017-02-28",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-spychatter-inc-analysis-of-proposed-consent-orde-5409ab",
+        "documents": [
+          {
+            "record_id": "2026-12-25-spychatter-inc-analysis-of-proposed-consent-orde-5409ab",
+            "kind": "analysis",
+            "date": "2017-02-28",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-02-28",
+        "comment_by": "2017-03-24",
+        "authority": "FTC Act § 5",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-spychatter-inc-analysis-of-proposed-consent-orde-5409ab",
+      "citation": {
+        "record_id": "2026-12-25-spychatter-inc-analysis-of-proposed-consent-orde-5409ab",
+        "page": 29,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-078598d7",
+      "kind": "ingest",
+      "label": "Apitor Technology Co., Ltd.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: $500,000, suspended due to Apitor’s inability to pay.\nDo not collect or use data from children without making reasonable efforts to directly notify parents and obtaining verifiable parental consent.\nDelete children’s personal information previously collected without parental consent.",
+      "definitions": [],
+      "fields": {
+        "company": "Apitor Technology Co., Ltd.",
+        "date": "2025-09-30",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
+        "documents": [
+          {
+            "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
+            "kind": "announcement",
+            "date": "2025-09-30"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2025-09-30",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
+      "citation": {
+        "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1923003",
+      "kind": "ingest",
+      "label": "Support King, LLC (SpyFone.com)",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDisable all access to information collected through monitored mobile devices and stop collecting data through monitoring software immediately.\nDelete all consumer data collected within 30 days after entry of the order.\nStop licensing, advertising, marketing, promoting, distributing, selling, or assisting with any monitoring product or service to consumers.\nEstablish and maintain a comprehensive information security program before transferring, selling, sharing, collecting, maintaining, or storing personal information.\nObtain initial and biennial data-security assessments for 20 years for covered businesses collecting personal information online.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Support King, LLC (SpyFone.com)",
+        "date": "2021-09-08",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-support-king-llc-spyfone-com-analysis-of-propose-9e81ae",
+        "documents": [
+          {
+            "record_id": "2026-12-25-support-king-llc-spyfone-com-analysis-of-propose-9e81ae",
+            "kind": "analysis",
+            "date": "2021-09-08",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2021-09-08",
+        "comment_by": "2021-10-08",
+        "authority": "FTC Act § 5 (unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-support-king-llc-spyfone-com-analysis-of-propose-9e81ae",
+      "citation": {
+        "record_id": "2026-12-25-support-king-llc-spyfone-com-analysis-of-propose-9e81ae",
+        "page": 36,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1523099",
+      "kind": "ingest",
+      "label": "Turn Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent the extent to which Turn collects, uses, discloses, retains, or shares covered information.\nDo not misrepresent how consumers can limit, control, or prevent collection, use, disclosure, retention, or sharing of covered information.\nWithin 30 days, provide a clear homepage link to an explanation of targeted-advertising data practices and an effective opt-out mechanism.\nDescribe the technologies and methods used for targeted advertising.\nHonor mobile operating system control signals to opt out of or control or limit targeted advertising when Turn knows or reasonably should know it receives them.\nLasts 20 years",
+      "definitions": [],
+      "fields": {
+        "company": "Turn Inc.",
+        "date": "2016-12-27",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-turn-inc-analysis-of-proposed-consent-order-to-a-f759a3",
+        "documents": [
+          {
+            "record_id": "2026-12-25-turn-inc-analysis-of-proposed-consent-order-to-a-f759a3",
+            "kind": "analysis",
+            "date": "2016-12-27",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2016-12-27",
+        "comment_by": "2017-01-19",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-turn-inc-analysis-of-proposed-consent-order-to-a-f759a3",
+      "citation": {
+        "record_id": "2026-12-25-turn-inc-analysis-of-proposed-consent-order-to-a-f759a3",
+        "page": 43,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-d523df23",
+      "kind": "ingest",
+      "label": "Twitter Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $150 million.\nDevelop and maintain a comprehensive privacy and information-security program.\nConduct a privacy review with a written report before implementing any new product or service that collects users’ private information.\nConduct regular testing of data privacy safeguards.\nObtain regular assessments of the data privacy program from an independent assessor.\nNotify all U.S. customers who joined Twitter before Sept. 17, 2019, about the settlement and provide options for protecting their privacy and security.",
+      "definitions": [],
+      "fields": {
+        "company": "Twitter Inc.",
+        "date": "2022-05-25",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
+        "documents": [
+          {
+            "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
+            "kind": "announcement",
+            "date": "2022-05-25"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2022-05-25",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
+      "citation": {
+        "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-780e1217",
+      "kind": "ingest",
+      "label": "Twitter, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "$150 million civil penalty.\nDevelop and maintain a comprehensive privacy and information-security program.\nConduct a privacy review with a written report before implementing any new product or service that collects users’ private information.\nConduct regular testing of data privacy safeguards.\nObtain regular assessments of the data privacy program from an independent assessor.\nNotify all U.S. customers who joined Twitter before September 17, 2019, about the settlement and provide options for protecting their privacy and security.",
+      "definitions": [],
+      "fields": {
+        "company": "Twitter, Inc.",
+        "date": "2022-05-25",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
+        "documents": [
+          {
+            "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
+            "kind": "announcement",
+            "date": "2022-05-25"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2022-05-25",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
+      "citation": {
+        "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-5452c467",
+      "kind": "ingest",
+      "label": "Kasm",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of $3,380,000, suspended to $7,500 due to limited ability to pay.\nThe order prohibits Kasm from further violations of the FTC Act and Telemarketing Sales Rule.\nLasts not stated in the document.",
+      "definitions": [],
+      "fields": {
+        "company": "Kasm",
+        "date": "2023-02-17",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-united-states-files-complaint-against-illegal-ro-343966",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-files-complaint-against-illegal-ro-343966",
+            "kind": "announcement",
+            "date": "2023-02-17"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-02-17",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-united-states-files-complaint-against-illegal-ro-343966",
+      "citation": {
+        "record_id": "2026-12-25-united-states-files-complaint-against-illegal-ro-343966",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-d7e10189",
+      "kind": "ingest",
+      "label": "XCast Labs, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nThe complaint seeks monetary civil penalties and a permanent injunction, but the provided document does not state that an order imposed either.\nNo specific privacy, data-security, or AI obligation is described in the provided document.",
+      "definitions": [],
+      "fields": {
+        "company": "XCast Labs, Inc.",
+        "date": "2023-05-12",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
+            "kind": "announcement",
+            "date": "2023-05-12"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-05-12",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
+      "citation": {
+        "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-0b9cee87",
+      "kind": "ingest",
+      "label": "Response Tree LLC",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Suspended $7 million civil penalty judgment based on the defendants’ inability to pay.\nDo not violate the Telemarketing Sales Rule.\nDo not collect or sell covered consumer information in connection with lead generation.",
+      "definitions": [],
+      "fields": {
+        "company": "Response Tree LLC",
+        "date": "2024-01-19",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
+            "kind": "announcement",
+            "date": "2024-01-19"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-01-19",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
+      "citation": {
+        "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-62f66bdb",
+      "kind": "ingest",
+      "label": "XCast Labs Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "$10 million civil penalty judgment, suspended based on XCast’s inability to pay.\nDo not violate the Telemarketing Sales Rule.\nScreen customers and transmitted calls to identify potential illegal telemarketing.",
+      "definitions": [],
+      "fields": {
+        "company": "XCast Labs Inc.",
+        "date": "2024-01-02",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
+            "kind": "announcement",
+            "date": "2024-01-02"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-01-02",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
+      "citation": {
+        "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-f8bacbbe",
+      "kind": "ingest",
+      "label": "VoIP Terminator Inc. and BLMarketing Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "$3.2 million civil penalty, payment suspended due to defendants’ inability to pay.\nBars similar misconduct in the future.\nRequires defendants to screen and monitor customers.\nRequires defendants to terminate customers engaged in improper telemarketing activity.",
+      "definitions": [],
+      "fields": {
+        "company": "VoIP Terminator Inc. and BLMarketing Inc.",
+        "date": "2022-05-06",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-united-states-settles-suit-against-voip-service-5ed394",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-settles-suit-against-voip-service-5ed394",
+            "kind": "announcement",
+            "date": "2022-05-06"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2022-05-06",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-united-states-settles-suit-against-voip-service-5ed394",
+      "citation": {
+        "record_id": "2026-12-25-united-states-settles-suit-against-voip-service-5ed394",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1623248",
+      "kind": "ingest",
+      "label": "Vir2us, Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not misrepresent participation in any privacy or security program sponsored by a government, self-regulatory organization, or standard-setting organization, including the APEC CBPR system.\nLasts 20 years, with certain exceptions.",
+      "definitions": [],
+      "fields": {
+        "company": "Vir2us, Inc.",
+        "date": "2017-02-28",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-vir2us-inc-analysis-of-proposed-consent-order-to-f47871",
+        "documents": [
+          {
+            "record_id": "2026-12-25-vir2us-inc-analysis-of-proposed-consent-order-to-f47871",
+            "kind": "analysis",
+            "date": "2017-02-28",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-02-28",
+        "comment_by": "2017-03-24",
+        "authority": "FTC Act § 5",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-vir2us-inc-analysis-of-proposed-consent-order-to-f47871",
+      "citation": {
+        "record_id": "2026-12-25-vir2us-inc-analysis-of-proposed-consent-order-to-f47871",
+        "page": 2,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-1923170",
+      "kind": "ingest",
+      "label": "Vitagene, Inc. (formerly 1Health.io Inc.)",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "$75,000 in monetary relief.\nObtain affirmative express consent before disclosing health information to third parties.\nInstruct contracted laboratories to destroy retained physical DNA samples more than 180 days after accepting the analysis results.\nEstablish, implement, and maintain a comprehensive information security program protecting personal information.\nObtain initial and biennial data-security assessments from a third-party assessor for 20 years.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Vitagene, Inc. (formerly 1Health.io Inc.)",
+        "date": "2023-06-23",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-vitagene-inc-analysis-of-proposed-consent-order-9a6bd2",
+        "documents": [
+          {
+            "record_id": "2026-12-25-vitagene-inc-analysis-of-proposed-consent-order-9a6bd2",
+            "kind": "analysis",
+            "date": "2023-06-23",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2023-06-23",
+        "comment_by": "2023-07-24",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-vitagene-inc-analysis-of-proposed-consent-order-9a6bd2",
+      "citation": {
+        "record_id": "2026-12-25-vitagene-inc-analysis-of-proposed-consent-order-9a6bd2",
+        "page": 40,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-e837f763",
+      "kind": "ingest",
+      "label": "Vivint Smart Home Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "$15 million in civil penalties and $5 million in equitable monetary relief.\nEstablish a corporate component to verify certain accounts.\nInvestigate reports of identity theft.\nEstablish an employee monitoring and Identity Theft Prevention Program.",
+      "definitions": [],
+      "fields": {
+        "company": "Vivint Smart Home Inc.",
+        "date": "2021-05-03",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-vivint-smart-home-to-pay-20-million-for-violatin-711dd9",
+        "documents": [
+          {
+            "record_id": "2026-12-25-vivint-smart-home-to-pay-20-million-for-violatin-711dd9",
+            "kind": "announcement",
+            "date": "2021-05-03"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2021-05-03",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-vivint-smart-home-to-pay-20-million-for-violatin-711dd9",
+      "citation": {
+        "record_id": "2026-12-25-vivint-smart-home-to-pay-20-million-for-violatin-711dd9",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-doj-31ec5222",
+      "kind": "ingest",
+      "label": "Kurbo Inc. and WW International Inc.",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $1.5 million.\nDelete the children’s personal information previously collected.\nDestroy algorithms derived from the children’s personal information.\nDo not collect personal information from children in violation of the COPPA Rule.\nDo not use previously collected children’s personal information unless verifiable parental consent is obtained.\nNo duration stated in the document.",
+      "definitions": [],
+      "fields": {
+        "company": "Kurbo Inc. and WW International Inc.",
+        "date": "2022-03-04",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
+        "documents": [
+          {
+            "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
+            "kind": "announcement",
+            "date": "2022-03-04"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2022-03-04",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
+      "citation": {
+        "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-2323092",
+      "kind": "ingest",
+      "label": "Workado, LLC, f/k/a Content at Scale AI",
+      "date": "2026-12-25T14:24:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nMake no misleading claims about the efficacy of covered AI-content detection products and have competent and reliable evidence supporting efficacy claims.\nKeep competent and reliable evidence used to substantiate efficacy claims.\nPost, within one day after making covered claims, a webpage statement describing the substantiating evidence.\nEmail eligible customers notice of the consent order and settlement.\nLasts 20 years, with exceptions.",
+      "definitions": [],
+      "fields": {
+        "company": "Workado, LLC, f/k/a Content at Scale AI",
+        "date": "2025-05-02",
+        "order_type": "consent",
+        "forum": "administrative",
+        "topics": [
+          "ai"
+        ],
+        "authorities": [],
+        "requires_source": "FTC analysis",
+        "record_id": "2026-12-25-workado-llc-f-k-a-content-at-scale-ai-analysis-o-86fd5f",
+        "documents": [
+          {
+            "record_id": "2026-12-25-workado-llc-f-k-a-content-at-scale-ai-analysis-o-86fd5f",
+            "kind": "analysis",
+            "date": "2025-05-02",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2025-05-02",
+        "comment_by": "2025-06-02",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "analysis",
+        "forum_label": "FTC"
+      },
+      "record_id": "2026-12-25-workado-llc-f-k-a-content-at-scale-ai-analysis-o-86fd5f",
+      "citation": {
+        "record_id": "2026-12-25-workado-llc-f-k-a-content-at-scale-ai-analysis-o-86fd5f",
+        "page": 29,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": ""
+  "published_at": "2026-12-25T14:24:22Z"
 }
