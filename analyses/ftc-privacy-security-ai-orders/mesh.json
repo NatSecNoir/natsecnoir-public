@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-25",
-  "last_changed": "2026-12-25T14:24:30Z",
+  "last_changed": "2026-12-25T16:53:18Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2842,9 +2842,1019 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-nd-cal-5-19-cv-02222",
+      "kind": "ingest",
+      "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of thirty-five thousand dollars ($35,000).\nProvide required website and direct notices to parents about children’s information collection, use, and disclosure.\nObtain verifiable parental consent before collecting, using, or disclosing children’s personal information, and delete parent online contact information when consent is not obtained.\nEstablish and maintain a comprehensive information security program protecting covered information, including risk assessments, safeguards, testing, service-provider controls, and periodic updates.\nObtain an initial and biennial independent third-party assessment of the information security program; biennial assessments continue for ten years.\nProvide annual information-security compliance certifications for ten years.\nLasts ten years for the required biennial assessments and annual certifications.",
+      "definitions": [],
+      "fields": {
+        "company": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+        "date": "2019-05-02",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [
+          "coppa",
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+            "kind": "order",
+            "date": "2019-05-02",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-united-states-v-unixiz-inc-complaint-d9c6d5",
+            "kind": "complaint",
+            "date": "2019-04-24"
+          }
+        ],
+        "case_status": "final",
+        "authority": "COPPA Rule",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 4,
+            "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+            "fingerprint": "c7d244cf7eeb",
+            "changed_from": {
+              "key": "ftc-dnj-2-17-cv-00758",
+              "label": "VIZIO, Inc.",
+              "date": "2017-02-14",
+              "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+              "page": 2
+            }
+          },
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 6,
+            "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+            "fingerprint": "e385d478b464"
+          },
+          {
+            "term": "Release Of Personal Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+            "fingerprint": "8fc2269f4876"
+          }
+        ]
+      },
+      "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+      "citation": {
+        "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-ddc-1-24-cv-01034",
+      "kind": "ingest",
+      "label": "Monument, Inc.",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty judgment of Two Million and Five Hundred Thousand Dollars ($2,500,000), suspended subject to the order's conditions.\nPermanently bans disclosure of Health Information to Third Parties for Advertising Purposes.\nRequires Affirmative Express Consent before disclosing any consumer's Health Information to any Third Party.\nRequires data identification, disclosure, deletion instructions, and confirmations for Covered Information shared without consent.\nRequires notice to Covered Users within 14 days after the effective date.\nRequires a comprehensive privacy program within 60 days, including risk assessments, safeguards, retention and deletion controls, training, and reviews.\nRequires independent initial and biennial privacy assessments; annual certifications for 10 years; and lasts 20 years for biennial assessments.",
+      "definitions": [],
+      "fields": {
+        "company": "Monument, Inc.",
+        "date": "2024-06-07",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security",
+          "ai"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+            "kind": "order",
+            "date": "2024-06-07",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-united-states-v-monument-inc-complaint-389200",
+            "kind": "complaint",
+            "date": "2024-04-11"
+          }
+        ],
+        "case_status": "final",
+        "authority": "OARFPA; FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "D.D.C.",
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+            "fingerprint": "12cf3ac96e9c",
+            "changed_from": {
+              "key": "ftc-nd-cal-5-19-cv-02222",
+              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+              "date": "2019-05-02",
+              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+              "page": 4
+            }
+          },
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+            "fingerprint": "662ecfd7d73f",
+            "changed_from": {
+              "key": "ftc-nd-cal-5-19-cv-02222",
+              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+              "date": "2019-05-02",
+              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+              "page": 6
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+      "citation": {
+        "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-2-25-cv-00447",
+      "kind": "ingest",
+      "label": "Cognosphere, LLC",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of Twenty Million Dollars ($20,000,000), payable within fourteen days of entry.\nObtain a parent's affirmative express consent before child or early teen accounts spend fiat currency or cryptocurrency in-game, after required disclosures.\nOffer consumers a direct fiat-currency option to purchase chances through covered mechanisms without first buying or exchanging virtual currency.\nDo not misrepresent covered content, odds, costs, covered-mechanism terms, or other material facts.\nDisclose odds, potential total fiat costs, virtual-currency transaction counts and exchange rates, and covered-item information as specified.\nObtain verifiable parental consent before collecting, using, or disclosing children's personal information, and provide required notices.\nImplement a neutral age gate, delete covered personal information when age or consent requirements are unmet, and provide specified deletion-related statements.",
+      "definitions": [],
+      "fields": {
+        "company": "Cognosphere, LLC",
+        "date": "2025-01-21",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "coppa"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+            "kind": "order",
+            "date": "2025-01-21",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-united-states-v-cognosphere-llc-complaint-414a10",
+            "kind": "complaint",
+            "date": "2025-01-17"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+            "fingerprint": "4b1a9682d590",
+            "changed_from": {
+              "key": "ftc-ddc-1-24-cv-01034",
+              "label": "Monument, Inc.",
+              "date": "2024-06-07",
+              "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+              "page": 7
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 8,
+            "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+            "fingerprint": "8fc2269f4876"
+          }
+        ]
+      },
+      "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+      "citation": {
+        "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+        "page": 214,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-sdny-1-23-cv-08960",
+      "kind": "ingest",
+      "label": "Voyager Digital, LLC",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of $570,100,000 against Stephen Ehrlich, with the judgment partially suspended after payment of $2,800,000, subject to the stated conditions.\nThe Individual Defendant is permanently banned from advertising, marketing, promoting, offering for sale, or assisting with retail products or services used to trade Cryptocurrency.\nThe Individual Defendant and covered persons must not misrepresent material facts about products or services, including costs, restrictions, or performance.\nThe Individual Defendant and covered persons must not obtain customer financial information through false, fictitious, or fraudulent representations or violate the Gramm-Leach-Bliley Act.\nThe Individual Defendant and covered persons must not disclose a consumer's Nonpublic Personal Information without the consumer's Express Informed Consent, except when legally required or requested by a government agency.\nCovered persons must provide requested customer information for redress within 14 days, not use or disclose pre-Order customer information, and destroy it within 30 days after written direction, subject to legal exceptions.\nThe stated permanent restraints and injunctions last permanently.",
+      "definitions": [],
+      "fields": {
+        "company": "Voyager Digital, LLC",
+        "date": "2025-06-27",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "glba",
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-f75857",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-f75857",
+            "kind": "order",
+            "date": "2025-06-27",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-c-fbf915",
+            "kind": "complaint",
+            "date": "2023-10-12"
+          }
+        ],
+        "case_status": "final",
+        "authority": "GLBA; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "S.D.N.Y.",
+        "key_definitions": [
+          {
+            "term": "Nonpublic Personal Information",
+            "family": "personal information",
+            "page": 4,
+            "record_id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-f75857",
+            "fingerprint": "d0607da19d96"
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-f75857",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-f75857",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-dnj-2-17-cv-00758",
+      "kind": "ingest",
+      "label": "VIZIO, Inc.",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "$1,500,000 payment to the Commission and $1,000,000 New Jersey Monetary Relief, including $300,000 suspended for five years.\nDestroy Viewing Data collected before March 1, 2016 within 120 days, subject to stated exceptions.\nBefore collecting Viewing Data, prominently disclose collection, sharing, third parties, and purposes; obtain affirmative express consent and provide revocation instructions.\nEstablish and maintain a written comprehensive privacy program addressing privacy risks and protecting Covered Information.\nObtain initial and biennial independent privacy assessments for 20 years.\nDo not misrepresent the collection, use, maintenance, protection, privacy, confidentiality, or security of Covered Information, or the purpose of its collection, use, or disclosure.",
+      "definitions": [],
+      "fields": {
+        "company": "VIZIO, Inc.",
+        "date": "2017-02-14",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+            "kind": "order",
+            "date": "2017-02-14",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-complaint-df6241",
+            "kind": "complaint",
+            "date": "2017-02-06"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "D.N.J.",
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 2,
+            "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+            "fingerprint": "059213cd46ed"
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-d-ariz-2-19-cv-05772",
+      "kind": "ingest",
+      "label": "The University of Phoenix, Inc.",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of $190,966,806, consisting of $50,000,000 paid to the Commission and ceased collection of at least $140,966,806 in Covered Consumer Debt.\nPermanently stop collecting, assigning, selling, or transferring Covered Consumer Debt; clear it from financial systems and seek deletion from consumer credit files.\nRefund payments received for Covered Consumer Debt after September 30, 2019, within 30 days of receipt or entry of the Order.\nNotify consumers with Covered Consumer Debt by email and written notice within 15 business days of entry.\nDo not deny access to any diploma or transcript because of Covered Consumer Debt.\nDo not misrepresent relationships, curricula, employment prospects, or outcomes; substantiate benefit or outcome claims with competent and reliable evidence.\nLasts permanently for the misrepresentation, debt-collection, and related restraints stated in the Order.",
+      "definitions": [],
+      "fields": {
+        "company": "The University of Phoenix, Inc.",
+        "date": "2019-12-20",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-university-of-phoenix-2addca",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-university-of-phoenix-2addca",
+            "kind": "order",
+            "date": "2019-12-20",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-university-of-phoenix-679b6b",
+            "kind": "complaint",
+            "date": "2019-12-10"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "D. Ariz.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-university-of-phoenix-2addca",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-university-of-phoenix-2addca",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-2-26-cv-13701",
+      "kind": "ingest",
+      "label": "SHEIN Distribution Corporation",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of One-Hundred Million Dollars ($100,000,000), payable within 30 days by electronic fund transfer.\nOffer delayed-shipment buyers a clear option to consent to delay or cancel for a prompt refund, and promptly refund cancelled orders.\nProvide simple written and verbal customer-service contact methods, respond reasonably, and follow specified ticket-closure procedures.\nDo not misrepresent shipping, supplier audits, cotton traceability, customer reviews, endorsements, or review ratings.\nDisplay reviews suppressed for ratings, sentiment, or returned products, subject to stated exceptions, and apply review-screening protocols equally.\nFor each removed consumer review, retain the review, removal date and time, and removal method.\nLasts permanently.",
+      "definitions": [],
+      "fields": {
+        "company": "SHEIN Distribution Corporation",
+        "date": "2026-12-09",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-shein-distribution-co-adc5cb",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-shein-distribution-co-adc5cb",
+            "kind": "order",
+            "date": "2026-12-09",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-shein-distribution-co-676a71",
+            "kind": "complaint",
+            "date": "2026-11-24"
+          }
+        ],
+        "case_status": "final",
+        "authority": "Consumer Reviews Rule; FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-shein-distribution-co-adc5cb",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-shein-distribution-co-adc5cb",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-ddc-1-23-cv-01549",
+      "kind": "ingest",
+      "label": "Ring LLC",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of five million eight hundred thousand dollars ($5,800,000).\nDelete or destroy pre-March 2018 covered recordings within 30 days, and covered face embeddings and affected work product within 90 days, unless technically infeasible as specified.\nEstablish and maintain a comprehensive privacy and data security program protecting covered information within 180 days, for 20 years.\nImplement safeguards including limits and consent requirements for human review, access controls, multi-factor authentication, logging, encryption, training, and security testing.\nObtain an initial and biennial independent third-party assessment of the privacy and data security program for 20 years.\nDo not misrepresent access, review, disclosure, or security of covered information and products; report covered incidents and notify eligible customers as required.\nLasts 20 years after entry of the order.",
+      "definitions": [],
+      "fields": {
+        "company": "Ring LLC",
+        "date": "2023-06-16",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-ring-llc-250b50",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-ring-llc-250b50",
+            "kind": "order",
+            "date": "2023-06-16",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-ring-llc-complaint-3e6e64",
+            "kind": "complaint",
+            "date": "2023-05-31"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "D.D.C.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-ring-llc-250b50",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-ring-llc-250b50",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-edny-2-23-cv-04735",
+      "kind": "ingest",
+      "label": "Publishers Clearing House LLC",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment: $18,500,000, payable to the FTC within 14 days of entry.\nPermanently ban representing that a purchase is necessary to enter a sweepstakes or improves the chances of winning.\nPermanently ban misrepresenting sweepstakes entry, winning likelihood, deadlines, urgency, product costs, return costs, risk, or the collection, use, disclosure, privacy, security, or anonymization of collected information.\nClearly and conspicuously disclose that no purchase is necessary and a purchase will not improve winning chances, and provide direct sweepstakes-entry options.\nWithin 30 days, delete collected information gathered before January 1, 2019, subject to stated processing, legal, government-request, and re-registration exceptions.\nProvide clear product-order cost disclosures, order confirmations, cancellation and return information, and comply with the specified commercial-email subject-heading prohibition.",
+      "definitions": [],
+      "fields": {
+        "company": "Publishers Clearing House LLC",
+        "date": "2023-06-30",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-publishers-clearing-h-9c3bfe",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-publishers-clearing-h-9c3bfe",
+            "kind": "order",
+            "date": "2023-06-30",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-publishers-clearing-h-3a8b39",
+            "kind": "complaint",
+            "date": "2023-06-26"
+          }
+        ],
+        "case_status": "final",
+        "authority": "CAN-SPAM; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "E.D.N.Y.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-publishers-clearing-h-9c3bfe",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-publishers-clearing-h-9c3bfe",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-md-fla-6-16-cv-00982",
+      "kind": "ingest",
+      "label": "Life Management Services of Orange County, LLC",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Consumer redress or other monetary judgment: No money is imposed by this document; it only proposes a $23,099,878.02 monetary judgment.\nPermanently bans Kevin Guice from telemarketing.\nProhibits Kevin Guice from advertising, marketing, or selling any debt-relief product or service.\nProhibits false or misleading statements in connection with selling any good or service.\nRequires written consent before obtaining a consumer credit-card cash advance or submitting a consumer's billing information.\nProhibits using customer information obtained through the deceptive practices.",
+      "definitions": [],
+      "fields": {
+        "company": "Life Management Services of Orange County, LLC",
+        "date": "2017-05-01",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
+            "kind": "order",
+            "date": "2017-05-01",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bd4724",
+            "kind": "complaint",
+            "date": "2016-06-07"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-05-01",
+        "authority": "TSR; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "M.D. Fla.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
+        "page": 33,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-d-idaho-2-22-cv-00377",
+      "kind": "ingest",
+      "label": "Kochava, Inc.",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nDo not sell, license, transfer, share, or disclose identified Sensitive Location Data, except for a directly requested service with a direct consumer relationship and affirmative express consent.\nEstablish and maintain a Sensitive Location Data Program, including identifying sensitive locations, testing safeguards quarterly, and deleting or rendering non-sensitive unconsented sensitive location data.\nProvide customers who received Precise Location Data in the past two years with a copy of the Order within 90 days.\nAssess suppliers’ consent for Supplier-Provided Location Data and stop using, selling, licensing, transferring, sharing, or disclosing data without confirmed consent.\nProvide consumer means to identify recipients, withdraw consent, and request deletion; stop using or disclosing data within 30 days after consent withdrawal and delete requested data within 30 days.\nEstablish and maintain a comprehensive privacy program, including annual risk assessments, safeguards, privacy training, and annual testing and updates; order lasts 10 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Kochava, Inc.",
+        "date": "2026-06-25",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+            "kind": "order",
+            "date": "2026-06-25",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-complaint-919f47",
+            "kind": "complaint",
+            "date": "2024-07-15"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "D. Idaho",
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+            "fingerprint": "9406390dc7bb",
+            "changed_from": {
+              "key": "ftc-ddc-1-24-cv-01034",
+              "label": "Monument, Inc.",
+              "date": "2024-06-07",
+              "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+              "page": 5
+            }
+          },
+          {
+            "term": "Historical Location Data",
+            "family": "location data",
+            "page": 6,
+            "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+            "fingerprint": "d8561c36111c"
+          },
+          {
+            "term": "Precise Location Data",
+            "family": "location data",
+            "page": 6,
+            "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+            "fingerprint": "563afe0a4583"
+          },
+          {
+            "term": "Sensitive Locations",
+            "family": "sensitive data",
+            "page": 7,
+            "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+            "fingerprint": "894078004517"
+          },
+          {
+            "term": "Sensitive Location Data",
+            "family": "location data",
+            "page": 7,
+            "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+            "fingerprint": "cecce9ef7256"
+          },
+          {
+            "term": "Supplier-Provided Location Data",
+            "family": "location data",
+            "page": 8,
+            "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+            "fingerprint": "5cd42ace9f3c"
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-8-18-cv-00936",
+      "kind": "ingest",
+      "label": "James Christiano, NetDotSolutions, Inc., and TeraMESH Networks, Inc.",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of One Million, Three Hundred Fifty Thousand Dollars ($1,350,000).\nPermanently bans telemarketing involving an Automatic Dialer, providing access to one for telemarketing, and certain ownership interests in businesses engaging in that conduct.\nPermanently prohibits violations of the Telemarketing Sales Rule in connection with telemarketing.\nRequires reviewing current and prospective clients for Automatic Dialer telemarketing and immediately terminating or refusing relationships when such conduct is found.\nRequires full cooperation with FTC representatives in this case and related investigations.\nLasts twelve years for specified compliance notices and record creation, while certain order acknowledgments last five years.",
+      "definitions": [],
+      "fields": {
+        "company": "James Christiano, NetDotSolutions, Inc., and TeraMESH Networks, Inc.",
+        "date": "2019-03-26",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-james-christiano-747c7d",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-james-christiano-747c7d",
+            "kind": "order",
+            "date": "2019-03-26",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-james-christiano-comp-d16e47",
+            "kind": "complaint",
+            "date": "2018-05-31"
+          }
+        ],
+        "case_status": "final",
+        "authority": "TSR",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-james-christiano-747c7d",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-james-christiano-747c7d",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-2-16-cv-00579",
+      "kind": "ingest",
+      "label": "DeVry Education Group Inc.",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment: $100,000,000 in equitable monetary relief, including $49,400,000 paid to the FTC, $30,351,019 in private student-loan forgiveness, and $20,248,981 in accounts-receivable debt forgiveness.\nPermanently stop misrepresenting students’ or graduates’ employment success, compensation, educational benefits, or other material facts.\nMake covered representations only when non-misleading and supported by competent and reliable evidence.\nPreserve substantiation evidence and specified student, complaint, employment, compensation, and methodology records; produce requested documents within 45 days, subject to FERPA.\nEstablish and maintain a training program for relevant personnel for 20 years, including training on prohibited representations.\nDo not enter into or enforce covered non-disparagement agreements; cooperate with current and former students’ reasonable requests for enrollment, billing, transcript, and diploma information.\nLasts 20 years for the training program; deceptive-claims and non-disparagement prohibitions are permanent.",
+      "definitions": [],
+      "fields": {
+        "company": "DeVry Education Group Inc.",
+        "date": "2016-12-19",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-devry-education-group-c6c804",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-devry-education-group-c6c804",
+            "kind": "order",
+            "date": "2016-12-19",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-devry-education-group-a6bc0c",
+            "kind": "complaint",
+            "date": "2016-01-27"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-devry-education-group-c6c804",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-devry-education-group-c6c804",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-nd-ill-1-19-cv-01984",
+      "kind": "ingest",
+      "label": "Day Pacer LLC",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money stated in this order.\nThe Day Pacer Defendants are permanently banned from participating in telemarketing.\nThe Day Pacer Defendants are permanently banned from assisting others engaged in telemarketing.\nLasts permanently.",
+      "definitions": [],
+      "fields": {
+        "company": "Day Pacer LLC",
+        "date": "2023-11-21",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-day-pacer-llc-8326cd",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-day-pacer-llc-8326cd",
+            "kind": "order",
+            "date": "2023-11-21",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-day-pacer-llc-complai-398bb4",
+            "kind": "complaint",
+            "date": "2019-03-22"
+          }
+        ],
+        "case_status": "final",
+        "authority": "TSR",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Ill.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-day-pacer-llc-8326cd",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-day-pacer-llc-8326cd",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-nd-ill-1-19-cv-05739",
+      "kind": "ingest",
+      "label": "Career Education Corporation",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of Thirty Million Dollars ($30,000,000) as equitable monetary relief, including restitution.\nDo not misrepresent government affiliation or endorsement, educational-advisor independence, job or benefits applications, employment benefits, costs, restrictions, limitations, or conditions.\nProvide lead aggregators a copy of the Order, obtain compliance acknowledgments or stop purchasing Covered Information, and provide the Order to lead generators within stated deadlines.\nMonitor lead sources, review lead-generation materials before using or purchasing Covered Information, withhold payment for prohibited or noncompliant materials, and investigate complaints.\nDo not make prohibited telemarketing calls, including calls to numbers on the National Do Not Call Registry without required authorization or business relationship, or calls to people who opted out.\nTelemarketing calls must truthfully disclose the seller or charity, call purpose, and goods or services; prerecorded calls require written permission and specified opt-out mechanisms.\nThe order permanently restrains and enjoins the defendants from the prohibited conduct.",
+      "definitions": [],
+      "fields": {
+        "company": "Career Education Corporation",
+        "date": "2019-10-09",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-career-education-corp-29ae1c",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-career-education-corp-29ae1c",
+            "kind": "order",
+            "date": "2019-10-09",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-career-education-corp-d87b4a",
+            "kind": "complaint",
+            "date": "2019-08-27"
+          }
+        ],
+        "case_status": "final",
+        "authority": "TSR; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Ill.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-career-education-corp-29ae1c",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-career-education-corp-29ae1c",
+        "page": 14,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-wd-wis-3-24-cv-00288",
+      "kind": "ingest",
+      "label": "Aqua Finance, Inc.",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of $43,605,980, consisting of $20,000,000 paid to the FTC and $23,605,980 in covered consumer debt that must not be collected, collected, or assigned.\nStop misrepresenting credit agreement terms, including interest rates, payments, interest accrual, repayment periods, fees, and total costs.\nMonitor dealers, require written compliance agreements and accurate financing information, investigate dealer complaints, and terminate dealers with patterns of violations.\nClearly disclose required credit terms before consumers sign agreements, including creditor identity, APR, financing and payment details, and possible UCC filing effects.\nUse reasonable written policies and procedures for accurate credit reporting, investigate qualified direct disputes, and comply with FCRA furnishing duties.\nNotify covered-debt consumers, request deletion of covered debts from credit reports, terminate related UCC fixture filings, and refund post-order payments.\nDo not disclose, use, or benefit from customer information obtained in connection with extending consumer credit, except as legally required or requested.",
+      "definitions": [],
+      "fields": {
+        "company": "Aqua Finance, Inc.",
+        "date": "2024-07-08",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-aqua-finance-inc-6ff0ce",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-aqua-finance-inc-6ff0ce",
+            "kind": "order",
+            "date": "2024-07-08",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-aqua-finance-inc-comp-62fdb6",
+            "kind": "complaint",
+            "date": "2024-05-01"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FCRA; FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "W.D. Wis.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-aqua-finance-inc-6ff0ce",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-aqua-finance-inc-6ff0ce",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-8-17-cv-00058",
+      "kind": "ingest",
+      "label": "Aaron Michael Jones",
+      "date": "2026-12-25T16:53:18Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of Two Million, Seven Hundred Thousand Dollars ($2,700,000).\nPermanently bans telemarketing, including assisting others, providing automated dialing systems, Caller ID numbers, or consumer data lists.\nPermanently bans calls delivering prerecorded messages and calls to numbers on the National Do Not Call Registry.\nPermanently bans holding an ownership interest in a business engaging in those prohibited acts.\nLasts permanently for the telemarketing, robocall, Do Not Call, and related ownership bans.",
+      "definitions": [],
+      "fields": {
+        "company": "Aaron Michael Jones",
+        "date": "2017-05-31",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-aaron-michael-jones-e3fb1c",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-aaron-michael-jones-e3fb1c",
+            "kind": "order",
+            "date": "2017-05-31",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-aaron-michael-jones-c-db2c43",
+            "kind": "complaint",
+            "date": "2017-01-11"
+          }
+        ],
+        "case_status": "final",
+        "authority": "TSR",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-aaron-michael-jones-e3fb1c",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-aaron-michael-jones-e3fb1c",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-25T14:24:22Z"
+  "published_at": "2026-12-25T14:24:30Z"
 }
