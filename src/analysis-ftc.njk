@@ -52,7 +52,7 @@ eleventyComputed:
         <td>{% if row.placeholder or not row.authority %}<span class="pending">pending</span>{% else %}{{ row.authority }}{% endif %}</td>
         <td class="c-topics">{% if row.placeholder %}<span class="pending">pending</span>{% else %}{% for t in row.topics %}{{ t.label }}{% if not loop.last %} · {% endif %}{% endfor %}{% if not row.topics.length %}—{% endif %}{% endif %}</td>
         <td class="money">{% if row.placeholder or not row.lines.length %}<span class="pending">pending</span>{% else %}{{ row.money or "—" }}{% endif %}</td>
-        <td><a href="{{ row.record_url }}">record</a>{% if row.pdf_url %} · <a href="{{ row.pdf_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}</td>
+        <td>{% for k in row.links %}{% if not loop.first %} · {% endif %}<a href="{{ k.record_url }}">{{ k.label }}</a>{% if k.pdf_url %} <a href="{{ k.pdf_url }}" target="_blank" rel="noopener">(PDF)</a>{% endif %}{% endfor %}</td>
       </tr>
       <tr class="detail" hidden><td colspan="7">
         <div class="terms{% if row.placeholder or not row.lines.length %} pending-note{% endif %}">
