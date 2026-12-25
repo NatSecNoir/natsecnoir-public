@@ -1,5 +1,5 @@
 {
- "count": 669,
+ "count": 672,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -10010,6 +10010,48 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:17:14Z",
+   "title": "Federal Trade Commission v. Aylo Group Ltd",
+   "issuing_body": "D Utah",
+   "doc_type": "court order",
+   "doc_date": "2025-09-08",
+   "docket": "2:25-cv-00752",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.158931/gov.uscourts.utd.158931.6.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "053015ea04ff89514a83f6bb8de8a6243119499cd6374266e55e96b8413f2bbd",
+   "approved_at": "2026-12-25T15:18:01Z",
+   "published_at": "2026-12-25T15:18:45Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:18:01Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-fox-in-the-henhouse-8c3136",
    "status": "approved",
    "ingested_at": "2026-11-12T02:45:51Z",
@@ -11136,6 +11178,114 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-19-ses-intelsat-nsa-c840e8/source-c840e8bf.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-f75857",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:16:43Z",
+   "title": "Federal Trade Commission v. Voyager Digital, LLC",
+   "issuing_body": "SD NY",
+   "doc_type": "court order",
+   "doc_date": "2025-06-27",
+   "docket": "1:23-cv-08960",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.608103/gov.uscourts.nysd.608103.121.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "f75857eb346eeda65b8d8e9e33fff7fa426ad4fc2ca8773c83852a8e913a623f",
+   "approved_at": "2026-12-25T15:18:01Z",
+   "published_at": "2026-12-25T15:18:45Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:16:56Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:23-cv-08960-GHW-SLC",
+    "document": "121",
+    "filed": "2025-06-27",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 15
+     },
+     "2": {
+      "page": 2,
+      "of": 15
+     },
+     "3": {
+      "page": 3,
+      "of": 15
+     },
+     "4": {
+      "page": 4,
+      "of": 15
+     },
+     "5": {
+      "page": 5,
+      "of": 15
+     },
+     "6": {
+      "page": 6,
+      "of": 15
+     },
+     "7": {
+      "page": 7,
+      "of": 15
+     },
+     "8": {
+      "page": 8,
+      "of": 15
+     },
+     "9": {
+      "page": 9,
+      "of": 15
+     },
+     "10": {
+      "page": 10,
+      "of": 15
+     },
+     "11": {
+      "page": 11,
+      "of": 15
+     },
+     "12": {
+      "page": 12,
+      "of": 15
+     },
+     "13": {
+      "page": 13,
+      "of": 15
+     },
+     "14": {
+      "page": 14,
+      "of": 15
+     },
+     "15": {
+      "page": 15,
+      "of": 15
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -13987,6 +14137,156 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:16:57Z",
+   "title": "United States v. Cognosphere, LLC",
+   "issuing_body": "CD Cal",
+   "doc_type": "court order",
+   "doc_date": "2025-01-21",
+   "docket": "2:25-cv-00447",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.954513/gov.uscourts.cacd.954513.8.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "f2155dac7bb964b2e0bfed1b710b719854096d8991b074dd023cea08ece885a1",
+   "approved_at": "2026-12-25T15:18:01Z",
+   "published_at": "2026-12-25T15:18:45Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:17:13Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:25-cv-00447-MCS-PVC",
+    "document": "8",
+    "filed": "2025-01-21",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 23
+     },
+     "2": {
+      "page": 2,
+      "of": 23
+     },
+     "3": {
+      "page": 3,
+      "of": 23
+     },
+     "4": {
+      "page": 4,
+      "of": 23,
+      "pageid": 207
+     },
+     "5": {
+      "page": 5,
+      "of": 23,
+      "pageid": 208
+     },
+     "6": {
+      "page": 6,
+      "of": 23
+     },
+     "7": {
+      "page": 7,
+      "of": 23
+     },
+     "8": {
+      "page": 8,
+      "of": 23
+     },
+     "9": {
+      "page": 9,
+      "of": 23,
+      "pageid": 212
+     },
+     "10": {
+      "page": 10,
+      "of": 23,
+      "pageid": 213
+     },
+     "11": {
+      "page": 11,
+      "of": 23
+     },
+     "12": {
+      "page": 12,
+      "of": 23,
+      "pageid": 215
+     },
+     "13": {
+      "page": 13,
+      "of": 23
+     },
+     "14": {
+      "page": 14,
+      "of": 23,
+      "pageid": 217
+     },
+     "15": {
+      "page": 15,
+      "of": 23
+     },
+     "16": {
+      "page": 16,
+      "of": 23,
+      "pageid": 219
+     },
+     "17": {
+      "page": 17,
+      "of": 23
+     },
+     "18": {
+      "page": 18,
+      "of": 23
+     },
+     "19": {
+      "page": 19,
+      "of": 23
+     },
+     "20": {
+      "page": 20,
+      "of": 23,
+      "pageid": 223
+     },
+     "21": {
+      "page": 21,
+      "of": 23,
+      "pageid": 224
+     },
+     "22": {
+      "page": 22,
+      "of": 23,
+      "pageid": 225
+     },
+     "23": {
+      "page": 23,
+      "of": 23
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
