@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-25",
-  "last_changed": "2026-12-25T16:53:18Z",
+  "last_changed": "2026-12-25T17:09:10Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2906,7 +2906,14 @@
             "family": "personal information",
             "page": 6,
             "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
-            "fingerprint": "e385d478b464"
+            "fingerprint": "e385d478b464",
+            "changed_from": {
+              "key": "ftc-d-ariz-2-17-cv-02117",
+              "label": "Blue Global, LLC",
+              "date": "2017-07-05",
+              "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+              "page": 4
+            }
           },
           {
             "term": "Release Of Personal Information",
@@ -2974,11 +2981,11 @@
             "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
             "fingerprint": "12cf3ac96e9c",
             "changed_from": {
-              "key": "ftc-nd-cal-5-19-cv-02222",
-              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
-              "date": "2019-05-02",
-              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
-              "page": 4
+              "key": "ftc-cd-cal-2-23-cv-09824",
+              "label": "CRI Genetics, LLC",
+              "date": "2023-12-11",
+              "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+              "page": 5
             }
           },
           {
@@ -2988,11 +2995,11 @@
             "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
             "fingerprint": "662ecfd7d73f",
             "changed_from": {
-              "key": "ftc-nd-cal-5-19-cv-02222",
-              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
-              "date": "2019-05-02",
-              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
-              "page": 6
+              "key": "ftc-ed-pa-2-23-cv-05023",
+              "label": "Rite Aid Corporation",
+              "date": "2024-02-26",
+              "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
+              "page": 118
             }
           }
         ]
@@ -3054,10 +3061,10 @@
             "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
             "fingerprint": "4b1a9682d590",
             "changed_from": {
-              "key": "ftc-ddc-1-24-cv-01034",
-              "label": "Monument, Inc.",
-              "date": "2024-06-07",
-              "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+              "key": "ftc-cd-cal-2-24-cv-05753",
+              "label": "NGL Labs, LLC",
+              "date": "2024-07-14",
+              "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
               "page": 7
             }
           },
@@ -3494,11 +3501,11 @@
             "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
             "fingerprint": "9406390dc7bb",
             "changed_from": {
-              "key": "ftc-ddc-1-24-cv-01034",
-              "label": "Monument, Inc.",
-              "date": "2024-06-07",
-              "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
-              "page": 5
+              "key": "ftc-d-utah-2-25-cv-00752",
+              "label": "Aylo Group Ltd.",
+              "date": "2025-09-08",
+              "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+              "page": 7
             }
           },
           {
@@ -3852,9 +3859,791 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-sd-cal-3-23-cv-01444",
+      "kind": "ingest",
+      "label": "Automators LLC",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of Twenty-One Million Seven Hundred and SixtyFive Thousand Nine Hundred and Two Dollars and Sixty-Five Cents ($21,765,902.65), jointly and severally; the remainder is suspended subject to the order's conditions.\nPermanently bans Automators LLC and specified defendants from marketing or selling business opportunities involving managing or operating e-commerce stores in an online marketplace, or related coaching programs.\nPermanently bans misleading or unsupported earnings claims, AI profitability claims, false testimonials, material misrepresentations, and restrictions or penalties on consumer reviews.\nRequires disclosure of specified seller, litigation, refund, and purchaser information at least seven days before a consumer contracts or pays for a covered program or opportunity.\nRequires surrender of specified assets to the receiver or FTC and cooperation with the receiver to wind down businesses and liquidate assets.\nProhibits using, selling, renting, leasing, transferring, or disclosing covered customer identifying and financial information, and requires destruction within 30 days after FTC written direction.\nPermanent injunctions and related obligations; no other duration is stated.",
+      "definitions": [],
+      "fields": {
+        "company": "Automators LLC",
+        "date": "2024-02-26",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "ai"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-automators-llc-84baf6",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-automators-llc-84baf6",
+            "kind": "order",
+            "date": "2024-02-26",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-automators-llc-compla-2caaec",
+            "kind": "complaint",
+            "date": "2023-08-08"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "S.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-automators-llc-84baf6",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-automators-llc-84baf6",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-d-utah-2-25-cv-00752",
+      "kind": "ingest",
+      "label": "Aylo Group Ltd.",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalties of $15,000,000, with $5,000,000 payable and the remaining $10,000,000 suspended conditionally on compliance.\nEstablish and maintain a comprehensive program to prevent the publication and dissemination of child sexual abuse material and non-consensual material, including age and consent verification, content review, reporting, removal, and user complaint processes.\nEstablish and maintain a comprehensive privacy and information security program protecting covered information, including access controls, phishing-resistant multi-factor authentication, encryption, data separation, retention limits, employee training, and regular testing.\nDo not misrepresent practices concerning CSAM or NCM prevention, or the collection, use, disclosure, deletion, access, privacy, or security of covered information.\nObtain initial and biennial independent third-party assessments of the CSAM/NCM prevention and privacy/security programs for ten years.\nPublish CSAM and NCM prevention transparency reports twice yearly and post the required user notice for two years.\nLasts 10 years for the biennial assessments; the order otherwise states no general termination period.",
+      "definitions": [],
+      "fields": {
+        "company": "Aylo Group Ltd.",
+        "date": "2025-09-08",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+            "kind": "order",
+            "date": "2025-09-08",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-compla-948bd6",
+            "kind": "complaint",
+            "date": "2025-09-03"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "D. Utah",
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+            "fingerprint": "683eca45e384",
+            "changed_from": {
+              "key": "ftc-ddc-1-24-cv-01034",
+              "label": "Monument, Inc.",
+              "date": "2024-06-07",
+              "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+              "page": 5
+            }
+          },
+          {
+            "term": "Model",
+            "family": "artificial intelligence",
+            "page": 7,
+            "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+            "fingerprint": "d50dcf14b219"
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-d-ariz-2-17-cv-02117",
+      "kind": "ingest",
+      "label": "Blue Global, LLC",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of one hundred four million four hundred seventy thousand eight hundred seventeen dollars ($104,470,817), suspended; the judgment is not dischargeable in Defendant Kay's bankruptcy and becomes due if the suspension is lifted.\nDo not misrepresent the privacy, confidentiality, or security protections for consumers' Personal Information, or the entities and purposes for sharing it, in connection with Financial Products or Services.\nDo not sell, transfer, or disclose consumers' Sensitive Personal Information unless the consumer requested the Financial Product or Service, the disclosure is necessary, express informed consent was obtained, and recipient-screening requirements are met.\nObtain and annually renew recipient certifications, verify recipients, monitor their use through reasonable procedures and periodic audits, and immediately stop disclosures when misuse or unreliable certifications are indicated.\nDo not use, disclose, or benefit from customer Personal Information obtained before entry of the Order; destroy it in all forms within 30 days using methods that prevent unauthorized access and reconstruction.\nLasts permanently for the specified restraints and injunctions. The customer-information destruction deadline is 30 days after entry. The monetary judgment suspension is subject to the Order's conditions.",
+      "definitions": [],
+      "fields": {
+        "company": "Blue Global, LLC",
+        "date": "2017-07-05",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+            "kind": "order",
+            "date": "2017-07-05",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-07-05",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": "D. Ariz.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 4,
+            "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+            "fingerprint": "4bd47d7b28c4"
+          },
+          {
+            "term": "Sensitive Personal Information",
+            "family": "personal information",
+            "page": 4,
+            "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+            "fingerprint": "5c80817c1111"
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+        "page": 9,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-2-23-cv-09824",
+      "kind": "ingest",
+      "label": "CRI Genetics, LLC",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: $700,000.00, payable to California in installments of $175,000.00.\nBefore using DNA Information, clearly disclose all use and sharing purposes separately from a privacy policy and obtain the consumer's affirmative express consent.\nDelete or destroy covered information upon qualifying consumers' requests, within the time periods stated in the Order.\nDo not make unsupported or misleading claims about DNA testing accuracy, ancestry results, patents, endorsements, billing, or charges.\nDisclose material connections clearly and conspicuously near relevant content or endorsements.\nLasts 5 years for related-business application of Sections I through VII; the Order otherwise states no general expiration.",
+      "definitions": [],
+      "fields": {
+        "company": "CRI Genetics, LLC",
+        "date": "2023-12-11",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+            "kind": "order",
+            "date": "2023-12-11",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-comp-bd8860",
+            "kind": "complaint",
+            "date": "2023-11-20"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+            "fingerprint": "a3a25f9a3d07",
+            "changed_from": {
+              "key": "ftc-nd-cal-5-19-cv-02222",
+              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+              "date": "2019-05-02",
+              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+              "page": 4
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+        "page": 8,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-d-mass-1-24-cv-12940",
+      "kind": "ingest",
+      "label": "Evolv Technologies Holdings, Inc.",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nStop making or helping others make misleading claims about weapons detection, harmless-item handling, accuracy, false alarms, screening speed, labor costs, testing, or other material performance, including algorithmic or AI features, unless supported by competent and reliable evidence.\nNotify covered K-12 school customers of the order and their right to cancel contracts within 60 days of receiving the notice.\nSend the required notice by email within 7 days of entry, resend it by postal mail if the email is not opened, and include a one-step online cancellation form.\nAllow customers who cancel to owe no money after the effective cancellation date, except fees already due.",
+      "definitions": [],
+      "fields": {
+        "company": "Evolv Technologies Holdings, Inc.",
+        "date": "2024-12-05",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "ai"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-584f55",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-584f55",
+            "kind": "order",
+            "date": "2024-12-05",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-a2043c",
+            "kind": "complaint",
+            "date": "2024-11-26"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-12-05",
+        "authority": "FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "D. Mass.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-584f55",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-584f55",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-wd-tex-5-24-cv-00001",
+      "kind": "ingest",
+      "label": "FloatMe Corp.",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of Three Million Dollars ($3,000,000).\nDo not misrepresent funds, availability, fees, cancellation or refunds, or use of automated, algorithmic, artificial intelligence, or machine learning processes.\nFor negative-option products, clearly disclose costs, recurring charges, deadlines, seller identity, cancellation terms, and a simple cancellation mechanism before obtaining billing information.\nObtain express informed consent before using billing information for negative-option payments.\nProvide a simple, easy-to-use cancellation mechanism through the same channel used to enroll, without obstructing cancellation.\nDo not discriminate in lending, including against applicants whose income derives from public assistance; maintain a fair lending program.",
+      "definitions": [],
+      "fields": {
+        "company": "FloatMe Corp.",
+        "date": "2024-01-22",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "ai"
+        ],
+        "authorities": [
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-floatme-corp-94b815",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-floatme-corp-94b815",
+            "kind": "order",
+            "date": "2024-01-22",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-floatme-corp-complain-a0c037",
+            "kind": "complaint",
+            "date": "2024-01-02"
+          }
+        ],
+        "case_status": "final",
+        "authority": "ROSCA; FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "W.D. Tex.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-floatme-corp-94b815",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-floatme-corp-94b815",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-wdny-1-18-cv-00710",
+      "kind": "ingest",
+      "label": "Hylan Asset Management, LLC",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of six million, seven hundred and fifty thousand dollars ($6,750,000), with $235,000 from each individual defendant and $206,575 from corporate defendants; the remainder is suspended.\nPermanently stop debt collection activities and advertising, marketing, selling, distributing, buying, or processing payments on debts or related consumer information, except Investment Grade Bonds.\nDo not sell, transfer, or otherwise disclose consumers' Sensitive Personal Information, subject to stated payment-processing and healthcare-payment exceptions.\nDo not provide consumer information to reporting agencies when knowing or having cause to believe it is inaccurate.\nDo not use, disclose, or benefit from consumer information obtained before the order; destroy or relinquish control of it within 30 days, subject to government or legal requests.\nDo not make material misrepresentations or unsupported claims about financial products, services, goods, or services.\nLasts 20 years for compliance notices and record retention; the debt-collection, disclosure, and misrepresentation bans are permanent.",
+      "definitions": [],
+      "fields": {
+        "company": "Hylan Asset Management, LLC",
+        "date": "2019-06-26",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-hylan-asset-managemen-3378e4",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-hylan-asset-managemen-3378e4",
+            "kind": "order",
+            "date": "2019-06-26",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-hylan-asset-managemen-bce53b",
+            "kind": "complaint",
+            "date": "2018-06-26"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "W.D.N.Y.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-hylan-asset-managemen-3378e4",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-hylan-asset-managemen-3378e4",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-2-24-cv-05753",
+      "kind": "ingest",
+      "label": "NGL Labs, LLC",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of Four Million, Five Hundred Thousand Dollars ($4,500,000.00) and civil penalty judgment of Five Hundred Thousand Dollars ($500,000.00).\nRestrict anonymous messaging app access to users 18 or older, use a neutral age screen, block under-18 users, and do not market the app to children or teens.\nDo not misrepresent message senders, message identities, content moderation or artificial intelligence capabilities, or other material product facts.\nFor negative-option offers, provide clear disclosures, obtain separate express informed consent, keep consent records for at least 5 years, and provide simple cancellation and recurring-charge reminders.\nFor services directed to children or knowingly collecting children's information, provide parental notice, obtain verifiable parental consent, honor deletion requests, limit retention, and comply with the COPPA Rule.\nDelete personal information associated with messaging-app users unless the user is age 13 or older through a neutral age gate or defendants obtained verifiable parental consent.\nDo not disclose, use, or benefit from customer information obtained before the order, except when requested by a government agency or required by law, regulation, or court order.",
+      "definitions": [],
+      "fields": {
+        "company": "NGL Labs, LLC",
+        "date": "2024-07-14",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "ai"
+        ],
+        "authorities": [
+          "coppa",
+          "fcra",
+          "rosca"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+            "kind": "order",
+            "date": "2024-07-14",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-complain-bfe328",
+            "kind": "complaint",
+            "date": "2024-07-09"
+          }
+        ],
+        "case_status": "final",
+        "authority": "COPPA Rule; ROSCA; FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+            "fingerprint": "33cada7c7fb6",
+            "changed_from": {
+              "key": "ftc-ddc-1-24-cv-01034",
+              "label": "Monument, Inc.",
+              "date": "2024-06-07",
+              "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
+              "page": 7
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-wd-wash-2-17-cv-01429",
+      "kind": "ingest",
+      "label": "Pact, Inc.",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of $1,500,000; $948,788.00 payment required, with the remainder suspended subject to truthful and complete financial representations.\nPay consumers who complained, were improperly charged, or earned but did not receive money; remit unpaid amounts to the Commission.\nDo not misrepresent charging circumstances, consumer benefits or rewards, or material facts about apps or software.\nDo not charge consumers without their express, informed consent.\nBefore obtaining billing information for negative-option transactions, clearly disclose charges, costs, deadline, seller, product or service, and cancellation method.\nDo not violate the Restore Online Shoppers' Confidence Act.\nLasts 10 years for specified compliance notices and recordkeeping; permanent restraints and injunctions are also stated.",
+      "definitions": [],
+      "fields": {
+        "company": "Pact, Inc.",
+        "date": "2017-10-05",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra",
+          "rosca"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-pact-inc-90592c",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-pact-inc-90592c",
+            "kind": "order",
+            "date": "2017-10-05",
+            "stage": "final",
+            "status": "current"
+          }
+        ],
+        "case_status": "final",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": "W.D. Wash.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-pact-inc-90592c",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-pact-inc-90592c",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-ed-pa-2-23-cv-05023",
+      "kind": "ingest",
+      "label": "Rite Aid Corporation",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nFor five years, prohibit deploying or using facial recognition or analysis systems in retail stores, retail pharmacies, or online retail platforms.\nWithin 45 days, delete or destroy covered consumer photos, videos, and derived data, models, or algorithms, and certify deletion to the FTC.\nEstablish and maintain a comprehensive biometric-system monitoring program addressing accuracy, consumer harms, and disproportionate effects, with testing and annual assessments.\nEstablish and maintain a comprehensive information-security program protecting covered information, including access controls, phishing-resistant multifactor authentication, encryption, vulnerability management, and incident response.\nObtain initial and biennial independent third-party assessments of the information-security program for 20 years.\nLasts 20 years, except the facial-recognition prohibition lasts five years.",
+      "definitions": [],
+      "fields": {
+        "company": "Rite Aid Corporation",
+        "date": "2024-02-26",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security",
+          "ai"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
+            "kind": "order",
+            "date": "2024-02-26",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-a89188",
+            "kind": "complaint",
+            "date": "2023-12-19"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "E.D. Pa.",
+        "key_definitions": [
+          {
+            "term": "Personal information",
+            "family": "personal information",
+            "page": 118,
+            "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
+            "fingerprint": "40cdffbb111b",
+            "changed_from": {
+              "key": "ftc-nd-cal-5-19-cv-02222",
+              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+              "date": "2019-05-02",
+              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+              "page": 6
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
+        "page": 16,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-ddc-1-16-cv-02438",
+      "kind": "ingest",
+      "label": "Ruby Corp.",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nThe document is a complaint requesting a permanent injunction, not an issued order; it states no binding privacy or data-security obligations.\nNo duration is stated.",
+      "definitions": [],
+      "fields": {
+        "company": "Ruby Corp.",
+        "date": "2016-12-14",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-0a8ecb",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-0a8ecb",
+            "kind": "order",
+            "date": "2016-12-14",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-complaint-0a8ecb",
+            "kind": "complaint",
+            "date": "2016-12-14"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "D.D.C.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-0a8ecb",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-0a8ecb",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-d-utah-2-17-cv-00529",
+      "kind": "ingest",
+      "label": "Thrive Learning, LLC",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of TWENTY SEVEN MILLION DOLLARS ($27,000,000), with the remainder suspended after specified payments and asset transfers.\nPay $1,600,000: $1,000,000 within 7 days and $600,000 within 45 days; sell two Range Rovers and transfer the net proceeds to the Commission.\nPermanently stop marketing or selling business coaching services, work-at-home opportunities, or services assisting work-at-home opportunities, subject to the stated existing-business exception.\nDo not make false or misleading statements to obtain customer financial information or payment-processing services, and do not engage in credit card factoring.\nIn telemarketing, clearly disclose the seller, sales purpose, and goods or services; comply with the Telemarketing Sales Rule and do not misrepresent products, costs, restrictions, refunds, or performance.\nProvide customer information needed for consumer redress; do not disclose, use, or benefit from previously obtained customer information; destroy it within 30 days unless legally required or requested by a government agency.\nOrder lasts 10 years for specified compliance notices and record creation, while the marketing and other injunctions are permanent.",
+      "definitions": [],
+      "fields": {
+        "company": "Thrive Learning, LLC",
+        "date": "2017-06-06",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "glba",
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-thrive-learning-13eb8d",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-thrive-learning-13eb8d",
+            "kind": "order",
+            "date": "2017-06-06",
+            "stage": "proposed",
+            "status": "current"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-06-06",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": "D. Utah",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-thrive-learning-13eb8d",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-thrive-learning-13eb8d",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-d-colo-1-23-cv-02659",
+      "kind": "ingest",
+      "label": "TransUnion Rental Screening Solutions, Inc.",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil money penalty of Four Million Dollars ($4,000,000).\nReserve or deposit Eleven Million Dollars ($11,000,000) in a segregated account for consumer redress and provide redress under an approved plan.\nMaintain reasonable procedures to maximize accuracy, including preventing duplicate eviction filings, accurately reflecting outcomes, accurately labeling date fields, and excluding sealed records.\nDo not include sealed records, eviction records without final outcomes, duplicate filings, superseded filings, or non-final monetary amounts in background screening reports.\nDisclose all sources of information in a consumer's file upon request, provide the file at no charge, and make a compliant adverse-action-notice template publicly available.\nLasts five years for specified order-delivery and change-notice obligations; the text does not state an overall expiration for the injunction.",
+      "definitions": [],
+      "fields": {
+        "company": "TransUnion Rental Screening Solutions, Inc.",
+        "date": "2023-10-18",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-transunion-rental-scr-8899ec",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-transunion-rental-scr-8899ec",
+            "kind": "order",
+            "date": "2023-10-18",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-transunion-rental-scr-f97530",
+            "kind": "complaint",
+            "date": "2023-10-12"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FCRA",
+        "authority_source": "complaint",
+        "forum_label": "D. Colo.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-transunion-rental-scr-8899ec",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-transunion-rental-scr-8899ec",
+        "page": 17,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-2-16-cv-01643",
+      "kind": "ingest",
+      "label": "KFJ Marketing, LLC",
+      "date": "2026-12-25T17:09:10Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty judgment of $1.4 million dollars ($1,400,000), with $155,000 payable within 7 days and the remainder suspended subject to the order's conditions.\nCorporate defendants and Francisco J. Salvat are permanently banned from telemarketing, assisting telemarketing, prerecorded-message calls, and calls to numbers on the National Do Not Call Registry.\nJulio E. Salvat is permanently banned from calling numbers on the National Do Not Call Registry more than 31 days after listing and from selling data lists containing those numbers.\nJulio E. Salvat is permanently banned from most prerecorded-message calls and deceptive caller ID practices, subject to the stated business-call exception.\nJulio E. Salvat is permanently barred from specified abusive telemarketing practices, including calls to people who opted out and failing to make required disclosures.\nDefendants must not disclose, use, or benefit from personal information obtained in connection with solar-panel sales and installation services, and must destroy it within 30 days.\nThe order's permanent bans and customer-information restrictions have no stated end date.",
+      "definitions": [],
+      "fields": {
+        "company": "KFJ Marketing, LLC",
+        "date": "2017-11-07",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-united-states-v-kfj-marketing-llc-7e0e33",
+        "documents": [
+          {
+            "record_id": "2026-12-25-united-states-v-kfj-marketing-llc-7e0e33",
+            "kind": "order",
+            "date": "2017-11-07",
+            "stage": "final",
+            "status": "current"
+          }
+        ],
+        "case_status": "final",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-united-states-v-kfj-marketing-llc-7e0e33",
+      "citation": {
+        "record_id": "2026-12-25-united-states-v-kfj-marketing-llc-7e0e33",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-25T14:24:30Z"
+  "published_at": "2026-12-25T16:53:18Z"
 }
