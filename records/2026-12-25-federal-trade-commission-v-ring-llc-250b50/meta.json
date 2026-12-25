@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-ring-llc-250b50",
+  "status": "approved",
+  "ingested_at": "2026-12-25T16:04:36Z",
+  "title": "FEDERAL TRADE COMMISSION v. Ring LLC",
+  "issuing_body": "D DC",
+  "doc_type": "court order",
+  "doc_date": "2023-06-16",
+  "docket": "1:23-cv-01549",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.255940/gov.uscourts.dcd.255940.12.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "250b50c26191d7633b00c43491ffd140b5439b07c16a97984ac27d8404645b9a",
+  "approved_at": "2026-12-25T16:06:13Z",
+  "published_at": "2026-12-25T16:06:47Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T16:04:56Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:23-cv-01549-AHA",
+    "document": "12",
+    "filed": "2023-06-16",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 31
+      },
+      "2": {
+        "page": 2,
+        "of": 31
+      },
+      "3": {
+        "page": 3,
+        "of": 31
+      },
+      "4": {
+        "page": 4,
+        "of": 31
+      },
+      "5": {
+        "page": 5,
+        "of": 31
+      },
+      "6": {
+        "page": 6,
+        "of": 31
+      },
+      "7": {
+        "page": 7,
+        "of": 31
+      },
+      "8": {
+        "page": 8,
+        "of": 31
+      },
+      "9": {
+        "page": 9,
+        "of": 31
+      },
+      "10": {
+        "page": 10,
+        "of": 31
+      },
+      "11": {
+        "page": 11,
+        "of": 31
+      },
+      "12": {
+        "page": 12,
+        "of": 31
+      },
+      "13": {
+        "page": 13,
+        "of": 31
+      },
+      "14": {
+        "page": 14,
+        "of": 31
+      },
+      "15": {
+        "page": 15,
+        "of": 31
+      },
+      "16": {
+        "page": 16,
+        "of": 31
+      },
+      "17": {
+        "page": 17,
+        "of": 31
+      },
+      "18": {
+        "page": 18,
+        "of": 31
+      },
+      "19": {
+        "page": 19,
+        "of": 31
+      },
+      "20": {
+        "page": 20,
+        "of": 31
+      },
+      "21": {
+        "page": 21,
+        "of": 31
+      },
+      "22": {
+        "page": 22,
+        "of": 31
+      },
+      "23": {
+        "page": 23,
+        "of": 31
+      },
+      "24": {
+        "page": 24,
+        "of": 31
+      },
+      "25": {
+        "page": 25,
+        "of": 31
+      },
+      "26": {
+        "page": 26,
+        "of": 31
+      },
+      "27": {
+        "page": 27,
+        "of": 31
+      },
+      "28": {
+        "page": 28,
+        "of": 31
+      },
+      "29": {
+        "page": 29,
+        "of": 31
+      },
+      "30": {
+        "page": 30,
+        "of": 31
+      },
+      "31": {
+        "page": 31,
+        "of": 31
+      }
+    }
+  }
+}
