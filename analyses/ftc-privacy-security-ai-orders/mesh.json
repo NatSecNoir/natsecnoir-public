@@ -10,10 +10,54 @@
       "ftc-order"
     ]
   },
-  "currency_date": "2026-12-21",
-  "last_changed": "2026-12-21",
+  "currency_date": "2026-12-25",
+  "last_changed": "2026-12-25T14:24:22Z",
   "schema_version": 1,
-  "entries": [],
+  "entries": [
+    {
+      "key": "ftc-doj-21e50190",
+      "kind": "ingest",
+      "label": "Verkada Inc.",
+      "date": "2026-12-25T14:24:22Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $2.95 million.\nComply with the CAN-SPAM Act, including honoring requests to opt out of commercial emails.\nDo not misrepresent data security practices.\nEstablish a comprehensive information security program.\nUndergo regular third-party assessments of data security practices.",
+      "definitions": [],
+      "fields": {
+        "company": "Verkada Inc.",
+        "date": "2024-09-04",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [],
+        "requires_source": "DOJ announcement",
+        "record_id": "2026-12-25-2-95m-penalty-and-permanent-injunction-resolves-058330",
+        "documents": [
+          {
+            "record_id": "2026-12-25-2-95m-penalty-and-permanent-injunction-resolves-058330",
+            "kind": "announcement",
+            "date": "2024-09-04"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2024-09-04",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": ""
+      },
+      "record_id": "2026-12-25-2-95m-penalty-and-permanent-injunction-resolves-058330",
+      "citation": {
+        "record_id": "2026-12-25-2-95m-penalty-and-permanent-injunction-resolves-058330",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    }
+  ],
   "sources": {},
   "manifest": [],
   "published_at": ""
