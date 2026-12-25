@@ -1,0 +1,342 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-seek-capital-llc-4c6a4e",
+  "status": "approved",
+  "ingested_at": "2026-12-25T20:03:18Z",
+  "title": "Federal Trade Commission v. Seek Capital, LLC",
+  "issuing_body": "CD Cal",
+  "doc_type": "court order",
+  "doc_date": "2025-09-30",
+  "docket": "2:24-cv-09511",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.947333/gov.uscourts.cacd.947333.150.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "4c6a4e7e86374d360fcf172e5be284e0449545bf657570c78ad48a24650c8467",
+  "approved_at": "2026-12-25T20:06:11Z",
+  "published_at": "2026-12-25T20:06:51Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T20:05:52Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "2:24-cv-09511-RGK-MAA",
+    "document": "150",
+    "filed": "2025-09-30",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 64
+      },
+      "2": {
+        "page": 2,
+        "of": 64,
+        "pageid": 11455
+      },
+      "3": {
+        "page": 3,
+        "of": 64,
+        "pageid": 11456
+      },
+      "4": {
+        "page": 4,
+        "of": 64,
+        "pageid": 11457
+      },
+      "5": {
+        "page": 5,
+        "of": 64,
+        "pageid": 11458
+      },
+      "6": {
+        "page": 6,
+        "of": 64,
+        "pageid": 11459
+      },
+      "7": {
+        "page": 7,
+        "of": 64,
+        "pageid": 11460
+      },
+      "8": {
+        "page": 8,
+        "of": 64,
+        "pageid": 11461
+      },
+      "9": {
+        "page": 9,
+        "of": 64,
+        "pageid": 11462
+      },
+      "10": {
+        "page": 10,
+        "of": 64,
+        "pageid": 11463
+      },
+      "11": {
+        "page": 11,
+        "of": 64,
+        "pageid": 11464
+      },
+      "12": {
+        "page": 12,
+        "of": 64,
+        "pageid": 11465
+      },
+      "13": {
+        "page": 13,
+        "of": 64,
+        "pageid": 11466
+      },
+      "14": {
+        "page": 14,
+        "of": 64,
+        "pageid": 11467
+      },
+      "15": {
+        "page": 15,
+        "of": 64,
+        "pageid": 11468
+      },
+      "16": {
+        "page": 16,
+        "of": 64,
+        "pageid": 11469
+      },
+      "17": {
+        "page": 17,
+        "of": 64,
+        "pageid": 11470
+      },
+      "18": {
+        "page": 18,
+        "of": 64,
+        "pageid": 11471
+      },
+      "19": {
+        "page": 19,
+        "of": 64
+      },
+      "22": {
+        "page": 22,
+        "of": 64,
+        "pageid": 11475
+      },
+      "23": {
+        "page": 23,
+        "of": 64,
+        "pageid": 11476
+      },
+      "24": {
+        "page": 1,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "25": {
+        "page": 2,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "26": {
+        "page": 3,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "27": {
+        "page": 4,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "28": {
+        "page": 28,
+        "of": 64,
+        "pageid": 11481
+      },
+      "29": {
+        "page": 6,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "30": {
+        "page": 8,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "31": {
+        "page": 31,
+        "of": 64,
+        "pageid": 11484
+      },
+      "32": {
+        "page": 9,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "33": {
+        "page": 11,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "34": {
+        "page": 12,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "35": {
+        "page": 13,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "36": {
+        "page": 36,
+        "of": 64,
+        "pageid": 11489
+      },
+      "37": {
+        "page": 14,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "38": {
+        "page": 16,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "39": {
+        "page": 39,
+        "of": 64,
+        "pageid": 11492
+      },
+      "40": {
+        "page": 17,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "41": {
+        "page": 41,
+        "of": 64,
+        "pageid": 11494
+      },
+      "42": {
+        "page": 19,
+        "of": 19,
+        "document": "137",
+        "filed": "2025-09-16"
+      },
+      "43": {
+        "page": 43,
+        "of": 64,
+        "pageid": 11496
+      },
+      "44": {
+        "page": 44,
+        "of": 64,
+        "pageid": 11497
+      },
+      "45": {
+        "page": 45,
+        "of": 64,
+        "pageid": 11498
+      },
+      "46": {
+        "page": 46,
+        "of": 64,
+        "pageid": 11499
+      },
+      "47": {
+        "page": 47,
+        "of": 64,
+        "pageid": 11500
+      },
+      "48": {
+        "page": 48,
+        "of": 64,
+        "pageid": 11501
+      },
+      "50": {
+        "page": 50,
+        "of": 64
+      },
+      "51": {
+        "page": 51,
+        "of": 64
+      },
+      "52": {
+        "page": 52,
+        "of": 64,
+        "pageid": 11505
+      },
+      "56": {
+        "page": 56,
+        "of": 64
+      },
+      "57": {
+        "page": 57,
+        "of": 64,
+        "pageid": 11510
+      },
+      "58": {
+        "page": 58,
+        "of": 64,
+        "pageid": 11511
+      },
+      "59": {
+        "page": 59,
+        "of": 64
+      },
+      "60": {
+        "page": 60,
+        "of": 64,
+        "pageid": 11513
+      },
+      "61": {
+        "page": 61,
+        "of": 64,
+        "pageid": 11514
+      },
+      "62": {
+        "page": 62,
+        "of": 64,
+        "pageid": 11515
+      },
+      "63": {
+        "page": 63,
+        "of": 64,
+        "pageid": 11516
+      },
+      "64": {
+        "page": 64,
+        "of": 64,
+        "pageid": 11517
+      }
+    }
+  }
+}

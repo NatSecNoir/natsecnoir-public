@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-the-western-union-com-e96771",
+  "status": "approved",
+  "ingested_at": "2026-12-25T19:58:57Z",
+  "title": "Federal Trade Commission v. The Western Union Company",
+  "issuing_body": "MD Pa",
+  "doc_type": "court order",
+  "doc_date": "2017-01-20",
+  "docket": "1:17-cv-00110",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.pamd.110355/gov.uscourts.pamd.110355.12.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "e96771f4d0f1bf423796c59d4a1fa14def89b32a8e992b71517e79c6ed659ac1",
+  "approved_at": "2026-12-25T20:06:10Z",
+  "published_at": "2026-12-25T20:06:51Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T20:01:04Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:17-cv-00110-CCC",
+    "document": "12",
+    "filed": "2017-01-20",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 46
+      },
+      "2": {
+        "page": 2,
+        "of": 46
+      },
+      "3": {
+        "page": 3,
+        "of": 46
+      },
+      "4": {
+        "page": 4,
+        "of": 46
+      },
+      "5": {
+        "page": 5,
+        "of": 46
+      },
+      "6": {
+        "page": 6,
+        "of": 46
+      },
+      "7": {
+        "page": 7,
+        "of": 46
+      },
+      "8": {
+        "page": 8,
+        "of": 46
+      },
+      "9": {
+        "page": 9,
+        "of": 46
+      },
+      "10": {
+        "page": 10,
+        "of": 46
+      },
+      "11": {
+        "page": 11,
+        "of": 46
+      },
+      "12": {
+        "page": 12,
+        "of": 46
+      },
+      "13": {
+        "page": 13,
+        "of": 46
+      },
+      "14": {
+        "page": 14,
+        "of": 46
+      },
+      "15": {
+        "page": 15,
+        "of": 46
+      },
+      "16": {
+        "page": 16,
+        "of": 46
+      },
+      "17": {
+        "page": 17,
+        "of": 46
+      },
+      "18": {
+        "page": 18,
+        "of": 46
+      },
+      "19": {
+        "page": 19,
+        "of": 46
+      },
+      "20": {
+        "page": 20,
+        "of": 46
+      },
+      "21": {
+        "page": 21,
+        "of": 46
+      },
+      "22": {
+        "page": 22,
+        "of": 46
+      },
+      "23": {
+        "page": 23,
+        "of": 46
+      },
+      "24": {
+        "page": 24,
+        "of": 46
+      },
+      "25": {
+        "page": 25,
+        "of": 46
+      },
+      "26": {
+        "page": 26,
+        "of": 46
+      },
+      "27": {
+        "page": 27,
+        "of": 46
+      },
+      "28": {
+        "page": 28,
+        "of": 46
+      },
+      "29": {
+        "page": 29,
+        "of": 46
+      },
+      "30": {
+        "page": 30,
+        "of": 46
+      },
+      "31": {
+        "page": 31,
+        "of": 46
+      },
+      "32": {
+        "page": 32,
+        "of": 46
+      },
+      "33": {
+        "page": 33,
+        "of": 46
+      },
+      "34": {
+        "page": 34,
+        "of": 46
+      },
+      "35": {
+        "page": 35,
+        "of": 46
+      },
+      "36": {
+        "page": 36,
+        "of": 46
+      },
+      "37": {
+        "page": 37,
+        "of": 46
+      },
+      "38": {
+        "page": 38,
+        "of": 46
+      },
+      "39": {
+        "page": 39,
+        "of": 46
+      },
+      "40": {
+        "page": 40,
+        "of": 46
+      },
+      "41": {
+        "page": 41,
+        "of": 46
+      },
+      "42": {
+        "page": 42,
+        "of": 46
+      },
+      "43": {
+        "page": 43,
+        "of": 46
+      },
+      "44": {
+        "page": 44,
+        "of": 46
+      },
+      "45": {
+        "page": 45,
+        "of": 46
+      },
+      "46": {
+        "page": 46,
+        "of": 46
+      }
+    }
+  }
+}
