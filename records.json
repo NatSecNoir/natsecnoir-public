@@ -1,5 +1,5 @@
 {
- "count": 655,
+ "count": 657,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -402,6 +402,177 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-15-eaglecrest-cub-gp-inc-letter-of-agreement-team-t-0969ea/source-0969eae0.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-shein-distribution-co-adc5cb",
+   "status": "approved",
+   "ingested_at": "2026-12-25T14:50:27Z",
+   "title": "Federal Trade Commission v. Shein Distribution Corporation",
+   "issuing_body": "CD Cal",
+   "doc_type": "court order",
+   "doc_date": "2026-12-09",
+   "docket": "2:26-cv-13701",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1049346/gov.uscourts.cacd.1049346.11.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "adc5cba59f07ff994ddaff7a8c7756c3933aba873d719f62210c759ef8482a0b",
+   "approved_at": "2026-12-25T14:50:45Z",
+   "published_at": "2026-12-25T14:51:17Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T14:50:45Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:26-cv-13701-MCS-RAO",
+    "document": "11",
+    "filed": "2026-12-09",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 25,
+      "pageid": 144
+     },
+     "2": {
+      "page": 2,
+      "of": 25,
+      "pageid": 145
+     },
+     "3": {
+      "page": 3,
+      "of": 25,
+      "pageid": 146
+     },
+     "4": {
+      "page": 4,
+      "of": 25,
+      "pageid": 147
+     },
+     "5": {
+      "page": 5,
+      "of": 25,
+      "pageid": 148
+     },
+     "6": {
+      "page": 6,
+      "of": 25,
+      "pageid": 149
+     },
+     "7": {
+      "page": 7,
+      "of": 25,
+      "pageid": 150
+     },
+     "8": {
+      "page": 8,
+      "of": 25
+     },
+     "9": {
+      "page": 9,
+      "of": 25
+     },
+     "10": {
+      "page": 10,
+      "of": 25,
+      "pageid": 153
+     },
+     "11": {
+      "page": 11,
+      "of": 25,
+      "pageid": 154
+     },
+     "12": {
+      "page": 12,
+      "of": 25,
+      "pageid": 155
+     },
+     "13": {
+      "page": 13,
+      "of": 25,
+      "pageid": 156
+     },
+     "14": {
+      "page": 14,
+      "of": 25,
+      "pageid": 157
+     },
+     "15": {
+      "page": 15,
+      "of": 25,
+      "pageid": 158
+     },
+     "16": {
+      "page": 16,
+      "of": 25,
+      "pageid": 159
+     },
+     "17": {
+      "page": 17,
+      "of": 25,
+      "pageid": 160
+     },
+     "18": {
+      "page": 18,
+      "of": 25,
+      "pageid": 161
+     },
+     "19": {
+      "page": 19,
+      "of": 25,
+      "pageid": 162
+     },
+     "20": {
+      "page": 20,
+      "of": 25,
+      "pageid": 163
+     },
+     "21": {
+      "page": 21,
+      "of": 25,
+      "pageid": 164
+     },
+     "22": {
+      "page": 22,
+      "of": 25,
+      "pageid": 165
+     },
+     "23": {
+      "page": 23,
+      "of": 25,
+      "pageid": 166
+     },
+     "24": {
+      "page": 24,
+      "of": 25,
+      "pageid": 167
+     },
+     "25": {
+      "page": 25,
+      "of": 25,
+      "pageid": 168
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -4831,6 +5002,174 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-04-pre-2024-covered-list-marketing-import-limitatio-85e98f/source-85e98f86.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
+   "status": "approved",
+   "ingested_at": "2026-12-25T14:50:05Z",
+   "title": "Federal Trade Commission v. Kochava, Inc.",
+   "issuing_body": "D Idaho",
+   "doc_type": "court order",
+   "doc_date": "2026-06-25",
+   "docket": "2:22-cv-00377",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.idd.50683/gov.uscourts.idd.50683.138.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "cb567ae7739860883d0131aca89194ac0fad0ef0a828f5762ac22f1c11b879be",
+   "approved_at": "2026-12-25T14:50:45Z",
+   "published_at": "2026-12-25T14:51:17Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T14:50:26Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:22-cv-00377-BLW",
+    "document": "138",
+    "filed": "2026-06-25",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 30
+     },
+     "2": {
+      "page": 2,
+      "of": 30
+     },
+     "3": {
+      "page": 3,
+      "of": 30
+     },
+     "4": {
+      "page": 4,
+      "of": 30
+     },
+     "5": {
+      "page": 5,
+      "of": 30
+     },
+     "6": {
+      "page": 6,
+      "of": 30
+     },
+     "7": {
+      "page": 7,
+      "of": 30
+     },
+     "8": {
+      "page": 8,
+      "of": 30
+     },
+     "9": {
+      "page": 9,
+      "of": 30
+     },
+     "10": {
+      "page": 10,
+      "of": 30
+     },
+     "11": {
+      "page": 11,
+      "of": 30
+     },
+     "12": {
+      "page": 12,
+      "of": 30
+     },
+     "13": {
+      "page": 13,
+      "of": 30
+     },
+     "14": {
+      "page": 14,
+      "of": 30
+     },
+     "15": {
+      "page": 15,
+      "of": 30
+     },
+     "16": {
+      "page": 16,
+      "of": 30
+     },
+     "17": {
+      "page": 17,
+      "of": 30
+     },
+     "18": {
+      "page": 18,
+      "of": 30
+     },
+     "19": {
+      "page": 19,
+      "of": 30
+     },
+     "20": {
+      "page": 20,
+      "of": 30
+     },
+     "21": {
+      "page": 21,
+      "of": 30
+     },
+     "22": {
+      "page": 22,
+      "of": 30
+     },
+     "23": {
+      "page": 23,
+      "of": 30
+     },
+     "24": {
+      "page": 24,
+      "of": 30
+     },
+     "25": {
+      "page": 25,
+      "of": 30
+     },
+     "26": {
+      "page": 26,
+      "of": 30
+     },
+     "27": {
+      "page": 27,
+      "of": 30
+     },
+     "28": {
+      "page": 28,
+      "of": 30
+     },
+     "29": {
+      "page": 29,
+      "of": 30
+     },
+     "30": {
+      "page": 30,
+      "of": 30
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
