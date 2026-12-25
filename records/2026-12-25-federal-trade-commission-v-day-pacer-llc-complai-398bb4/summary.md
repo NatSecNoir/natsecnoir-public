@@ -1,0 +1,13 @@
+The Federal Trade Commission alleges that Day Pacer LLC, EduTrek L.L.C., and three individual defendants violated the FTC Act and Telemarketing Sales Rule by making or facilitating unsolicited education-related calls to numbers on the National Do Not Call Registry and seeks civil penalties, a permanent injunction, and other relief.
+
+**What it does** The complaint brings claims under Sections 5(a), 5(m)(1)(A), 13(b), 16(a), and 19 of the FTC Act and Section 6 of the Telemarketing and Consumer Fraud and Abuse Prevention Act. It alleges that the defendants obtained consumer leads through websites presenting jobs, benefits, insurance, or other assistance, then marketed vocational and post-secondary education programs through direct calls and calls transferred by telemarketing affiliates. The FTC pleads two counts: initiating or causing calls to Registry numbers, and providing substantial assistance to affiliates despite knowledge or conscious avoidance of knowledge of TSR violations. It requests judgment, civil penalties for each violation, a permanent injunction, and ancillary relief including disgorgement.
+
+**Who it affects** The defendants are Day Pacer, formerly College Criteria and also doing business as Edutrek, EdSoup, Our School Search, College Info, and Degree Spots; dissolved EduTrek; and Raymond Fitzgerald, Ian Fitzgerald, and David Cumming. The allegations concern consumers whose numbers appeared on the National Do Not Call Registry, including people who believed they were seeking government jobs, health insurance, public benefits, military information, or employment assistance. The FTC also alleges liability for telemarketing affiliates and a common enterprise involving related companies.
+
+**Why it matters** The complaint illustrates the FTC’s theory that deceptive lead-generation practices and “warm transfers” can support liability not only for unwanted calls but also for substantial assistance to other telemarketers. It alleges more than five million calls to Registry numbers, more than 740,000 warm transfers, and more than 190,000 transferred consumers whose numbers were on the Registry. The pleading also emphasizes continued conduct after client compliance alerts and consumer complaints.
+
+**Key dates and numbers**
+- Filed March 22, 2019, in the U.S. District Court for the Northern District of Illinois, Eastern Division, case no. 1:19-cv-01984.
+- The FTC alleges over five million outbound calls to Registry numbers.
+- Affiliates allegedly made more than 740,000 warm transfers, including more than 190,000 involving Registry numbers.
+- The complaint cites a potential civil penalty of up to $40,000 for each TSR violation under the law and regulation identified in the pleading.

@@ -1,5 +1,5 @@
 {
- "count": 695,
+ "count": 701,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -23210,6 +23210,249 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-comp-bd8860",
+   "status": "approved",
+   "ingested_at": "2026-12-25T16:09:51Z",
+   "title": "Federal Trade Commission v. CRI Genetics, LLC (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2023-11-20",
+   "docket": "2:23-cv-09824",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.906146/gov.uscourts.cacd.906146.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "bd8860e23000246db07c6fe74d246f262aaca7ab6ec4e4be77ea022e2a2e3614",
+   "approved_at": "2026-12-25T16:10:14Z",
+   "published_at": "2026-12-25T16:10:53Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T16:10:14Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:23-cv-09824",
+    "document": "1",
+    "filed": "2023-11-20",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 40,
+      "pageid": 1
+     },
+     "2": {
+      "page": 2,
+      "of": 40,
+      "pageid": 2
+     },
+     "3": {
+      "page": 3,
+      "of": 40,
+      "pageid": 3
+     },
+     "4": {
+      "page": 4,
+      "of": 40,
+      "pageid": 4
+     },
+     "5": {
+      "page": 5,
+      "of": 40,
+      "pageid": 5
+     },
+     "6": {
+      "page": 6,
+      "of": 40,
+      "pageid": 6
+     },
+     "7": {
+      "page": 7,
+      "of": 40,
+      "pageid": 7
+     },
+     "8": {
+      "page": 8,
+      "of": 40,
+      "pageid": 8
+     },
+     "9": {
+      "page": 9,
+      "of": 40,
+      "pageid": 9
+     },
+     "10": {
+      "page": 10,
+      "of": 40,
+      "pageid": 10
+     },
+     "11": {
+      "page": 11,
+      "of": 40,
+      "pageid": 11
+     },
+     "12": {
+      "page": 12,
+      "of": 40,
+      "pageid": 12
+     },
+     "13": {
+      "page": 13,
+      "of": 40,
+      "pageid": 13
+     },
+     "15": {
+      "page": 15,
+      "of": 40,
+      "pageid": 15
+     },
+     "16": {
+      "page": 16,
+      "of": 40,
+      "pageid": 16
+     },
+     "17": {
+      "page": 17,
+      "of": 40,
+      "pageid": 17
+     },
+     "18": {
+      "page": 18,
+      "of": 40,
+      "pageid": 18
+     },
+     "19": {
+      "page": 19,
+      "of": 40,
+      "pageid": 19
+     },
+     "20": {
+      "page": 20,
+      "of": 40,
+      "pageid": 20
+     },
+     "21": {
+      "page": 21,
+      "of": 40,
+      "pageid": 21
+     },
+     "22": {
+      "page": 22,
+      "of": 40,
+      "pageid": 22
+     },
+     "23": {
+      "page": 23,
+      "of": 40,
+      "pageid": 23
+     },
+     "24": {
+      "page": 24,
+      "of": 40,
+      "pageid": 24
+     },
+     "25": {
+      "page": 25,
+      "of": 40,
+      "pageid": 25
+     },
+     "26": {
+      "page": 26,
+      "of": 40,
+      "pageid": 26
+     },
+     "27": {
+      "page": 27,
+      "of": 40,
+      "pageid": 27
+     },
+     "28": {
+      "page": 28,
+      "of": 40,
+      "pageid": 28
+     },
+     "29": {
+      "page": 29,
+      "of": 40,
+      "pageid": 29
+     },
+     "30": {
+      "page": 30,
+      "of": 40,
+      "pageid": 30
+     },
+     "31": {
+      "page": 31,
+      "of": 40,
+      "pageid": 31
+     },
+     "32": {
+      "page": 32,
+      "of": 40,
+      "pageid": 32
+     },
+     "33": {
+      "page": 33,
+      "of": 40,
+      "pageid": 33
+     },
+     "34": {
+      "page": 34,
+      "of": 40,
+      "pageid": 34
+     },
+     "35": {
+      "page": 35,
+      "of": 40,
+      "pageid": 35
+     },
+     "36": {
+      "page": 36,
+      "of": 40,
+      "pageid": 36
+     },
+     "37": {
+      "page": 37,
+      "of": 40,
+      "pageid": 37
+     },
+     "38": {
+      "page": 38,
+      "of": 40,
+      "pageid": 38
+     },
+     "39": {
+      "page": 39,
+      "of": 40,
+      "pageid": 39
+     },
+     "40": {
+      "page": 40,
+      "of": 40,
+      "pageid": 40
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-letter-to-congressional-leadership-seeking-suppo-864840",
    "status": "approved",
    "ingested_at": "2026-11-12T13:43:10Z",
@@ -24020,6 +24263,48 @@
      }
     }
    },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-transunion-rental-scr-f97530",
+   "status": "approved",
+   "ingested_at": "2026-12-25T16:09:12Z",
+   "title": "Federal Trade Commission v. Transunion Rental Screening Solutions, Inc. (complaint)",
+   "issuing_body": "D Colo",
+   "doc_type": "complaint",
+   "doc_date": "2023-10-12",
+   "docket": "1:23-cv-02659",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.228219/gov.uscourts.cod.228219.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "f9753022436f6777f7d6055afe39784afaa7ccc4f042f25540d8b696cb2ae10c",
+   "approved_at": "2026-12-25T16:10:14Z",
+   "published_at": "2026-12-25T16:10:53Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T16:09:28Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
@@ -26071,6 +26356,48 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-publishers-clearing-h-3a8b39",
+   "status": "approved",
+   "ingested_at": "2026-12-25T16:08:28Z",
+   "title": "Federal Trade Commission v. Publishers Clearing House LLC (complaint)",
+   "issuing_body": "ED NY",
+   "doc_type": "complaint",
+   "doc_date": "2023-06-26",
+   "docket": "2:23-cv-04735",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nyed.499296/gov.uscourts.nyed.499296.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "3a8b392998d324a7dc9f49c0be2704655250d9080fa0dc20d20eb91ec4bb7e0a",
+   "approved_at": "2026-12-25T16:10:14Z",
+   "published_at": "2026-12-25T16:10:53Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T16:08:57Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-12-25-vitagene-inc-analysis-of-proposed-consent-order-9a6bd2",
    "status": "approved",
    "ingested_at": "2026-12-25T13:55:02Z",
@@ -26586,6 +26913,134 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-ring-llc-complaint-3e6e64",
+   "status": "approved",
+   "ingested_at": "2026-12-25T16:08:00Z",
+   "title": "FEDERAL TRADE COMMISSION v. Ring LLC (complaint)",
+   "issuing_body": "D DC",
+   "doc_type": "complaint",
+   "doc_date": "2023-05-31",
+   "docket": "1:23-cv-01549",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.255940/gov.uscourts.dcd.255940.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "3e6e6407feaa1016c6529038f6101a2e595e164edadf2acba0a7391c1ab21dc2",
+   "approved_at": "2026-12-25T16:10:14Z",
+   "published_at": "2026-12-25T16:10:53Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T16:08:12Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:23-cv-01549",
+    "document": "1",
+    "filed": "2023-05-31",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 20
+     },
+     "2": {
+      "page": 2,
+      "of": 20
+     },
+     "3": {
+      "page": 3,
+      "of": 20
+     },
+     "4": {
+      "page": 4,
+      "of": 20
+     },
+     "5": {
+      "page": 5,
+      "of": 20
+     },
+     "6": {
+      "page": 6,
+      "of": 20
+     },
+     "7": {
+      "page": 7,
+      "of": 20
+     },
+     "8": {
+      "page": 8,
+      "of": 20
+     },
+     "9": {
+      "page": 9,
+      "of": 20
+     },
+     "10": {
+      "page": 10,
+      "of": 20
+     },
+     "11": {
+      "page": 11,
+      "of": 20
+     },
+     "12": {
+      "page": 12,
+      "of": 20
+     },
+     "13": {
+      "page": 13,
+      "of": 20
+     },
+     "14": {
+      "page": 14,
+      "of": 20
+     },
+     "15": {
+      "page": 15,
+      "of": 20
+     },
+     "16": {
+      "page": 16,
+      "of": 20
+     },
+     "17": {
+      "page": 17,
+      "of": 20
+     },
+     "18": {
+      "page": 18,
+      "of": 20
+     },
+     "19": {
+      "page": 19,
+      "of": 20
+     },
+     "20": {
+      "page": 20,
+      "of": 20
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
@@ -27134,6 +27589,48 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-25-betterhelp-inc-analysis-of-proposed-consent-orde-234410/source-a61ee9d6.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-united-states-v-mylife-com-inc-complaint-932c0a",
+   "status": "approved",
+   "ingested_at": "2026-12-25T16:07:35Z",
+   "title": "United States v. Mylife.com Inc. (complaint)",
+   "issuing_body": "CACB",
+   "doc_type": "complaint",
+   "doc_date": "2023-03-06",
+   "docket": "2:23-ap-01094",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacb.1959762/gov.uscourts.cacb.1959762.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "932c0a16501abdfcc8c3dfb810a19f1548e8f1f005c192f40b60ba03fc841595",
+   "approved_at": "2026-12-25T16:10:14Z",
+   "published_at": "2026-12-25T16:10:53Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T16:07:44Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
@@ -32198,6 +32695,48 @@
    "duplicate_of": "",
    "draft_model": "openai/gpt-5.6-luna",
    "drafted_at": "2026-12-25T15:02:39Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-day-pacer-llc-complai-398bb4",
+   "status": "approved",
+   "ingested_at": "2026-12-25T16:07:06Z",
+   "title": "Federal Trade Commission v. Day Pacer LLC (complaint)",
+   "issuing_body": "ND Ill",
+   "doc_type": "complaint",
+   "doc_date": "2019-03-22",
+   "docket": "1:19-cv-01984",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.362926/gov.uscourts.ilnd.362926.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "398bb4b540b203b8db2c335c948b478eb6fa0d621757eff98b9c14d4dfdb161f",
+   "approved_at": "2026-12-25T16:10:14Z",
+   "published_at": "2026-12-25T16:10:53Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T16:07:20Z",
    "fr_status": "",
    "related": [],
    "federal_register": {},

@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-ring-llc-complaint-3e6e64",
+  "status": "approved",
+  "ingested_at": "2026-12-25T16:08:00Z",
+  "title": "FEDERAL TRADE COMMISSION v. Ring LLC (complaint)",
+  "issuing_body": "D DC",
+  "doc_type": "complaint",
+  "doc_date": "2023-05-31",
+  "docket": "1:23-cv-01549",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.255940/gov.uscourts.dcd.255940.1.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "3e6e6407feaa1016c6529038f6101a2e595e164edadf2acba0a7391c1ab21dc2",
+  "approved_at": "2026-12-25T16:10:14Z",
+  "published_at": "2026-12-25T16:10:53Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T16:08:12Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:23-cv-01549",
+    "document": "1",
+    "filed": "2023-05-31",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 20
+      },
+      "2": {
+        "page": 2,
+        "of": 20
+      },
+      "3": {
+        "page": 3,
+        "of": 20
+      },
+      "4": {
+        "page": 4,
+        "of": 20
+      },
+      "5": {
+        "page": 5,
+        "of": 20
+      },
+      "6": {
+        "page": 6,
+        "of": 20
+      },
+      "7": {
+        "page": 7,
+        "of": 20
+      },
+      "8": {
+        "page": 8,
+        "of": 20
+      },
+      "9": {
+        "page": 9,
+        "of": 20
+      },
+      "10": {
+        "page": 10,
+        "of": 20
+      },
+      "11": {
+        "page": 11,
+        "of": 20
+      },
+      "12": {
+        "page": 12,
+        "of": 20
+      },
+      "13": {
+        "page": 13,
+        "of": 20
+      },
+      "14": {
+        "page": 14,
+        "of": 20
+      },
+      "15": {
+        "page": 15,
+        "of": 20
+      },
+      "16": {
+        "page": 16,
+        "of": 20
+      },
+      "17": {
+        "page": 17,
+        "of": 20
+      },
+      "18": {
+        "page": 18,
+        "of": 20
+      },
+      "19": {
+        "page": 19,
+        "of": 20
+      },
+      "20": {
+        "page": 20,
+        "of": 20
+      }
+    }
+  }
+}
