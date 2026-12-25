@@ -1,5 +1,5 @@
 {
- "count": 657,
+ "count": 659,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -998,6 +998,239 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-22-telecom-italia-sparkle-of-north-america-letter-o-2b0f69/source-2b0f69ea.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-shein-distribution-co-676a71",
+   "status": "approved",
+   "ingested_at": "2026-12-25T14:52:17Z",
+   "title": "Federal Trade Commission v. Shein Distribution Corporation (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2026-11-24",
+   "docket": "2:26-cv-13701",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1049346/gov.uscourts.cacd.1049346.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "676a7135ce6cd0622476099b93268bdc1af766f68f983b17e5454e664dff7a11",
+   "approved_at": "2026-12-25T14:52:45Z",
+   "published_at": "2026-12-25T14:53:20Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T14:52:45Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:26-cv-13701",
+    "document": "1",
+    "filed": "2026-11-24",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 38,
+      "pageid": 1
+     },
+     "2": {
+      "page": 2,
+      "of": 38,
+      "pageid": 2
+     },
+     "3": {
+      "page": 3,
+      "of": 38,
+      "pageid": 3
+     },
+     "4": {
+      "page": 4,
+      "of": 38,
+      "pageid": 4
+     },
+     "5": {
+      "page": 5,
+      "of": 38,
+      "pageid": 5
+     },
+     "6": {
+      "page": 6,
+      "of": 38,
+      "pageid": 6
+     },
+     "7": {
+      "page": 7,
+      "of": 38,
+      "pageid": 7
+     },
+     "8": {
+      "page": 8,
+      "of": 38,
+      "pageid": 8
+     },
+     "9": {
+      "page": 9,
+      "of": 38,
+      "pageid": 9
+     },
+     "10": {
+      "page": 10,
+      "of": 38,
+      "pageid": 10
+     },
+     "11": {
+      "page": 11,
+      "of": 38,
+      "pageid": 11
+     },
+     "12": {
+      "page": 12,
+      "of": 38,
+      "pageid": 12
+     },
+     "13": {
+      "page": 13,
+      "of": 38,
+      "pageid": 13
+     },
+     "14": {
+      "page": 14,
+      "of": 38,
+      "pageid": 14
+     },
+     "15": {
+      "page": 15,
+      "of": 38,
+      "pageid": 15
+     },
+     "16": {
+      "page": 16,
+      "of": 38,
+      "pageid": 16
+     },
+     "17": {
+      "page": 17,
+      "of": 38,
+      "pageid": 17
+     },
+     "18": {
+      "page": 18,
+      "of": 38,
+      "pageid": 18
+     },
+     "19": {
+      "page": 19,
+      "of": 38,
+      "pageid": 19
+     },
+     "20": {
+      "page": 20,
+      "of": 38,
+      "pageid": 20
+     },
+     "21": {
+      "page": 21,
+      "of": 38,
+      "pageid": 21
+     },
+     "22": {
+      "page": 22,
+      "of": 38,
+      "pageid": 22
+     },
+     "23": {
+      "page": 23,
+      "of": 38,
+      "pageid": 23
+     },
+     "25": {
+      "page": 25,
+      "of": 38,
+      "pageid": 25
+     },
+     "26": {
+      "page": 26,
+      "of": 38,
+      "pageid": 26
+     },
+     "27": {
+      "page": 27,
+      "of": 38,
+      "pageid": 27
+     },
+     "28": {
+      "page": 28,
+      "of": 38,
+      "pageid": 28
+     },
+     "29": {
+      "page": 29,
+      "of": 38,
+      "pageid": 29
+     },
+     "30": {
+      "page": 30,
+      "of": 38,
+      "pageid": 30
+     },
+     "31": {
+      "page": 31,
+      "of": 38,
+      "pageid": 31
+     },
+     "32": {
+      "page": 32,
+      "of": 38,
+      "pageid": 32
+     },
+     "33": {
+      "page": 33,
+      "of": 38,
+      "pageid": 33
+     },
+     "34": {
+      "page": 34,
+      "of": 38,
+      "pageid": 34
+     },
+     "35": {
+      "page": 35,
+      "of": 38,
+      "pageid": 35
+     },
+     "36": {
+      "page": 36,
+      "of": 38,
+      "pageid": 36
+     },
+     "37": {
+      "page": 37,
+      "of": 38,
+      "pageid": 37
+     },
+     "38": {
+      "page": 38,
+      "of": 38,
+      "pageid": 38
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -16221,6 +16454,218 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-kochava-inc-complaint-919f47",
+   "status": "approved",
+   "ingested_at": "2026-12-25T14:51:36Z",
+   "title": "Federal Trade Commission v. Kochava, Inc. (complaint)",
+   "issuing_body": "D Idaho",
+   "doc_type": "complaint",
+   "doc_date": "2024-07-15",
+   "docket": "2:22-cv-00377",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.idd.50683/gov.uscourts.idd.50683.86.0_1.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "919f477dac02da419c7e5f7fe32735b56081bde98d0d2597849e681639e4c474",
+   "approved_at": "2026-12-25T14:52:45Z",
+   "published_at": "2026-12-25T14:53:20Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T14:52:01Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:22-cv-00377-BLW",
+    "document": "86",
+    "filed": "2024-07-15",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 41
+     },
+     "2": {
+      "page": 2,
+      "of": 41
+     },
+     "3": {
+      "page": 3,
+      "of": 41
+     },
+     "4": {
+      "page": 4,
+      "of": 41
+     },
+     "5": {
+      "page": 5,
+      "of": 41
+     },
+     "6": {
+      "page": 6,
+      "of": 41
+     },
+     "7": {
+      "page": 7,
+      "of": 41
+     },
+     "8": {
+      "page": 8,
+      "of": 41
+     },
+     "9": {
+      "page": 9,
+      "of": 41
+     },
+     "10": {
+      "page": 10,
+      "of": 41
+     },
+     "11": {
+      "page": 11,
+      "of": 41
+     },
+     "12": {
+      "page": 12,
+      "of": 41
+     },
+     "13": {
+      "page": 13,
+      "of": 41
+     },
+     "14": {
+      "page": 14,
+      "of": 41
+     },
+     "15": {
+      "page": 15,
+      "of": 41
+     },
+     "16": {
+      "page": 16,
+      "of": 41
+     },
+     "17": {
+      "page": 17,
+      "of": 41
+     },
+     "18": {
+      "page": 18,
+      "of": 41
+     },
+     "19": {
+      "page": 19,
+      "of": 41
+     },
+     "20": {
+      "page": 20,
+      "of": 41
+     },
+     "21": {
+      "page": 21,
+      "of": 41
+     },
+     "22": {
+      "page": 22,
+      "of": 41
+     },
+     "23": {
+      "page": 23,
+      "of": 41
+     },
+     "24": {
+      "page": 24,
+      "of": 41
+     },
+     "25": {
+      "page": 25,
+      "of": 41
+     },
+     "26": {
+      "page": 26,
+      "of": 41
+     },
+     "27": {
+      "page": 27,
+      "of": 41
+     },
+     "28": {
+      "page": 28,
+      "of": 41
+     },
+     "29": {
+      "page": 29,
+      "of": 41
+     },
+     "30": {
+      "page": 30,
+      "of": 41
+     },
+     "31": {
+      "page": 31,
+      "of": 41
+     },
+     "32": {
+      "page": 32,
+      "of": 41
+     },
+     "33": {
+      "page": 33,
+      "of": 41
+     },
+     "34": {
+      "page": 34,
+      "of": 41
+     },
+     "35": {
+      "page": 35,
+      "of": 41
+     },
+     "36": {
+      "page": 36,
+      "of": 41
+     },
+     "37": {
+      "page": 37,
+      "of": 41
+     },
+     "38": {
+      "page": 38,
+      "of": 41
+     },
+     "39": {
+      "page": 39,
+      "of": 41
+     },
+     "40": {
+      "page": 40,
+      "of": 41
+     },
+     "41": {
+      "page": 41,
+      "of": 41
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
