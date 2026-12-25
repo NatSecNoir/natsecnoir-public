@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-25-united-states-v-monument-inc-012cc7",
+  "status": "approved",
+  "ingested_at": "2026-12-25T15:25:54Z",
+  "title": "United States v. MONUMENT, INC.",
+  "issuing_body": "D DC",
+  "doc_type": "court order",
+  "doc_date": "2024-06-07",
+  "docket": "1:24-cv-01034",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.267208/gov.uscourts.dcd.267208.6.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "012cc7d81e362f176740c2b1adcebbbf7d175fc707f456ea208d5dcdea173c69",
+  "approved_at": "2026-12-25T15:27:38Z",
+  "published_at": "2026-12-25T15:28:10Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T15:26:21Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:24-cv-01034-BAH",
+    "document": "6",
+    "filed": "2024-06-07",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 34
+      },
+      "2": {
+        "page": 2,
+        "of": 34
+      },
+      "3": {
+        "page": 3,
+        "of": 34
+      },
+      "4": {
+        "page": 4,
+        "of": 34
+      },
+      "5": {
+        "page": 5,
+        "of": 34
+      },
+      "6": {
+        "page": 6,
+        "of": 34
+      },
+      "7": {
+        "page": 7,
+        "of": 34
+      },
+      "8": {
+        "page": 8,
+        "of": 34
+      },
+      "9": {
+        "page": 9,
+        "of": 34
+      },
+      "10": {
+        "page": 10,
+        "of": 34
+      },
+      "11": {
+        "page": 11,
+        "of": 34
+      },
+      "12": {
+        "page": 12,
+        "of": 34
+      },
+      "13": {
+        "page": 13,
+        "of": 34
+      },
+      "14": {
+        "page": 14,
+        "of": 34
+      },
+      "15": {
+        "page": 15,
+        "of": 34
+      },
+      "16": {
+        "page": 16,
+        "of": 34
+      },
+      "17": {
+        "page": 17,
+        "of": 34
+      },
+      "18": {
+        "page": 18,
+        "of": 34
+      },
+      "19": {
+        "page": 19,
+        "of": 34
+      },
+      "20": {
+        "page": 20,
+        "of": 34
+      },
+      "21": {
+        "page": 21,
+        "of": 34
+      },
+      "22": {
+        "page": 22,
+        "of": 34
+      },
+      "23": {
+        "page": 23,
+        "of": 34
+      },
+      "24": {
+        "page": 24,
+        "of": 34
+      },
+      "25": {
+        "page": 25,
+        "of": 34
+      },
+      "26": {
+        "page": 26,
+        "of": 34
+      },
+      "27": {
+        "page": 27,
+        "of": 34
+      },
+      "28": {
+        "page": 28,
+        "of": 34
+      },
+      "29": {
+        "page": 29,
+        "of": 34
+      },
+      "30": {
+        "page": 30,
+        "of": 34
+      },
+      "31": {
+        "page": 31,
+        "of": 34
+      },
+      "32": {
+        "page": 32,
+        "of": 34
+      },
+      "33": {
+        "page": 33,
+        "of": 34
+      },
+      "34": {
+        "page": 34,
+        "of": 34
+      }
+    }
+  }
+}

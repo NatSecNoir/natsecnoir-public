@@ -1,5 +1,5 @@
 {
- "count": 675,
+ "count": 680,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -15268,6 +15268,106 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-584f55",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:27:27Z",
+   "title": "Federal Trade Commission v. Evolv Technologies Holdings, Inc.",
+   "issuing_body": "D Mass",
+   "doc_type": "proposed court order",
+   "doc_date": "2024-12-05",
+   "docket": "1:24-cv-12940",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.278060/gov.uscourts.mad.278060.19.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "584f55d6fb919e2409a87bb59ecc9732e3e5ccdf489d931515b8d07e399664ab",
+   "approved_at": "2026-12-25T15:27:38Z",
+   "published_at": "2026-12-25T15:28:10Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:27:38Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:24-cv-12940-PGL",
+    "document": "19",
+    "filed": "2024-12-05",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 13
+     },
+     "2": {
+      "page": 2,
+      "of": 13
+     },
+     "3": {
+      "page": 3,
+      "of": 13
+     },
+     "4": {
+      "page": 4,
+      "of": 13
+     },
+     "5": {
+      "page": 5,
+      "of": 13
+     },
+     "6": {
+      "page": 6,
+      "of": 13
+     },
+     "7": {
+      "page": 7,
+      "of": 13
+     },
+     "8": {
+      "page": 8,
+      "of": 13
+     },
+     "9": {
+      "page": 9,
+      "of": 13
+     },
+     "10": {
+      "page": 10,
+      "of": 13
+     },
+     "11": {
+      "page": 11,
+      "of": 13
+     },
+     "12": {
+      "page": 12,
+      "of": 13
+     },
+     "13": {
+      "page": 13,
+      "of": 13
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-transcript-rebuilding-the-arsenal-of-democracy-t-50352d",
    "status": "approved",
    "ingested_at": "2026-11-12T13:33:34Z",
@@ -17283,6 +17383,175 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:27:04Z",
+   "title": "Federal Trade Commission v. NGL Labs, LLC",
+   "issuing_body": "CD Cal",
+   "doc_type": "court order",
+   "doc_date": "2024-07-14",
+   "docket": "2:24-cv-05753",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.932731/gov.uscourts.cacd.932731.8.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "b3a2451dd54f7eae57afe8d325ae737d95d2348f872e07c583fb56fcc47a51b6",
+   "approved_at": "2026-12-25T15:27:38Z",
+   "published_at": "2026-12-25T15:28:10Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:27:26Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:24-cv-05753-JLS-PVC",
+    "document": "8",
+    "filed": "2024-07-14",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 26,
+      "pageid": 149
+     },
+     "2": {
+      "page": 2,
+      "of": 26,
+      "pageid": 150
+     },
+     "3": {
+      "page": 3,
+      "of": 26,
+      "pageid": 151
+     },
+     "4": {
+      "page": 4,
+      "of": 26,
+      "pageid": 152
+     },
+     "5": {
+      "page": 5,
+      "of": 26,
+      "pageid": 153
+     },
+     "6": {
+      "page": 6,
+      "of": 26,
+      "pageid": 154
+     },
+     "7": {
+      "page": 7,
+      "of": 26,
+      "pageid": 155
+     },
+     "8": {
+      "page": 8,
+      "of": 26,
+      "pageid": 156
+     },
+     "9": {
+      "page": 9,
+      "of": 26,
+      "pageid": 157
+     },
+     "10": {
+      "page": 10,
+      "of": 26
+     },
+     "11": {
+      "page": 11,
+      "of": 26,
+      "pageid": 159
+     },
+     "12": {
+      "page": 12,
+      "of": 26,
+      "pageid": 160
+     },
+     "13": {
+      "page": 13,
+      "of": 26,
+      "pageid": 161
+     },
+     "14": {
+      "page": 14,
+      "of": 26,
+      "pageid": 162
+     },
+     "15": {
+      "page": 15,
+      "of": 26,
+      "pageid": 163
+     },
+     "16": {
+      "page": 16,
+      "of": 26,
+      "pageid": 164
+     },
+     "17": {
+      "page": 17,
+      "of": 26,
+      "pageid": 165
+     },
+     "18": {
+      "page": 18,
+      "of": 26,
+      "pageid": 166
+     },
+     "19": {
+      "page": 19,
+      "of": 26,
+      "pageid": 167
+     },
+     "21": {
+      "page": 21,
+      "of": 26
+     },
+     "22": {
+      "page": 22,
+      "of": 26,
+      "pageid": 170
+     },
+     "23": {
+      "page": 23,
+      "of": 26,
+      "pageid": 171
+     },
+     "24": {
+      "page": 24,
+      "of": 26,
+      "pageid": 172
+     },
+     "25": {
+      "page": 25,
+      "of": 26
+     },
+     "26": {
+      "page": 26,
+      "of": 26
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-letter-to-nsa-on-microsoft-s-billion-dollar-part-bdf490",
    "status": "approved",
    "ingested_at": "2026-11-12T13:37:09Z",
@@ -17324,6 +17593,48 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-aqua-finance-inc-6ff0ce",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:26:23Z",
+   "title": "Federal Trade Commission v. Aqua Finance, Inc.",
+   "issuing_body": "WD Wis",
+   "doc_type": "court order",
+   "doc_date": "2024-07-08",
+   "docket": "3:24-cv-00288",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.wiwd.52608/gov.uscourts.wiwd.52608.18.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "6ff0ce2f343f5d60ef878fa717abedd933430a288a8691747f2e4713333a8126",
+   "approved_at": "2026-12-25T15:27:38Z",
+   "published_at": "2026-12-25T15:28:10Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:27:03Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
@@ -17557,6 +17868,190 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-united-states-v-monument-inc-012cc7",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:25:54Z",
+   "title": "United States v. MONUMENT, INC.",
+   "issuing_body": "D DC",
+   "doc_type": "court order",
+   "doc_date": "2024-06-07",
+   "docket": "1:24-cv-01034",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.267208/gov.uscourts.dcd.267208.6.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "012cc7d81e362f176740c2b1adcebbbf7d175fc707f456ea208d5dcdea173c69",
+   "approved_at": "2026-12-25T15:27:38Z",
+   "published_at": "2026-12-25T15:28:10Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:26:21Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:24-cv-01034-BAH",
+    "document": "6",
+    "filed": "2024-06-07",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 34
+     },
+     "2": {
+      "page": 2,
+      "of": 34
+     },
+     "3": {
+      "page": 3,
+      "of": 34
+     },
+     "4": {
+      "page": 4,
+      "of": 34
+     },
+     "5": {
+      "page": 5,
+      "of": 34
+     },
+     "6": {
+      "page": 6,
+      "of": 34
+     },
+     "7": {
+      "page": 7,
+      "of": 34
+     },
+     "8": {
+      "page": 8,
+      "of": 34
+     },
+     "9": {
+      "page": 9,
+      "of": 34
+     },
+     "10": {
+      "page": 10,
+      "of": 34
+     },
+     "11": {
+      "page": 11,
+      "of": 34
+     },
+     "12": {
+      "page": 12,
+      "of": 34
+     },
+     "13": {
+      "page": 13,
+      "of": 34
+     },
+     "14": {
+      "page": 14,
+      "of": 34
+     },
+     "15": {
+      "page": 15,
+      "of": 34
+     },
+     "16": {
+      "page": 16,
+      "of": 34
+     },
+     "17": {
+      "page": 17,
+      "of": 34
+     },
+     "18": {
+      "page": 18,
+      "of": 34
+     },
+     "19": {
+      "page": 19,
+      "of": 34
+     },
+     "20": {
+      "page": 20,
+      "of": 34
+     },
+     "21": {
+      "page": 21,
+      "of": 34
+     },
+     "22": {
+      "page": 22,
+      "of": 34
+     },
+     "23": {
+      "page": 23,
+      "of": 34
+     },
+     "24": {
+      "page": 24,
+      "of": 34
+     },
+     "25": {
+      "page": 25,
+      "of": 34
+     },
+     "26": {
+      "page": 26,
+      "of": 34
+     },
+     "27": {
+      "page": 27,
+      "of": 34
+     },
+     "28": {
+      "page": 28,
+      "of": 34
+     },
+     "29": {
+      "page": 29,
+      "of": 34
+     },
+     "30": {
+      "page": 30,
+      "of": 34
+     },
+     "31": {
+      "page": 31,
+      "of": 34
+     },
+     "32": {
+      "page": 32,
+      "of": 34
+     },
+     "33": {
+      "page": 33,
+      "of": 34
+     },
+     "34": {
+      "page": 34,
+      "of": 34
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
@@ -19555,6 +20050,142 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-25-inmarket-media-llc-analysis-of-proposed-consent-6a974b/source-928246f3.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-floatme-corp-94b815",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:25:34Z",
+   "title": "Federal Trade Commission v. FloatMe Corp.",
+   "issuing_body": "WD Tex",
+   "doc_type": "court order",
+   "doc_date": "2024-01-22",
+   "docket": "5:24-cv-00001",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172769868/gov.uscourts.txwd.1172769868.7.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "94b8151716dc18cf09a45d791e2016a82acbc018913c3140aaf21af9df7037cd",
+   "approved_at": "2026-12-25T15:27:38Z",
+   "published_at": "2026-12-25T15:28:10Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:25:52Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "5:24-cv-00001-XR",
+    "document": "7",
+    "filed": "2024-01-22",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 22
+     },
+     "2": {
+      "page": 2,
+      "of": 22
+     },
+     "3": {
+      "page": 3,
+      "of": 22
+     },
+     "4": {
+      "page": 4,
+      "of": 22
+     },
+     "5": {
+      "page": 5,
+      "of": 22
+     },
+     "6": {
+      "page": 6,
+      "of": 22
+     },
+     "7": {
+      "page": 7,
+      "of": 22
+     },
+     "8": {
+      "page": 8,
+      "of": 22
+     },
+     "9": {
+      "page": 9,
+      "of": 22
+     },
+     "10": {
+      "page": 10,
+      "of": 22
+     },
+     "11": {
+      "page": 11,
+      "of": 22
+     },
+     "12": {
+      "page": 12,
+      "of": 22
+     },
+     "13": {
+      "page": 13,
+      "of": 22
+     },
+     "14": {
+      "page": 14,
+      "of": 22
+     },
+     "15": {
+      "page": 15,
+      "of": 22
+     },
+     "16": {
+      "page": 16,
+      "of": 22
+     },
+     "17": {
+      "page": 17,
+      "of": 22
+     },
+     "18": {
+      "page": 18,
+      "of": 22
+     },
+     "19": {
+      "page": 19,
+      "of": 22
+     },
+     "20": {
+      "page": 20,
+      "of": 22
+     },
+     "21": {
+      "page": 21,
+      "of": 22
+     },
+     "22": {
+      "page": 22,
+      "of": 22
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"

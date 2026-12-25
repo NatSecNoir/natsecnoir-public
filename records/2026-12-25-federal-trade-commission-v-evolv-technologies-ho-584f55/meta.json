@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-evolv-technologies-ho-584f55",
+  "status": "approved",
+  "ingested_at": "2026-12-25T15:27:27Z",
+  "title": "Federal Trade Commission v. Evolv Technologies Holdings, Inc.",
+  "issuing_body": "D Mass",
+  "doc_type": "proposed court order",
+  "doc_date": "2024-12-05",
+  "docket": "1:24-cv-12940",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.278060/gov.uscourts.mad.278060.19.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "584f55d6fb919e2409a87bb59ecc9732e3e5ccdf489d931515b8d07e399664ab",
+  "approved_at": "2026-12-25T15:27:38Z",
+  "published_at": "2026-12-25T15:28:10Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T15:27:38Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:24-cv-12940-PGL",
+    "document": "19",
+    "filed": "2024-12-05",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 13
+      },
+      "2": {
+        "page": 2,
+        "of": 13
+      },
+      "3": {
+        "page": 3,
+        "of": 13
+      },
+      "4": {
+        "page": 4,
+        "of": 13
+      },
+      "5": {
+        "page": 5,
+        "of": 13
+      },
+      "6": {
+        "page": 6,
+        "of": 13
+      },
+      "7": {
+        "page": 7,
+        "of": 13
+      },
+      "8": {
+        "page": 8,
+        "of": 13
+      },
+      "9": {
+        "page": 9,
+        "of": 13
+      },
+      "10": {
+        "page": 10,
+        "of": 13
+      },
+      "11": {
+        "page": 11,
+        "of": 13
+      },
+      "12": {
+        "page": 12,
+        "of": 13
+      },
+      "13": {
+        "page": 13,
+        "of": 13
+      }
+    }
+  }
+}

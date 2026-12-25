@@ -1,0 +1,165 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+  "status": "approved",
+  "ingested_at": "2026-12-25T15:27:04Z",
+  "title": "Federal Trade Commission v. NGL Labs, LLC",
+  "issuing_body": "CD Cal",
+  "doc_type": "court order",
+  "doc_date": "2024-07-14",
+  "docket": "2:24-cv-05753",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.932731/gov.uscourts.cacd.932731.8.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "b3a2451dd54f7eae57afe8d325ae737d95d2348f872e07c583fb56fcc47a51b6",
+  "approved_at": "2026-12-25T15:27:38Z",
+  "published_at": "2026-12-25T15:28:10Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T15:27:26Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "2:24-cv-05753-JLS-PVC",
+    "document": "8",
+    "filed": "2024-07-14",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 26,
+        "pageid": 149
+      },
+      "2": {
+        "page": 2,
+        "of": 26,
+        "pageid": 150
+      },
+      "3": {
+        "page": 3,
+        "of": 26,
+        "pageid": 151
+      },
+      "4": {
+        "page": 4,
+        "of": 26,
+        "pageid": 152
+      },
+      "5": {
+        "page": 5,
+        "of": 26,
+        "pageid": 153
+      },
+      "6": {
+        "page": 6,
+        "of": 26,
+        "pageid": 154
+      },
+      "7": {
+        "page": 7,
+        "of": 26,
+        "pageid": 155
+      },
+      "8": {
+        "page": 8,
+        "of": 26,
+        "pageid": 156
+      },
+      "9": {
+        "page": 9,
+        "of": 26,
+        "pageid": 157
+      },
+      "10": {
+        "page": 10,
+        "of": 26
+      },
+      "11": {
+        "page": 11,
+        "of": 26,
+        "pageid": 159
+      },
+      "12": {
+        "page": 12,
+        "of": 26,
+        "pageid": 160
+      },
+      "13": {
+        "page": 13,
+        "of": 26,
+        "pageid": 161
+      },
+      "14": {
+        "page": 14,
+        "of": 26,
+        "pageid": 162
+      },
+      "15": {
+        "page": 15,
+        "of": 26,
+        "pageid": 163
+      },
+      "16": {
+        "page": 16,
+        "of": 26,
+        "pageid": 164
+      },
+      "17": {
+        "page": 17,
+        "of": 26,
+        "pageid": 165
+      },
+      "18": {
+        "page": 18,
+        "of": 26,
+        "pageid": 166
+      },
+      "19": {
+        "page": 19,
+        "of": 26,
+        "pageid": 167
+      },
+      "21": {
+        "page": 21,
+        "of": 26
+      },
+      "22": {
+        "page": 22,
+        "of": 26,
+        "pageid": 170
+      },
+      "23": {
+        "page": 23,
+        "of": 26,
+        "pageid": 171
+      },
+      "24": {
+        "page": 24,
+        "of": 26,
+        "pageid": 172
+      },
+      "25": {
+        "page": 25,
+        "of": 26
+      },
+      "26": {
+        "page": 26,
+        "of": 26
+      }
+    }
+  }
+}
