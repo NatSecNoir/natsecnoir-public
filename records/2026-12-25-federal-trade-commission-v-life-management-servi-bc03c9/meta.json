@@ -1,0 +1,274 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
+  "status": "approved",
+  "ingested_at": "2026-12-25T14:35:19Z",
+  "title": "Federal Trade Commission v. Life Management Services of Orange County, LLC",
+  "issuing_body": "MD Fla",
+  "doc_type": "proposed court order",
+  "doc_date": "2017-05-01",
+  "docket": "6:16-cv-00982",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.324860/gov.uscourts.flmd.324860.163.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "bc03c978060a806421cf0ae24f996804b6f3352d6b88b0594cae366d98bc1048",
+  "approved_at": "2026-12-25T14:38:36Z",
+  "published_at": "2026-12-25T14:39:11Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T14:35:50Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "6:16-cv-00982-CEM-TBS",
+    "document": "163",
+    "filed": "2017-05-01",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 46,
+        "pageid": 1580
+      },
+      "2": {
+        "page": 2,
+        "of": 46,
+        "pageid": 1581
+      },
+      "3": {
+        "page": 3,
+        "of": 46,
+        "pageid": 1582
+      },
+      "4": {
+        "page": 4,
+        "of": 46,
+        "pageid": 1583
+      },
+      "5": {
+        "page": 5,
+        "of": 46,
+        "pageid": 1584
+      },
+      "6": {
+        "page": 6,
+        "of": 46,
+        "pageid": 1585
+      },
+      "7": {
+        "page": 7,
+        "of": 46,
+        "pageid": 1586
+      },
+      "8": {
+        "page": 8,
+        "of": 46,
+        "pageid": 1587
+      },
+      "9": {
+        "page": 9,
+        "of": 46,
+        "pageid": 1588
+      },
+      "10": {
+        "page": 10,
+        "of": 46,
+        "pageid": 1589
+      },
+      "11": {
+        "page": 11,
+        "of": 46,
+        "pageid": 1590
+      },
+      "12": {
+        "page": 12,
+        "of": 46,
+        "pageid": 1591
+      },
+      "13": {
+        "page": 13,
+        "of": 46,
+        "pageid": 1592
+      },
+      "14": {
+        "page": 14,
+        "of": 46,
+        "pageid": 1593
+      },
+      "15": {
+        "page": 15,
+        "of": 46,
+        "pageid": 1594
+      },
+      "16": {
+        "page": 16,
+        "of": 46,
+        "pageid": 1595
+      },
+      "17": {
+        "page": 17,
+        "of": 46,
+        "pageid": 1596
+      },
+      "18": {
+        "page": 18,
+        "of": 46,
+        "pageid": 1597
+      },
+      "19": {
+        "page": 19,
+        "of": 46,
+        "pageid": 1598
+      },
+      "20": {
+        "page": 20,
+        "of": 46,
+        "pageid": 1599
+      },
+      "21": {
+        "page": 21,
+        "of": 46,
+        "pageid": 1600
+      },
+      "22": {
+        "page": 22,
+        "of": 46,
+        "pageid": 1601
+      },
+      "23": {
+        "page": 23,
+        "of": 46,
+        "pageid": 1602
+      },
+      "24": {
+        "page": 24,
+        "of": 46,
+        "pageid": 1603
+      },
+      "25": {
+        "page": 25,
+        "of": 46,
+        "pageid": 1604
+      },
+      "26": {
+        "page": 26,
+        "of": 46,
+        "pageid": 1605
+      },
+      "27": {
+        "page": 27,
+        "of": 46,
+        "pageid": 1606
+      },
+      "28": {
+        "page": 28,
+        "of": 46,
+        "pageid": 1607
+      },
+      "29": {
+        "page": 29,
+        "of": 46,
+        "pageid": 1608
+      },
+      "30": {
+        "page": 30,
+        "of": 46,
+        "pageid": 1609
+      },
+      "31": {
+        "page": 31,
+        "of": 46,
+        "pageid": 1610
+      },
+      "32": {
+        "page": 32,
+        "of": 46,
+        "pageid": 1611
+      },
+      "33": {
+        "page": 33,
+        "of": 46,
+        "pageid": 1612
+      },
+      "34": {
+        "page": 34,
+        "of": 46,
+        "pageid": 1613
+      },
+      "35": {
+        "page": 35,
+        "of": 46,
+        "pageid": 1614
+      },
+      "36": {
+        "page": 36,
+        "of": 46,
+        "pageid": 1615
+      },
+      "37": {
+        "page": 37,
+        "of": 46,
+        "pageid": 1616
+      },
+      "38": {
+        "page": 38,
+        "of": 46,
+        "pageid": 1617
+      },
+      "39": {
+        "page": 39,
+        "of": 46,
+        "pageid": 1618
+      },
+      "40": {
+        "page": 40,
+        "of": 46,
+        "pageid": 1619
+      },
+      "41": {
+        "page": 41,
+        "of": 46,
+        "pageid": 1620
+      },
+      "42": {
+        "page": 42,
+        "of": 46,
+        "pageid": 1621
+      },
+      "43": {
+        "page": 43,
+        "of": 46,
+        "pageid": 1622
+      },
+      "44": {
+        "page": 44,
+        "of": 46,
+        "pageid": 1623
+      },
+      "45": {
+        "page": 45,
+        "of": 46,
+        "pageid": 1624
+      },
+      "46": {
+        "page": 46,
+        "of": 46,
+        "pageid": 1625
+      }
+    }
+  }
+}

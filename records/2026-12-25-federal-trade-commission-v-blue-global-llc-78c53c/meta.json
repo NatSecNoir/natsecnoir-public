@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+  "status": "approved",
+  "ingested_at": "2026-12-25T14:36:14Z",
+  "title": "Federal Trade Commission v. Blue Global LLC",
+  "issuing_body": "D Ariz",
+  "doc_type": "proposed court order",
+  "doc_date": "2017-07-05",
+  "docket": "2:17-cv-02117",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1041623.4.1.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "78c53c6e3c6d8a6e04097e68294217b9156588e669071b94dfe2a193a2edf0d5",
+  "approved_at": "2026-12-25T14:38:36Z",
+  "published_at": "2026-12-25T14:39:11Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T14:36:30Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "2:17-cv-02117-ESW",
+    "document": "4-1",
+    "filed": "2017-07-05",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 20
+      },
+      "2": {
+        "page": 2,
+        "of": 20
+      },
+      "3": {
+        "page": 3,
+        "of": 20
+      },
+      "4": {
+        "page": 4,
+        "of": 20
+      },
+      "5": {
+        "page": 5,
+        "of": 20
+      },
+      "6": {
+        "page": 6,
+        "of": 20
+      },
+      "7": {
+        "page": 7,
+        "of": 20
+      },
+      "8": {
+        "page": 8,
+        "of": 20
+      },
+      "9": {
+        "page": 9,
+        "of": 20
+      },
+      "10": {
+        "page": 10,
+        "of": 20
+      },
+      "11": {
+        "page": 11,
+        "of": 20
+      },
+      "12": {
+        "page": 12,
+        "of": 20
+      },
+      "13": {
+        "page": 13,
+        "of": 20
+      },
+      "14": {
+        "page": 14,
+        "of": 20
+      },
+      "15": {
+        "page": 15,
+        "of": 20
+      },
+      "16": {
+        "page": 16,
+        "of": 20
+      },
+      "17": {
+        "page": 17,
+        "of": 20
+      },
+      "18": {
+        "page": 18,
+        "of": 20
+      },
+      "19": {
+        "page": 19,
+        "of": 20
+      },
+      "20": {
+        "page": 20,
+        "of": 20
+      }
+    }
+  }
+}
