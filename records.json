@@ -1,5 +1,5 @@
 {
- "count": 672,
+ "count": 675,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -10096,6 +10096,48 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-compla-948bd6",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:20:20Z",
+   "title": "Federal Trade Commission v. Aylo Group Ltd (complaint)",
+   "issuing_body": "D Utah",
+   "doc_type": "complaint",
+   "doc_date": "2025-09-03",
+   "docket": "2:25-cv-00752",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.158931/gov.uscourts.utd.158931.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "948bd632f541dff40b1d79e03dfcebc512716d8e1201cf9c944367c0885f091f",
+   "approved_at": "2026-12-25T15:21:00Z",
+   "published_at": "2026-12-25T15:21:38Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:21:00Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-somaliland-vs-republic-of-somalia-144e19",
    "status": "approved",
    "ingested_at": "2026-11-12T02:45:58Z",
@@ -14331,6 +14373,234 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-united-states-v-cognosphere-llc-complaint-414a10",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:19:40Z",
+   "title": "United States v. Cognosphere, LLC (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2025-01-17",
+   "docket": "2:25-cv-00447",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.954513/gov.uscourts.cacd.954513.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "414a10f5e1787d95a6020edda1217d275e980aec70e19e3a44752e93d79f86e4",
+   "approved_at": "2026-12-25T15:21:00Z",
+   "published_at": "2026-12-25T15:21:38Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:20:05Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:25-cv-00447",
+    "document": "1",
+    "filed": "2025-01-17",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 37,
+      "pageid": 1
+     },
+     "2": {
+      "page": 2,
+      "of": 37,
+      "pageid": 2
+     },
+     "3": {
+      "page": 3,
+      "of": 37,
+      "pageid": 3
+     },
+     "4": {
+      "page": 4,
+      "of": 37,
+      "pageid": 4
+     },
+     "5": {
+      "page": 5,
+      "of": 37,
+      "pageid": 5
+     },
+     "6": {
+      "page": 6,
+      "of": 37,
+      "pageid": 6
+     },
+     "7": {
+      "page": 7,
+      "of": 37,
+      "pageid": 7
+     },
+     "8": {
+      "page": 8,
+      "of": 37,
+      "pageid": 8
+     },
+     "9": {
+      "page": 9,
+      "of": 37,
+      "pageid": 9
+     },
+     "11": {
+      "page": 11,
+      "of": 37,
+      "pageid": 11
+     },
+     "12": {
+      "page": 12,
+      "of": 37,
+      "pageid": 12
+     },
+     "13": {
+      "page": 13,
+      "of": 37,
+      "pageid": 13
+     },
+     "14": {
+      "page": 14,
+      "of": 37,
+      "pageid": 14
+     },
+     "15": {
+      "page": 15,
+      "of": 37,
+      "pageid": 15
+     },
+     "16": {
+      "page": 16,
+      "of": 37,
+      "pageid": 16
+     },
+     "17": {
+      "page": 17,
+      "of": 37,
+      "pageid": 17
+     },
+     "18": {
+      "page": 18,
+      "of": 37,
+      "pageid": 18
+     },
+     "19": {
+      "page": 19,
+      "of": 37,
+      "pageid": 19
+     },
+     "20": {
+      "page": 20,
+      "of": 37,
+      "pageid": 20
+     },
+     "21": {
+      "page": 21,
+      "of": 37,
+      "pageid": 21
+     },
+     "22": {
+      "page": 22,
+      "of": 37,
+      "pageid": 22
+     },
+     "23": {
+      "page": 23,
+      "of": 37,
+      "pageid": 23
+     },
+     "24": {
+      "page": 24,
+      "of": 37,
+      "pageid": 24
+     },
+     "25": {
+      "page": 25,
+      "of": 37,
+      "pageid": 25
+     },
+     "26": {
+      "page": 26,
+      "of": 37,
+      "pageid": 26
+     },
+     "27": {
+      "page": 27,
+      "of": 37,
+      "pageid": 27
+     },
+     "28": {
+      "page": 28,
+      "of": 37,
+      "pageid": 28
+     },
+     "29": {
+      "page": 29,
+      "of": 37,
+      "pageid": 29
+     },
+     "30": {
+      "page": 30,
+      "of": 37,
+      "pageid": 30
+     },
+     "31": {
+      "page": 31,
+      "of": 37,
+      "pageid": 31
+     },
+     "32": {
+      "page": 32,
+      "of": 37,
+      "pageid": 32
+     },
+     "33": {
+      "page": 33,
+      "of": 37,
+      "pageid": 33
+     },
+     "34": {
+      "page": 34,
+      "of": 37,
+      "pageid": 34
+     },
+     "35": {
+      "page": 35,
+      "of": 37,
+      "pageid": 35
+     },
+     "36": {
+      "page": 36,
+      "of": 37,
+      "pageid": 36
+     },
+     "37": {
+      "page": 37,
+      "of": 37,
+      "pageid": 37
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
@@ -20976,6 +21246,122 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-c-fbf915",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:19:07Z",
+   "title": "Federal Trade Commission v. Voyager Digital, LLC (complaint)",
+   "issuing_body": "SD NY",
+   "doc_type": "complaint",
+   "doc_date": "2023-10-12",
+   "docket": "1:23-cv-08960",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.608103/gov.uscourts.nysd.608103.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "fbf9159b108f568ce57d1c2b1e800bf9ed0994a3078dc69e66ca24ad3376364c",
+   "approved_at": "2026-12-25T15:21:00Z",
+   "published_at": "2026-12-25T15:21:38Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:19:22Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:23-cv-08960",
+    "document": "1",
+    "filed": "2023-10-12",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 17
+     },
+     "2": {
+      "page": 2,
+      "of": 17
+     },
+     "3": {
+      "page": 3,
+      "of": 17
+     },
+     "4": {
+      "page": 4,
+      "of": 17
+     },
+     "5": {
+      "page": 5,
+      "of": 17
+     },
+     "6": {
+      "page": 6,
+      "of": 17
+     },
+     "7": {
+      "page": 7,
+      "of": 17
+     },
+     "8": {
+      "page": 8,
+      "of": 17
+     },
+     "9": {
+      "page": 9,
+      "of": 17
+     },
+     "10": {
+      "page": 10,
+      "of": 17
+     },
+     "11": {
+      "page": 11,
+      "of": 17
+     },
+     "12": {
+      "page": 12,
+      "of": 17
+     },
+     "13": {
+      "page": 13,
+      "of": 17
+     },
+     "14": {
+      "page": 14,
+      "of": 17
+     },
+     "15": {
+      "page": 15,
+      "of": 17
+     },
+     "16": {
+      "page": 16,
+      "of": 17
+     },
+     "17": {
+      "page": 17,
+      "of": 17
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
