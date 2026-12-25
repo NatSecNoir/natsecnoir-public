@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-25-federal-trade-commission-v-hylan-asset-managemen-3378e4",
+  "status": "approved",
+  "ingested_at": "2026-12-25T15:02:41Z",
+  "title": "Federal Trade Commission v. Hylan Asset Management LLC",
+  "issuing_body": "WD NY",
+  "doc_type": "court order",
+  "doc_date": "2019-06-26",
+  "docket": "1:18-cv-00710",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nywd.117935/gov.uscourts.nywd.117935.60.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "3378e4b71f08562d0ec7f6ef331467ed7bb178c37881e193092b9ae0dd41c897",
+  "approved_at": "2026-12-25T15:03:35Z",
+  "published_at": "2026-12-25T15:04:09Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-25T15:03:35Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:18-cv-00710-EAW-JJM",
+    "document": "60",
+    "filed": "2019-06-26",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 22
+      },
+      "2": {
+        "page": 2,
+        "of": 22
+      },
+      "3": {
+        "page": 3,
+        "of": 22
+      },
+      "4": {
+        "page": 4,
+        "of": 22
+      },
+      "5": {
+        "page": 5,
+        "of": 22
+      },
+      "6": {
+        "page": 6,
+        "of": 22
+      },
+      "7": {
+        "page": 7,
+        "of": 22
+      },
+      "8": {
+        "page": 8,
+        "of": 22
+      },
+      "9": {
+        "page": 9,
+        "of": 22
+      },
+      "10": {
+        "page": 10,
+        "of": 22
+      },
+      "11": {
+        "page": 11,
+        "of": 22
+      },
+      "12": {
+        "page": 12,
+        "of": 22
+      },
+      "13": {
+        "page": 13,
+        "of": 22
+      },
+      "14": {
+        "page": 14,
+        "of": 22
+      },
+      "15": {
+        "page": 15,
+        "of": 22
+      },
+      "16": {
+        "page": 16,
+        "of": 22
+      },
+      "17": {
+        "page": 17,
+        "of": 22
+      },
+      "18": {
+        "page": 18,
+        "of": 22
+      },
+      "19": {
+        "page": 19,
+        "of": 22
+      },
+      "20": {
+        "page": 20,
+        "of": 22
+      },
+      "21": {
+        "page": 21,
+        "of": 22
+      },
+      "22": {
+        "page": 22,
+        "of": 22
+      }
+    }
+  }
+}

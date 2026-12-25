@@ -1,5 +1,5 @@
 {
- "count": 659,
+ "count": 664,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -27112,6 +27112,126 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-university-of-phoenix-2addca",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:01:59Z",
+   "title": "Federal Trade Commission v. University of Phoenix Incorporated",
+   "issuing_body": "D Ariz",
+   "doc_type": "court order",
+   "doc_date": "2019-12-20",
+   "docket": "2:19-cv-05772",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1219197/gov.uscourts.azd.1219197.15.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "2addca802ac0548ba7de3b46629dfca9c24ca4627a77f7a05bca975b60c7e596",
+   "approved_at": "2026-12-25T15:03:35Z",
+   "published_at": "2026-12-25T15:04:09Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:02:17Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:19-cv-05772-ESW",
+    "document": "15",
+    "filed": "2019-12-20",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 18
+     },
+     "2": {
+      "page": 2,
+      "of": 18
+     },
+     "3": {
+      "page": 3,
+      "of": 18
+     },
+     "4": {
+      "page": 4,
+      "of": 18
+     },
+     "5": {
+      "page": 5,
+      "of": 18
+     },
+     "6": {
+      "page": 6,
+      "of": 18
+     },
+     "7": {
+      "page": 7,
+      "of": 18
+     },
+     "8": {
+      "page": 8,
+      "of": 18
+     },
+     "9": {
+      "page": 9,
+      "of": 18
+     },
+     "10": {
+      "page": 10,
+      "of": 18
+     },
+     "11": {
+      "page": 11,
+      "of": 18
+     },
+     "12": {
+      "page": 12,
+      "of": 18
+     },
+     "13": {
+      "page": 13,
+      "of": 18
+     },
+     "14": {
+      "page": 14,
+      "of": 18
+     },
+     "15": {
+      "page": 15,
+      "of": 18
+     },
+     "16": {
+      "page": 16,
+      "of": 18
+     },
+     "17": {
+      "page": 17,
+      "of": 18
+     },
+     "18": {
+      "page": 18,
+      "of": 18
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-10-03-telxius-cable-usa-inc-letter-of-agreement-team-t-91f121",
    "status": "approved",
    "ingested_at": "2026-10-03T20:50:26Z",
@@ -27282,6 +27402,48 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hawaiki-submarine-cable-usa-llc-letter-of-agreem-5b31df/source-5b31df92.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-career-education-corp-29ae1c",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:01:40Z",
+   "title": "Federal Trade Commission v. Career Education Corporation",
+   "issuing_body": "ND Ill",
+   "doc_type": "court order",
+   "doc_date": "2019-10-09",
+   "docket": "1:19-cv-05739",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.368150/gov.uscourts.ilnd.368150.11.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "29ae1c81d2d76cffd5b5e091d96d1cfb309291d56f47bdda8517f1635ee48871",
+   "approved_at": "2026-12-25T15:03:35Z",
+   "published_at": "2026-12-25T15:04:09Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:01:58Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
@@ -27462,6 +27624,142 @@
    ]
   },
   {
+   "id": "2026-12-25-federal-trade-commission-v-hylan-asset-managemen-3378e4",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:02:41Z",
+   "title": "Federal Trade Commission v. Hylan Asset Management LLC",
+   "issuing_body": "WD NY",
+   "doc_type": "court order",
+   "doc_date": "2019-06-26",
+   "docket": "1:18-cv-00710",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nywd.117935/gov.uscourts.nywd.117935.60.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "3378e4b71f08562d0ec7f6ef331467ed7bb178c37881e193092b9ae0dd41c897",
+   "approved_at": "2026-12-25T15:03:35Z",
+   "published_at": "2026-12-25T15:04:09Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:03:35Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:18-cv-00710-EAW-JJM",
+    "document": "60",
+    "filed": "2019-06-26",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 22
+     },
+     "2": {
+      "page": 2,
+      "of": 22
+     },
+     "3": {
+      "page": 3,
+      "of": 22
+     },
+     "4": {
+      "page": 4,
+      "of": 22
+     },
+     "5": {
+      "page": 5,
+      "of": 22
+     },
+     "6": {
+      "page": 6,
+      "of": 22
+     },
+     "7": {
+      "page": 7,
+      "of": 22
+     },
+     "8": {
+      "page": 8,
+      "of": 22
+     },
+     "9": {
+      "page": 9,
+      "of": 22
+     },
+     "10": {
+      "page": 10,
+      "of": 22
+     },
+     "11": {
+      "page": 11,
+      "of": 22
+     },
+     "12": {
+      "page": 12,
+      "of": 22
+     },
+     "13": {
+      "page": 13,
+      "of": 22
+     },
+     "14": {
+      "page": 14,
+      "of": 22
+     },
+     "15": {
+      "page": 15,
+      "of": 22
+     },
+     "16": {
+      "page": 16,
+      "of": 22
+     },
+     "17": {
+      "page": 17,
+      "of": 22
+     },
+     "18": {
+      "page": 18,
+      "of": 22
+     },
+     "19": {
+      "page": 19,
+      "of": 22
+     },
+     "20": {
+      "page": 20,
+      "of": 22
+     },
+     "21": {
+      "page": 21,
+      "of": 22
+     },
+     "22": {
+      "page": 22,
+      "of": 22
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-10-03-gci-communication-corp-letter-of-agreement-team-c2d1e1",
    "status": "approved",
    "ingested_at": "2026-10-03T19:54:07Z",
@@ -27500,6 +27798,188 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-gci-communication-corp-letter-of-agreement-team-c2d1e1/source-c2d1e115.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:00:56Z",
+   "title": "United States v. Unixiz, Inc.",
+   "issuing_body": "ND Cal",
+   "doc_type": "court order",
+   "doc_date": "2019-05-02",
+   "docket": "5:19-cv-02222",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.341229/gov.uscourts.cand.341229.10.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "25b5d81a91b6f0dfbb1ffc2b6b8f63d45a2fd458daa172dac166306aeb3f6abc",
+   "approved_at": "2026-12-25T15:03:35Z",
+   "published_at": "2026-12-25T15:04:09Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:01:38Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "5:19-cv-02222-NC",
+    "document": "10",
+    "filed": "2019-05-02",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 23
+     },
+     "2": {
+      "page": 2,
+      "of": 23
+     },
+     "3": {
+      "page": 3,
+      "of": 23
+     },
+     "4": {
+      "page": 4,
+      "of": 23
+     },
+     "5": {
+      "page": 5,
+      "of": 23
+     },
+     "6": {
+      "page": 6,
+      "of": 23
+     },
+     "7": {
+      "page": 7,
+      "of": 23
+     },
+     "8": {
+      "page": 8,
+      "of": 23
+     },
+     "9": {
+      "page": 9,
+      "of": 23
+     },
+     "10": {
+      "page": 10,
+      "of": 23
+     },
+     "11": {
+      "page": 11,
+      "of": 23
+     },
+     "12": {
+      "page": 12,
+      "of": 23
+     },
+     "13": {
+      "page": 13,
+      "of": 23
+     },
+     "14": {
+      "page": 14,
+      "of": 23
+     },
+     "15": {
+      "page": 15,
+      "of": 23
+     },
+     "16": {
+      "page": 16,
+      "of": 23
+     },
+     "17": {
+      "page": 17,
+      "of": 23
+     },
+     "18": {
+      "page": 18,
+      "of": 23
+     },
+     "19": {
+      "page": 19,
+      "of": 23
+     },
+     "20": {
+      "page": 20,
+      "of": 23
+     },
+     "21": {
+      "page": 21,
+      "of": 23
+     },
+     "22": {
+      "page": 22,
+      "of": 23
+     },
+     "23": {
+      "page": 23,
+      "of": 23
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-25-federal-trade-commission-v-james-christiano-747c7d",
+   "status": "approved",
+   "ingested_at": "2026-12-25T15:02:18Z",
+   "title": "Federal Trade Commission v. James Christiano",
+   "issuing_body": "CD Cal",
+   "doc_type": "court order",
+   "doc_date": "2019-03-26",
+   "docket": "8:18-cv-00936",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.712390/gov.uscourts.cacd.712390.71.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "747c7dabaf2fecc2a30bf6016d18103dc92ea4553790e572ea91981f4d0f0a74",
+   "approved_at": "2026-12-25T15:03:35Z",
+   "published_at": "2026-12-25T15:04:09Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-25T15:02:39Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
