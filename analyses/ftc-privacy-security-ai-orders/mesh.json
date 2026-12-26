@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T16:06:12Z",
+  "last_changed": "2026-12-26T18:31:48Z",
   "schema_version": 1,
   "entries": [
     {
@@ -3269,11 +3269,11 @@
             "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
             "fingerprint": "e385d478b464",
             "changed_from": {
-              "key": "ftc-d-ariz-2-17-cv-02117",
-              "label": "Blue Global, LLC",
-              "date": "2017-07-05",
-              "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
-              "page": 4
+              "key": "ftc-d-nev-2-18-cv-00035",
+              "label": "EMP Media, Inc.",
+              "date": "2018-06-15",
+              "record_id": "2026-12-26-federal-trade-commission-v-emp-media-inc-c32616",
+              "page": 3
             },
             "compare": {
               "relation": "different",
@@ -3298,12 +3298,12 @@
               "relation": "different",
               "renamed": false,
               "from": {
-                "key": "ftc-dnj-2-17-cv-00758",
-                "label": "VIZIO, Inc.",
-                "date": "2017-02-14",
-                "term": "Covered Information",
-                "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
-                "page": 2
+                "key": "ftc-d-nev-2-18-cv-00035",
+                "label": "EMP Media, Inc.",
+                "date": "2018-06-15",
+                "term": "Personal Information",
+                "record_id": "2026-12-26-federal-trade-commission-v-emp-media-inc-c32616",
+                "page": 3
               }
             }
           }
@@ -6123,9 +6123,87 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-d-nev-2-18-cv-00035",
+      "kind": "ingest",
+      "label": "EMP Media, Inc.",
+      "date": "2026-12-26T18:31:48Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of $2,022,930.00 payable to the Commission.\nBefore disseminating intimate images, provide each depicted individual clear and conspicuous notice and obtain written verifiable affirmative express consent, with a right to revoke consent.\nDo not sell, rent, lease, disclose, use, transfer, or otherwise benefit from personal information or intimate images obtained without written verifiable affirmative express consent.\nDestroy such personal information or intimate images within 30 days after entry of the Order, unless disclosure or retention is requested by a government agency or required by law, regulation, or court order.\nDo not charge consumers fees for taking down or removing personal information or intimate images.\nDo not create, use, or allow public access to MyEx.com or websites offering image-removal services for postings obtained without affirmative express consent.\nThe injunctions are permanent.",
+      "definitions": [],
+      "fields": {
+        "company": "EMP Media, Inc.",
+        "date": "2018-06-15",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-26-federal-trade-commission-v-emp-media-inc-c32616",
+        "documents": [
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-emp-media-inc-c32616",
+            "kind": "order",
+            "date": "2018-06-15",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-emp-media-inc-complai-c1b805",
+            "kind": "complaint",
+            "date": "2018-01-09"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FTC Act § 5 (unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "D. Nev.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 3,
+            "record_id": "2026-12-26-federal-trade-commission-v-emp-media-inc-c32616",
+            "fingerprint": "437914924845",
+            "changed_from": {
+              "key": "ftc-d-ariz-2-17-cv-02117",
+              "label": "Blue Global, LLC",
+              "date": "2017-07-05",
+              "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+              "page": 4
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              }
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-26-federal-trade-commission-v-emp-media-inc-c32616",
+      "citation": {
+        "record_id": "2026-12-26-federal-trade-commission-v-emp-media-inc-c32616",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T14:59:09Z"
+  "published_at": "2026-12-26T16:06:12Z"
 }
