@@ -343,7 +343,8 @@ export function ftcRows(mesh, records) {
       const r = byId.get(d.record_id);
       if (!r) return null; // not mirrored (unpublished): never a dead link
       return { id: r.id, kind: d.kind, kind_label: FTC_KIND_LABEL[d.kind] || "document", date: d.date || r.doc_date,
-               title: r.title, record_url: r.url, pdf_url: pdfOf(r), earlier: (d.status || "current") !== "current" };
+               title: r.title, record_url: r.url, pdf_url: pdfOf(r), earlier: (d.status || "current") !== "current",
+               stage: d.stage || "" };
     }).filter(Boolean);
     if (!docs.length) continue; // a row whose Records are all unpublished stays off the page
     docs.sort((a, b) => (a.date || "").localeCompare(b.date || ""));
@@ -356,9 +357,14 @@ export function ftcRows(mesh, records) {
         ? { label: c.label, year: (c.date || "").slice(0, 4), url: ftcPageLink(byId.get(c.record_id), c.page) } : null;
       return { term: k.term, page: k.page, url: ftcPageLink(byId.get(k.record_id), k.page), was };
     });
-    // Links column: the current order if it is in, else the newest current document.
+    // Links column: the current order if it is in, else the newest current document; the complaint before it
+    // (editor 2026-12-25: "complaint · order" or "complaint · proposed order").
     const current = docs.filter((d) => !d.earlier);
     const main = current.find((d) => d.kind === "order") || current[current.length - 1];
+    const complaint = current.filter((d) => d.kind === "complaint").pop();
+    const linkOf = (d) => ({ label: d.kind === "order" && d.stage === "proposed" ? "proposed order" : d.kind_label,
+                             record_url: d.record_url, pdf_url: d.pdf_url });
+    const links = [complaint, main].filter((d, i, a) => d && a.indexOf(d) === i).map(linkOf);
     const company = f.company || e.label || docs[0].title;
     const source_note = f.requires_source && f.requires_source !== "order" && f.requires_source !== "editor"
       ? `${FTC_SOURCE_NOTE[f.requires_source] || `From the ${f.requires_source}`}; the order's text is not in yet.` : "";
@@ -367,7 +373,7 @@ export function ftcRows(mesh, records) {
       forum: f.forum_label || (f.forum === "administrative" ? "FTC" : ""), authority: f.authority || "",
       lines, money: ftcMoney(lines[0]), source_note, key_definitions: keyDefs, order_type: f.order_type || "",
       case_url: e.case_url || "", documents: docs.filter((d) => !d.earlier), earlier: docs.filter((d) => d.earlier),
-      record_url: (main || docs[0]).record_url, pdf_url: (main || docs[0]).pdf_url, placeholder: false,
+      record_url: (main || docs[0]).record_url, pdf_url: (main || docs[0]).pdf_url, links, placeholder: false,
       search: [company, ...topics.map((t) => t.label), f.authority, f.forum_label, ...lines, e.key,
         ...badges.map((b) => b.label), ...keyDefs.map((k) => k.term), ...docs.map((d) => d.title)]
         .filter(Boolean).join(" ").toLowerCase().replace(/\s+/g, " "),

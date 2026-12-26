@@ -6,7 +6,7 @@ import vm from "node:vm";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
-import { rowGrainRows, partyOf, ftcMoney } from "../src/lib/ledger-rows.js";
+import { rowGrainRows, partyOf, ftcMoney, ftcRows } from "../src/lib/ledger-rows.js";
 import { firstSentence } from "../src/lib/text.js";
 import { statusOf, daOfDocket, EXPIRING_DAYS, NO_MODELS_SENTINEL } from "../src/lib/approvals-status.js";
 
@@ -268,6 +268,18 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
     ["No money", "None"], ["Establish a data security program.", ""]];
   for (const [line, want] of cases) assert.equal(ftcMoney(line), want, line);
 }
+// FTC Links column: a proposed order is labelled so, after the complaint (editor 2026-12-25)
+{
+  const recs = [{ id: "c1", url: "/records/c1/", title: "X (complaint)", doc_date: "2026-01-01" },
+                { id: "o1", url: "/records/o1/", title: "X", doc_date: "2026-02-01", copy: "https://r2.example/o1.pdf" }];
+  const mesh = { entries: [{ key: "k", label: "X", text: "Do a thing.", fields: { documents: [
+    { record_id: "c1", kind: "complaint", date: "2026-01-01", status: "current" },
+    { record_id: "o1", kind: "order", date: "2026-02-01", stage: "proposed", status: "current" }] } }] };
+  const row = ftcRows(mesh, recs).find((r) => r.id === "k");
+  assert.deepEqual(row.links, [{ label: "complaint", record_url: "/records/c1/", pdf_url: "" },
+                               { label: "proposed order", record_url: "/records/o1/", pdf_url: "https://r2.example/o1.pdf" }]);
+}
+
 // ---- FTC Privacy, Security & AI Orders (plans 2026-12-17-001, 2026-12-19-001): case grain ----
 {
   const ftc = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/index.html"), "utf8");
@@ -288,7 +300,12 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.match(main.find((r) => r.includes("Lab Co.")), /<td class="money">—<\/td>/, "no figure in the first line: a dash");
   assert.ok(!/<span class="lab">What it requires<\/span>/.test(ftc) && !bh.includes("tcount"), "no What it requires column");
   assert.match(bhD, /<strong>What it requires<\/strong>\s*<ul><li>Monetary judgment of \$7,800,000\.<\/li><li>Do not share/, "the lines in the detail row, money first");
-  assert.match(bh, /<a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/">record<\/a>/, "Links: the current order, not the earlier analysis");
+  assert.match(bh, /<td><a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/">order<\/a><\/td>/, "Links: the current order, not the earlier analysis; no complaint, no complaint link");
+  assert.match(main.find((r) => r.includes("Blackbaud")), /<td><a href="\/records\/2024-02-27-fix-ftc-analysis-ft0003\/">FTC analysis<\/a><\/td>/,
+    "Links: no order in yet, the analysis stands in");
+  assert.match(main.find((r) => r.includes("Lab Co.")),
+    /<td><a href="\/records\/2025-06-01-fix-ftc-complaint-ft0005\/">complaint<\/a> · <a href="\/records\/2025-09-01-fix-ftc-release-ft0004\/">order<\/a><\/td>/,
+    "Links: complaint, then order (editor 2026-12-25)");
   assert.match(bh, /FTC Act § 5 \(deception\); FTC Act § 5 \(unfairness\)/, "legal authority column");
   assert.ok(!bh.includes("foldnote"), "a final consent order carries no badge");
   assert.ok(!bhD.includes("source-note"), "a row read from the order carries no source note");

@@ -171,6 +171,12 @@
     "case_status": "withdrawn",
     "documents": [
      {
+      "record_id": "2025-06-01-fix-ftc-complaint-ft0005",
+      "kind": "complaint",
+      "date": "2025-06-01",
+      "status": "current"
+     },
+     {
       "record_id": "2025-09-01-fix-ftc-release-ft0004",
       "kind": "order",
       "date": "2025-09-01",
