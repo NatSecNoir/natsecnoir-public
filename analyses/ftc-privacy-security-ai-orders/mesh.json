@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T20:14:23Z",
+  "last_changed": "2026-12-26T20:14:31Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2952,7 +2952,8 @@
       "date": "2026-12-25T14:24:30Z",
       "updates": [
         "2026-12-26T15:44:25Z",
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T20:14:31Z"
       ],
       "source": "run",
       "nsd": null,
@@ -2960,8 +2961,8 @@
       "definitions": [],
       "fields": {
         "company": "XCast Labs, Inc.",
-        "date": "2023-05-12",
-        "order_type": "litigated",
+        "date": "2024-09-19",
+        "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
@@ -2969,7 +2970,7 @@
         "authorities": [
           "tsr"
         ],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
         "documents": [
           {
@@ -2986,19 +2987,26 @@
             "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
             "kind": "announcement",
             "date": "2024-01-02"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-xcast-labs-inc-61df09",
+            "kind": "order",
+            "date": "2024-09-19",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2023-05-12",
         "authority": "TSR",
         "authority_source": "complaint",
         "forum_label": "C.D. Cal.",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
+      "record_id": "2026-12-26-united-states-v-xcast-labs-inc-61df09",
       "citation": {
-        "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
-        "page": null,
+        "record_id": "2026-12-26-united-states-v-xcast-labs-inc-61df09",
+        "page": 1,
         "paragraph": null,
         "quote": ""
       },
@@ -6599,5 +6607,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T20:14:18Z"
+  "published_at": "2026-12-26T20:14:23Z"
 }
