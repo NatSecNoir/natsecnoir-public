@@ -1,5 +1,5 @@
 {
- "count": 728,
+ "count": 732,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -32220,6 +32220,94 @@
    ]
   },
   {
+   "id": "2026-12-26-united-states-v-appfolio-inc-complaint-d7d442",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:46:43Z",
+   "title": "United States v. APPFOLIO, INC. (complaint)",
+   "issuing_body": "D DC",
+   "doc_type": "complaint",
+   "doc_date": "2020-12-08",
+   "docket": "1:20-cv-03563",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.224785/gov.uscourts.dcd.224785.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "d7d44292c973e53fcb4186ef9291e8b7283a5596888b72af13ded2e9e846007e",
+   "approved_at": "2026-12-26T01:46:53Z",
+   "published_at": "2026-12-26T01:47:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:46:52Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:20-cv-03563-TNM",
+    "document": "1",
+    "filed": "2020-12-08",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 10
+     },
+     "2": {
+      "page": 2,
+      "of": 10
+     },
+     "3": {
+      "page": 3,
+      "of": 10
+     },
+     "4": {
+      "page": 4,
+      "of": 10
+     },
+     "5": {
+      "page": 5,
+      "of": 10
+     },
+     "6": {
+      "page": 6,
+      "of": 10
+     },
+     "7": {
+      "page": 7,
+      "of": 10
+     },
+     "8": {
+      "page": 8,
+      "of": 10
+     },
+     "9": {
+      "page": 9,
+      "of": 10
+     },
+     "10": {
+      "page": 10,
+      "of": 10
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-12-26-united-states-v-appfolio-inc-7f8435",
    "status": "approved",
    "ingested_at": "2026-12-26T01:41:45Z",
@@ -32348,6 +32436,48 @@
    "duplicate_of": "",
    "draft_model": "openai/gpt-5.6-luna",
    "drafted_at": "2026-12-25T13:52:41Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-federal-trade-commission-v-midwest-recovery-syst-899c09",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:46:15Z",
+   "title": "Federal Trade Commission v. Midwest Recovery Systems, LLC (complaint)",
+   "issuing_body": "ED Mo",
+   "doc_type": "complaint",
+   "doc_date": "2020-11-25",
+   "docket": "4:20-cv-01674",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.moed.184753/gov.uscourts.moed.184753.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "899c0961d0e695fae762c33ef39041dfc808399c5cc351a36f8a72f90fe5afaa",
+   "approved_at": "2026-12-26T01:46:52Z",
+   "published_at": "2026-12-26T01:47:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:46:29Z",
    "fr_status": "",
    "related": [],
    "federal_register": {},
@@ -33088,6 +33218,48 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lightstorm-international-pte-ltd-letter-of-agree-cf6845/source-cf6845d0.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-kohls-department-stores-inc-comp-eb7678",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:45:48Z",
+   "title": "United States v. Kohls Department Stores Inc (complaint)",
+   "issuing_body": "ED Wis",
+   "doc_type": "complaint",
+   "doc_date": "2020-06-08",
+   "docket": "2:20-cv-00859",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.wied.90319/gov.uscourts.wied.90319.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "eb76782c0b0049d3ba46d6860d46610de708146b9723966c090e53da29d2d388",
+   "approved_at": "2026-12-26T01:46:52Z",
+   "published_at": "2026-12-26T01:47:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:45:59Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
@@ -34706,6 +34878,328 @@
      "22": {
       "page": 22,
       "of": 22
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-federal-trade-commission-v-8-figure-dream-lifest-60be29",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:42:53Z",
+   "title": "Federal Trade Commission v. 8 Figure Dream Lifestyle LLC (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2019-06-12",
+   "docket": "8:19-cv-01165",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.749618/gov.uscourts.cacd.749618.2.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "60be29d3c7a1283ee51e43ad5b934f351f4664e1a4080c563103dac952d07439",
+   "approved_at": "2026-12-26T01:46:52Z",
+   "published_at": "2026-12-26T01:47:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:45:33Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "8:19-cv-01165-DOC-KES",
+    "document": "2",
+    "filed": "2019-06-12",
+    "pages": {
+     "2": {
+      "page": 2,
+      "of": 63,
+      "pageid": 8
+     },
+     "3": {
+      "page": 3,
+      "of": 63,
+      "pageid": 9
+     },
+     "4": {
+      "page": 4,
+      "of": 63,
+      "pageid": 10
+     },
+     "5": {
+      "page": 5,
+      "of": 63,
+      "pageid": 11
+     },
+     "7": {
+      "page": 7,
+      "of": 63,
+      "pageid": 13
+     },
+     "8": {
+      "page": 8,
+      "of": 63,
+      "pageid": 14
+     },
+     "9": {
+      "page": 9,
+      "of": 63,
+      "pageid": 15
+     },
+     "10": {
+      "page": 10,
+      "of": 63,
+      "pageid": 16
+     },
+     "11": {
+      "page": 11,
+      "of": 63,
+      "pageid": 17
+     },
+     "12": {
+      "page": 12,
+      "of": 63,
+      "pageid": 18
+     },
+     "13": {
+      "page": 13,
+      "of": 63,
+      "pageid": 19
+     },
+     "14": {
+      "page": 14,
+      "of": 63
+     },
+     "16": {
+      "page": 16,
+      "of": 63,
+      "pageid": 22
+     },
+     "17": {
+      "page": 17,
+      "of": 63,
+      "pageid": 23
+     },
+     "18": {
+      "page": 18,
+      "of": 63,
+      "pageid": 24
+     },
+     "19": {
+      "page": 19,
+      "of": 63,
+      "pageid": 25
+     },
+     "20": {
+      "page": 20,
+      "of": 63,
+      "pageid": 26
+     },
+     "21": {
+      "page": 21,
+      "of": 63,
+      "pageid": 27
+     },
+     "22": {
+      "page": 22,
+      "of": 63,
+      "pageid": 28
+     },
+     "25": {
+      "page": 25,
+      "of": 63,
+      "pageid": 31
+     },
+     "26": {
+      "page": 26,
+      "of": 63,
+      "pageid": 32
+     },
+     "27": {
+      "page": 27,
+      "of": 63,
+      "pageid": 33
+     },
+     "28": {
+      "page": 28,
+      "of": 63,
+      "pageid": 34
+     },
+     "29": {
+      "page": 29,
+      "of": 63,
+      "pageid": 35
+     },
+     "30": {
+      "page": 30,
+      "of": 63,
+      "pageid": 36
+     },
+     "31": {
+      "page": 31,
+      "of": 63,
+      "pageid": 37
+     },
+     "32": {
+      "page": 32,
+      "of": 63,
+      "pageid": 38
+     },
+     "34": {
+      "page": 34,
+      "of": 63,
+      "pageid": 40
+     },
+     "35": {
+      "page": 35,
+      "of": 63,
+      "pageid": 41
+     },
+     "36": {
+      "page": 36,
+      "of": 63,
+      "pageid": 42
+     },
+     "37": {
+      "page": 37,
+      "of": 63,
+      "pageid": 43
+     },
+     "39": {
+      "page": 39,
+      "of": 63,
+      "pageid": 45
+     },
+     "40": {
+      "page": 40,
+      "of": 63,
+      "pageid": 46
+     },
+     "41": {
+      "page": 41,
+      "of": 63,
+      "pageid": 47
+     },
+     "42": {
+      "page": 42,
+      "of": 63,
+      "pageid": 48
+     },
+     "43": {
+      "page": 43,
+      "of": 63,
+      "pageid": 49
+     },
+     "44": {
+      "page": 44,
+      "of": 63,
+      "pageid": 50
+     },
+     "45": {
+      "page": 45,
+      "of": 63,
+      "pageid": 51
+     },
+     "46": {
+      "page": 46,
+      "of": 63,
+      "pageid": 52
+     },
+     "48": {
+      "page": 48,
+      "of": 63,
+      "pageid": 54
+     },
+     "49": {
+      "page": 49,
+      "of": 63,
+      "pageid": 55
+     },
+     "50": {
+      "page": 50,
+      "of": 63,
+      "pageid": 56
+     },
+     "51": {
+      "page": 51,
+      "of": 63,
+      "pageid": 57
+     },
+     "52": {
+      "page": 52,
+      "of": 63,
+      "pageid": 58
+     },
+     "53": {
+      "page": 53,
+      "of": 63,
+      "pageid": 59
+     },
+     "54": {
+      "page": 54,
+      "of": 63,
+      "pageid": 60
+     },
+     "55": {
+      "page": 55,
+      "of": 63,
+      "pageid": 61
+     },
+     "56": {
+      "page": 56,
+      "of": 63,
+      "pageid": 62
+     },
+     "57": {
+      "page": 57,
+      "of": 63,
+      "pageid": 63
+     },
+     "58": {
+      "page": 58,
+      "of": 63,
+      "pageid": 64
+     },
+     "59": {
+      "page": 59,
+      "of": 63,
+      "pageid": 65
+     },
+     "60": {
+      "page": 60,
+      "of": 63,
+      "pageid": 66
+     },
+     "61": {
+      "page": 61,
+      "of": 63,
+      "pageid": 67
+     },
+     "62": {
+      "page": 62,
+      "of": 63,
+      "pageid": 68
+     },
+     "63": {
+      "page": 63,
+      "of": 63,
+      "pageid": 69
      }
     }
    },

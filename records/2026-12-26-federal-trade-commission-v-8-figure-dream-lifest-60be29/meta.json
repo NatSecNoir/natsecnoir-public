@@ -1,0 +1,318 @@
+{
+  "id": "2026-12-26-federal-trade-commission-v-8-figure-dream-lifest-60be29",
+  "status": "approved",
+  "ingested_at": "2026-12-26T01:42:53Z",
+  "title": "Federal Trade Commission v. 8 Figure Dream Lifestyle LLC (complaint)",
+  "issuing_body": "CD Cal",
+  "doc_type": "complaint",
+  "doc_date": "2019-06-12",
+  "docket": "8:19-cv-01165",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.749618/gov.uscourts.cacd.749618.2.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "60be29d3c7a1283ee51e43ad5b934f351f4664e1a4080c563103dac952d07439",
+  "approved_at": "2026-12-26T01:46:52Z",
+  "published_at": "2026-12-26T01:47:33Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T01:45:33Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "8:19-cv-01165-DOC-KES",
+    "document": "2",
+    "filed": "2019-06-12",
+    "pages": {
+      "2": {
+        "page": 2,
+        "of": 63,
+        "pageid": 8
+      },
+      "3": {
+        "page": 3,
+        "of": 63,
+        "pageid": 9
+      },
+      "4": {
+        "page": 4,
+        "of": 63,
+        "pageid": 10
+      },
+      "5": {
+        "page": 5,
+        "of": 63,
+        "pageid": 11
+      },
+      "7": {
+        "page": 7,
+        "of": 63,
+        "pageid": 13
+      },
+      "8": {
+        "page": 8,
+        "of": 63,
+        "pageid": 14
+      },
+      "9": {
+        "page": 9,
+        "of": 63,
+        "pageid": 15
+      },
+      "10": {
+        "page": 10,
+        "of": 63,
+        "pageid": 16
+      },
+      "11": {
+        "page": 11,
+        "of": 63,
+        "pageid": 17
+      },
+      "12": {
+        "page": 12,
+        "of": 63,
+        "pageid": 18
+      },
+      "13": {
+        "page": 13,
+        "of": 63,
+        "pageid": 19
+      },
+      "14": {
+        "page": 14,
+        "of": 63
+      },
+      "16": {
+        "page": 16,
+        "of": 63,
+        "pageid": 22
+      },
+      "17": {
+        "page": 17,
+        "of": 63,
+        "pageid": 23
+      },
+      "18": {
+        "page": 18,
+        "of": 63,
+        "pageid": 24
+      },
+      "19": {
+        "page": 19,
+        "of": 63,
+        "pageid": 25
+      },
+      "20": {
+        "page": 20,
+        "of": 63,
+        "pageid": 26
+      },
+      "21": {
+        "page": 21,
+        "of": 63,
+        "pageid": 27
+      },
+      "22": {
+        "page": 22,
+        "of": 63,
+        "pageid": 28
+      },
+      "25": {
+        "page": 25,
+        "of": 63,
+        "pageid": 31
+      },
+      "26": {
+        "page": 26,
+        "of": 63,
+        "pageid": 32
+      },
+      "27": {
+        "page": 27,
+        "of": 63,
+        "pageid": 33
+      },
+      "28": {
+        "page": 28,
+        "of": 63,
+        "pageid": 34
+      },
+      "29": {
+        "page": 29,
+        "of": 63,
+        "pageid": 35
+      },
+      "30": {
+        "page": 30,
+        "of": 63,
+        "pageid": 36
+      },
+      "31": {
+        "page": 31,
+        "of": 63,
+        "pageid": 37
+      },
+      "32": {
+        "page": 32,
+        "of": 63,
+        "pageid": 38
+      },
+      "34": {
+        "page": 34,
+        "of": 63,
+        "pageid": 40
+      },
+      "35": {
+        "page": 35,
+        "of": 63,
+        "pageid": 41
+      },
+      "36": {
+        "page": 36,
+        "of": 63,
+        "pageid": 42
+      },
+      "37": {
+        "page": 37,
+        "of": 63,
+        "pageid": 43
+      },
+      "39": {
+        "page": 39,
+        "of": 63,
+        "pageid": 45
+      },
+      "40": {
+        "page": 40,
+        "of": 63,
+        "pageid": 46
+      },
+      "41": {
+        "page": 41,
+        "of": 63,
+        "pageid": 47
+      },
+      "42": {
+        "page": 42,
+        "of": 63,
+        "pageid": 48
+      },
+      "43": {
+        "page": 43,
+        "of": 63,
+        "pageid": 49
+      },
+      "44": {
+        "page": 44,
+        "of": 63,
+        "pageid": 50
+      },
+      "45": {
+        "page": 45,
+        "of": 63,
+        "pageid": 51
+      },
+      "46": {
+        "page": 46,
+        "of": 63,
+        "pageid": 52
+      },
+      "48": {
+        "page": 48,
+        "of": 63,
+        "pageid": 54
+      },
+      "49": {
+        "page": 49,
+        "of": 63,
+        "pageid": 55
+      },
+      "50": {
+        "page": 50,
+        "of": 63,
+        "pageid": 56
+      },
+      "51": {
+        "page": 51,
+        "of": 63,
+        "pageid": 57
+      },
+      "52": {
+        "page": 52,
+        "of": 63,
+        "pageid": 58
+      },
+      "53": {
+        "page": 53,
+        "of": 63,
+        "pageid": 59
+      },
+      "54": {
+        "page": 54,
+        "of": 63,
+        "pageid": 60
+      },
+      "55": {
+        "page": 55,
+        "of": 63,
+        "pageid": 61
+      },
+      "56": {
+        "page": 56,
+        "of": 63,
+        "pageid": 62
+      },
+      "57": {
+        "page": 57,
+        "of": 63,
+        "pageid": 63
+      },
+      "58": {
+        "page": 58,
+        "of": 63,
+        "pageid": 64
+      },
+      "59": {
+        "page": 59,
+        "of": 63,
+        "pageid": 65
+      },
+      "60": {
+        "page": 60,
+        "of": 63,
+        "pageid": 66
+      },
+      "61": {
+        "page": 61,
+        "of": 63,
+        "pageid": 67
+      },
+      "62": {
+        "page": 62,
+        "of": 63,
+        "pageid": 68
+      },
+      "63": {
+        "page": 63,
+        "of": 63,
+        "pageid": 69
+      }
+    }
+  }
+}
