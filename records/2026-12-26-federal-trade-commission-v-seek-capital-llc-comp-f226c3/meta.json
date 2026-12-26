@@ -1,0 +1,184 @@
+{
+  "id": "2026-12-26-federal-trade-commission-v-seek-capital-llc-comp-f226c3",
+  "status": "approved",
+  "ingested_at": "2026-12-26T01:08:58Z",
+  "title": "Federal Trade Commission v. Seek Capital, LLC (complaint)",
+  "issuing_body": "CD Cal",
+  "doc_type": "complaint",
+  "doc_date": "2024-11-04",
+  "docket": "2:24-cv-09511",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.947333/gov.uscourts.cacd.947333.1.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "f226c3e833e6bb924339848a9ccf18b55001dc5d23c87837fb567543d64ffd8a",
+  "approved_at": "2026-12-26T01:10:26Z",
+  "published_at": "2026-12-26T01:11:29Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T01:09:32Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": true,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "2:24-cv-09511-RGK-MAA",
+    "document": "1",
+    "filed": "2024-11-04",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 29,
+        "pageid": 1
+      },
+      "2": {
+        "page": 2,
+        "of": 29,
+        "pageid": 2
+      },
+      "3": {
+        "page": 3,
+        "of": 29,
+        "pageid": 3
+      },
+      "4": {
+        "page": 4,
+        "of": 29,
+        "pageid": 4
+      },
+      "5": {
+        "page": 5,
+        "of": 29,
+        "pageid": 5
+      },
+      "6": {
+        "page": 6,
+        "of": 29,
+        "pageid": 6
+      },
+      "8": {
+        "page": 8,
+        "of": 29,
+        "pageid": 8
+      },
+      "9": {
+        "page": 9,
+        "of": 29,
+        "pageid": 9
+      },
+      "10": {
+        "page": 10,
+        "of": 29,
+        "pageid": 10
+      },
+      "11": {
+        "page": 11,
+        "of": 29,
+        "pageid": 11
+      },
+      "12": {
+        "page": 12,
+        "of": 29,
+        "pageid": 12
+      },
+      "13": {
+        "page": 13,
+        "of": 29,
+        "pageid": 13
+      },
+      "14": {
+        "page": 14,
+        "of": 29,
+        "pageid": 14
+      },
+      "15": {
+        "page": 15,
+        "of": 29,
+        "pageid": 15
+      },
+      "16": {
+        "page": 16,
+        "of": 29,
+        "pageid": 16
+      },
+      "17": {
+        "page": 17,
+        "of": 29,
+        "pageid": 17
+      },
+      "18": {
+        "page": 18,
+        "of": 29,
+        "pageid": 18
+      },
+      "19": {
+        "page": 19,
+        "of": 29,
+        "pageid": 19
+      },
+      "20": {
+        "page": 20,
+        "of": 29,
+        "pageid": 20
+      },
+      "21": {
+        "page": 21,
+        "of": 29,
+        "pageid": 21
+      },
+      "22": {
+        "page": 22,
+        "of": 29,
+        "pageid": 22
+      },
+      "23": {
+        "page": 23,
+        "of": 29,
+        "pageid": 23
+      },
+      "24": {
+        "page": 24,
+        "of": 29,
+        "pageid": 24
+      },
+      "25": {
+        "page": 25,
+        "of": 29,
+        "pageid": 25
+      },
+      "26": {
+        "page": 26,
+        "of": 29,
+        "pageid": 26
+      },
+      "27": {
+        "page": 27,
+        "of": 29,
+        "pageid": 27
+      },
+      "28": {
+        "page": 28,
+        "of": 29,
+        "pageid": 28
+      },
+      "29": {
+        "page": 29,
+        "of": 29,
+        "pageid": 29
+      }
+    }
+  }
+}
