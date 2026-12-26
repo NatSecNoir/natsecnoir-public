@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T20:13:04Z",
+  "last_changed": "2026-12-26T20:13:15Z",
   "schema_version": 1,
   "entries": [
     {
@@ -3155,11 +3155,12 @@
       "date": "2026-12-25T14:24:30Z",
       "updates": [
         "2026-12-26T16:06:12Z",
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T20:13:15Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $1.5 million.\nDelete the children’s personal information previously collected.\nDestroy algorithms derived from the children’s personal information.\nDo not collect personal information from children in violation of the COPPA Rule.\nDo not use previously collected children’s personal information unless verifiable parental consent is obtained.\nNo duration stated in the document.",
+      "text": "Civil penalty of $1.5 million ($1,500,000).\nDestroy children's personal information collected through the Kurbo Program from accounts without direct notice and verifiable parental consent within 30 days of entry.\nDelete or destroy affected work product—models or algorithms developed using children's personal information—and certify this within 90 days of entry.\nObtain verifiable parental consent before collecting, using, or disclosing children's personal information, and provide direct and website notice of those practices.\nMaintain a public retention schedule for children's personal information; deletion may not exceed one year after the user's last food, weight, or activity entry.\nThe order permanently restrains and enjoins violations of the Children's Online Privacy Protection Rule.",
       "definitions": [],
       "fields": {
         "company": "Kurbo Inc. and WW International Inc.",
@@ -3170,7 +3171,7 @@
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
         "documents": [
           {
@@ -3257,10 +3258,10 @@
         ],
         "awaiting_final": true
       },
-      "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
+      "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
       "citation": {
-        "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
-        "page": null,
+        "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+        "page": 8,
         "paragraph": null,
         "quote": ""
       },
@@ -6448,5 +6449,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T20:12:47Z"
+  "published_at": "2026-12-26T20:13:04Z"
 }
