@@ -10,8 +10,8 @@
       "ftc-order"
     ]
   },
-  "currency_date": "2026-12-25",
-  "last_changed": "2026-12-25T17:09:10Z",
+  "currency_date": "2026-12-26",
+  "last_changed": "2026-12-26T02:25:37Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2899,6 +2899,18 @@
               "date": "2017-02-14",
               "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
               "page": 2
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              }
             }
           },
           {
@@ -2913,6 +2925,18 @@
               "date": "2017-07-05",
               "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
               "page": 4
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              }
             }
           },
           {
@@ -2920,7 +2944,19 @@
             "family": "personal information",
             "page": 7,
             "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
-            "fingerprint": "8fc2269f4876"
+            "fingerprint": "8fc2269f4876",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-dnj-2-17-cv-00758",
+                "label": "VIZIO, Inc.",
+                "date": "2017-02-14",
+                "term": "Covered Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+                "page": 2
+              }
+            }
           }
         ]
       },
@@ -2986,6 +3022,18 @@
               "date": "2023-12-11",
               "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
               "page": 5
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-23-cv-09824",
+                "label": "CRI Genetics, LLC",
+                "date": "2023-12-11",
+                "term": "Covered Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+                "page": 5
+              }
             }
           },
           {
@@ -3000,6 +3048,18 @@
               "date": "2024-02-26",
               "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
               "page": 118
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-23-cv-09824",
+                "label": "CRI Genetics, LLC",
+                "date": "2023-12-11",
+                "term": "Covered Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+                "page": 5
+              }
             }
           }
         ]
@@ -3066,6 +3126,23 @@
               "date": "2024-07-14",
               "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
               "page": 7
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-24-cv-05753",
+                "label": "NGL Labs, LLC",
+                "date": "2024-07-14",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+                "page": 7
+              },
+              "counts": {
+                "clauses_added": 0,
+                "clauses_removed": 2,
+                "words_changed": 2
+              }
             }
           },
           {
@@ -3073,7 +3150,19 @@
             "family": "personal information",
             "page": 8,
             "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
-            "fingerprint": "8fc2269f4876"
+            "fingerprint": "8fc2269f4876",
+            "compare": {
+              "relation": "same",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-5-19-cv-02222",
+                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+                "date": "2019-05-02",
+                "term": "Release Of Personal Information",
+                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+                "page": 7
+              }
+            }
           }
         ]
       },
@@ -3133,7 +3222,19 @@
             "family": "personal information",
             "page": 4,
             "record_id": "2026-12-25-federal-trade-commission-v-voyager-digital-llc-f75857",
-            "fingerprint": "d0607da19d96"
+            "fingerprint": "d0607da19d96",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Sensitive Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              }
+            }
           }
         ]
       },
@@ -3506,6 +3607,18 @@
               "date": "2025-09-08",
               "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
               "page": 7
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-23-cv-09824",
+                "label": "CRI Genetics, LLC",
+                "date": "2023-12-11",
+                "term": "Covered Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+                "page": 5
+              }
             }
           },
           {
@@ -3965,6 +4078,18 @@
               "date": "2024-06-07",
               "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
               "page": 5
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              }
             }
           },
           {
@@ -4028,14 +4153,38 @@
             "family": "personal information",
             "page": 4,
             "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
-            "fingerprint": "4bd47d7b28c4"
+            "fingerprint": "4bd47d7b28c4",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-dnj-2-17-cv-00758",
+                "label": "VIZIO, Inc.",
+                "date": "2017-02-14",
+                "term": "Covered Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+                "page": 2
+              }
+            }
           },
           {
             "term": "Sensitive Personal Information",
             "family": "personal information",
             "page": 4,
             "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
-            "fingerprint": "5c80817c1111"
+            "fingerprint": "5c80817c1111",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-dnj-2-17-cv-00758",
+                "label": "VIZIO, Inc.",
+                "date": "2017-02-14",
+                "term": "Covered Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+                "page": 2
+              }
+            }
           }
         ]
       },
@@ -4099,6 +4248,18 @@
               "date": "2019-05-02",
               "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
               "page": 4
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              }
             }
           }
         ]
@@ -4322,6 +4483,23 @@
               "date": "2024-06-07",
               "record_id": "2026-12-25-united-states-v-monument-inc-012cc7",
               "page": 7
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-5-19-cv-02222",
+                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+                "date": "2019-05-02",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+                "page": 6
+              },
+              "counts": {
+                "clauses_added": 0,
+                "clauses_removed": 1,
+                "words_changed": 1
+              }
             }
           }
         ]
@@ -4435,6 +4613,18 @@
               "date": "2019-05-02",
               "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
               "page": 6
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-23-cv-09824",
+                "label": "CRI Genetics, LLC",
+                "date": "2023-12-11",
+                "term": "Covered Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
+                "page": 5
+              }
             }
           }
         ]
@@ -4641,9 +4831,60 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-md-fla-6-15-cv-01016",
+      "kind": "ingest",
+      "label": "All Us Marketing LLC",
+      "date": "2026-12-26T02:25:37Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary relief of $640,747.00 against All Us Marketing LLC, subject to the stated $4,890,797.00 maximum recovery cap.\nA permanent injunction will be entered in a separate document.\nThe order holds All Us Marketing LLC liable for violations of the Federal Trade Commission Act and Telemarketing Sales Rule in Counts One through Twelve.\nThe order holds All Us Marketing LLC liable for violations of the Telemarketing Sales Rule and Florida Deceptive and Unfair Trade Practices Act in Counts Four through Thirteen.",
+      "definitions": [],
+      "fields": {
+        "company": "All Us Marketing LLC",
+        "date": "2017-05-22",
+        "order_type": "litigated",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-all-us-marketing-llc-e171e4",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-all-us-marketing-llc-e171e4",
+            "kind": "order",
+            "date": "2017-05-22",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-all-us-marketing-llc-5edd96",
+            "kind": "complaint",
+            "date": "2015-10-06"
+          }
+        ],
+        "case_status": "final",
+        "authority": "TSR; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "M.D. Fla.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-all-us-marketing-llc-e171e4",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-all-us-marketing-llc-e171e4",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-25T16:53:18Z"
+  "published_at": "2026-12-25T17:09:10Z"
 }
