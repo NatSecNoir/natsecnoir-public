@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:26:41Z",
+  "last_changed": "2026-12-26T02:26:43Z",
   "schema_version": 1,
   "entries": [
     {
@@ -5423,9 +5423,60 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-md-pa-1-17-cv-00110",
+      "kind": "ingest",
+      "label": "The Western Union Company",
+      "date": "2026-12-26T02:26:43Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of five hundred eighty-six million dollars ($586,000,000).\nDo not transmit or pay out money transfers known or reasonably suspected to be fraud-induced, or substantially assist sellers or telemarketers accepting such transfers.\nUse consumer fraud warnings, ask U.S. consumers about telemarketing payments, decline prohibited payments, and provide fraud assistance websites and complaint support worldwide.\nReimburse the transfer principal and associated fees for qualifying fraud claims, and provide requested recipient and payout information to fraud victims.\nEstablish and maintain a documented worldwide anti-fraud program with agent due diligence, training, monitoring, investigations, controls, and discipline.\nShare relevant fraud-complaint information with the FTC and Consumer Sentinel, subject to the stated consumer opt-out and anonymization provisions.\nUse an independent compliance auditor to assess compliance with Sections I-V for three years from the auditor's retention.",
+      "definitions": [],
+      "fields": {
+        "company": "The Western Union Company",
+        "date": "2017-01-20",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-the-western-union-com-e96771",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-the-western-union-com-e96771",
+            "kind": "order",
+            "date": "2017-01-20",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-the-western-union-com-6610e9",
+            "kind": "complaint",
+            "date": "2017-01-19"
+          }
+        ],
+        "case_status": "final",
+        "authority": "TSR",
+        "authority_source": "complaint",
+        "forum_label": "M.D. Pa.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-the-western-union-com-e96771",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-the-western-union-com-e96771",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T02:26:34Z"
+  "published_at": "2026-12-26T02:26:41Z"
 }
