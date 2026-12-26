@@ -1,5 +1,5 @@
 {
- "count": 724,
+ "count": 728,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -32134,6 +32134,48 @@
    ]
   },
   {
+   "id": "2026-12-26-federal-trade-commission-v-midwest-recovery-syst-8db87d",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:41:10Z",
+   "title": "Federal Trade Commission v. Midwest Recovery Systems, LLC",
+   "issuing_body": "ED Mo",
+   "doc_type": "court order",
+   "doc_date": "2020-12-23",
+   "docket": "4:20-cv-01674",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.moed.184753/gov.uscourts.moed.184753.17.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "8db87ddb75dba952e8bf1496c0ad24d8183540515930b15a29caec285ff92f40",
+   "approved_at": "2026-12-26T01:41:56Z",
+   "published_at": "2026-12-26T01:42:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:41:44Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-09-22-frontier-communications-corporation-debtor-in-po-c552a9",
    "status": "approved",
    "ingested_at": "2026-09-22T08:09:03Z",
@@ -32172,6 +32214,110 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-09-22-frontier-communications-corporation-debtor-in-po-c552a9/source-c552a96d.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-appfolio-inc-7f8435",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:41:45Z",
+   "title": "United States v. APPFOLIO, INC.",
+   "issuing_body": "D DC",
+   "doc_type": "proposed court order",
+   "doc_date": "2020-12-08",
+   "docket": "1:20-cv-03563",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.224785/gov.uscourts.dcd.224785.2.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "7f8435fd222760de1f04d6119a87541b9007d65e2a213a772d35ba572497a918",
+   "approved_at": "2026-12-26T01:41:56Z",
+   "published_at": "2026-12-26T01:42:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:41:55Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:20-cv-03563-TNM",
+    "document": "2",
+    "filed": "2020-12-08",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 14
+     },
+     "2": {
+      "page": 2,
+      "of": 14
+     },
+     "3": {
+      "page": 3,
+      "of": 14
+     },
+     "4": {
+      "page": 4,
+      "of": 14
+     },
+     "5": {
+      "page": 5,
+      "of": 14
+     },
+     "6": {
+      "page": 6,
+      "of": 14
+     },
+     "7": {
+      "page": 7,
+      "of": 14
+     },
+     "8": {
+      "page": 8,
+      "of": 14
+     },
+     "9": {
+      "page": 9,
+      "of": 14
+     },
+     "10": {
+      "page": 10,
+      "of": 14
+     },
+     "11": {
+      "page": 11,
+      "of": 14
+     },
+     "12": {
+      "page": 12,
+      "of": 14
+     },
+     "13": {
+      "page": 13,
+      "of": 14
+     },
+     "14": {
+      "page": 14,
+      "of": 14
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -32346,6 +32492,169 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-lightstorm-international-pte-ltd-letter-of-agree-68f527/source-68f52782.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-federal-trade-commission-v-8-figure-dream-lifest-438f56",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:40:16Z",
+   "title": "Federal Trade Commission v. 8 Figure Dream Lifestyle LLC",
+   "issuing_body": "CD Cal",
+   "doc_type": "court order",
+   "doc_date": "2020-09-06",
+   "docket": "8:19-cv-01165",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.749618/gov.uscourts.cacd.749618.113.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "438f56bab71efdde0d2f4dac6359aed03ce47d0d4247cb3312de8543059d4889",
+   "approved_at": "2026-12-26T01:41:55Z",
+   "published_at": "2026-12-26T01:42:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:40:56Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "8:19-cv-01165-DOC-KES",
+    "document": "113",
+    "filed": "2020-09-06",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 23,
+      "pageid": 2071
+     },
+     "2": {
+      "page": 2,
+      "of": 23,
+      "pageid": 2072
+     },
+     "3": {
+      "page": 3,
+      "of": 23,
+      "pageid": 2073
+     },
+     "4": {
+      "page": 4,
+      "of": 23,
+      "pageid": 2074
+     },
+     "5": {
+      "page": 5,
+      "of": 23,
+      "pageid": 2075
+     },
+     "6": {
+      "page": 6,
+      "of": 23,
+      "pageid": 2076
+     },
+     "7": {
+      "page": 7,
+      "of": 23,
+      "pageid": 2077
+     },
+     "8": {
+      "page": 8,
+      "of": 23,
+      "pageid": 2078
+     },
+     "9": {
+      "page": 9,
+      "of": 23,
+      "pageid": 2079
+     },
+     "10": {
+      "page": 10,
+      "of": 23,
+      "pageid": 2080
+     },
+     "11": {
+      "page": 11,
+      "of": 23,
+      "pageid": 2081
+     },
+     "12": {
+      "page": 12,
+      "of": 23,
+      "pageid": 2082
+     },
+     "13": {
+      "page": 13,
+      "of": 23,
+      "pageid": 2083
+     },
+     "14": {
+      "page": 14,
+      "of": 23,
+      "pageid": 2084
+     },
+     "15": {
+      "page": 15,
+      "of": 23,
+      "pageid": 2085
+     },
+     "16": {
+      "page": 16,
+      "of": 23,
+      "pageid": 2086
+     },
+     "17": {
+      "page": 17,
+      "of": 23,
+      "pageid": 2087
+     },
+     "18": {
+      "page": 18,
+      "of": 23,
+      "pageid": 2088
+     },
+     "19": {
+      "page": 19,
+      "of": 23,
+      "pageid": 2089
+     },
+     "20": {
+      "page": 20,
+      "of": 23,
+      "pageid": 2090
+     },
+     "21": {
+      "page": 21,
+      "of": 23,
+      "pageid": 2091
+     },
+     "22": {
+      "page": 22,
+      "of": 23,
+      "pageid": 2092
+     },
+     "23": {
+      "page": 23,
+      "of": 23,
+      "pageid": 2093
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -32693,6 +33002,48 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-at-t-corp-letter-of-agreement-team-telecom-docke-8feddc/source-8feddc52.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-kohls-department-stores-inc-091e60",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:40:57Z",
+   "title": "United States v. Kohls Department Stores Inc",
+   "issuing_body": "ED Wis",
+   "doc_type": "court order",
+   "doc_date": "2020-06-10",
+   "docket": "2:20-cv-00859",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.wied.90319/gov.uscourts.wied.90319.4.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "091e60af2c5edfe283a57555dcb9699ede8fa14b220db2e3984ce59321a53b23",
+   "approved_at": "2026-12-26T01:41:55Z",
+   "published_at": "2026-12-26T01:42:33Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:41:08Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"
