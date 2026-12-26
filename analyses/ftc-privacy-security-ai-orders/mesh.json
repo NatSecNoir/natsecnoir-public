@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T20:12:47Z",
+  "last_changed": "2026-12-26T20:13:04Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1028,22 +1028,23 @@
       "label": "Epic Games Inc.",
       "date": "2026-12-25T14:24:30Z",
       "updates": [
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T20:13:04Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty: $275 million.\nDo not collect children’s personal information in a manner that violates the COPPA Rule.\nDo not use children’s personal information previously collected unless verifiable parental consent is obtained.\nMaintain default privacy settings that protect children’s and teens’ privacy.\nDelete certain personal information of children previously collected.\nMaintain a comprehensive privacy program that protects certain personal information.",
+      "text": "Civil penalty of $275,000,000.\nDelete covered personal information associated with Fortnite users within 60 days of the Compliance Date, subject to stated exceptions.\nObtain verifiable parental consent before collecting, using, or disclosing children's personal information, and provide required notices.\nRequire affirmative express consent through privacy settings before disclosing or enabling disclosure or conversations involving children's or teens' covered information.\nEstablish and maintain a comprehensive privacy program protecting covered information.\nObtain an initial and biennial independent third-party privacy assessment for 20 years after the Order's entry date.\nLasts 20 years for the biennial privacy assessments; annual certifications continue for 10 years after the Compliance Date.",
       "definitions": [],
       "fields": {
         "company": "Epic Games Inc.",
-        "date": "2022-12-19",
+        "date": "2023-02-07",
         "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
         "documents": [
           {
@@ -1055,19 +1056,122 @@
             "record_id": "2026-12-26-united-states-v-epic-games-inc-complaint-5fea8d",
             "kind": "complaint",
             "date": "2022-12-19"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+            "kind": "order",
+            "date": "2023-02-07",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2022-12-19",
         "authority": "COPPA Rule; FTC Act § 5 (unfairness)",
         "authority_source": "complaint",
         "forum_label": "E.D.N.C.",
-        "awaiting_final": true
+        "key_definitions": [
+          {
+            "term": "Biometric Information",
+            "family": "biometric information",
+            "page": 3,
+            "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+            "fingerprint": "26635966c3b5"
+          },
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 6,
+            "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+            "fingerprint": "8aa8ac0dd07d",
+            "changed_from": {
+              "key": "ftc-cd-cal-2-20-cv-06692",
+              "label": "MyLife.com, Inc.",
+              "date": "2021-12-15",
+              "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+              "page": 3
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-3-22-cv-00946",
+                "label": "Kurbo Inc. and WW International Inc.",
+                "date": "2022-03-04",
+                "term": "Personal Information",
+                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+                "page": 5
+              }
+            }
+          },
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 9,
+            "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+            "fingerprint": "e1c5c854da73",
+            "changed_from": {
+              "key": "ftc-nd-cal-3-22-cv-00946",
+              "label": "Kurbo Inc. and WW International Inc.",
+              "date": "2022-03-04",
+              "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+              "page": 5
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-3-22-cv-00946",
+                "label": "Kurbo Inc. and WW International Inc.",
+                "date": "2022-03-04",
+                "term": "Personal Information",
+                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+                "page": 5
+              },
+              "counts": {
+                "clauses_added": 0,
+                "clauses_removed": 2,
+                "words_changed": 2
+              }
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 11,
+            "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+            "fingerprint": "62cd531d504e",
+            "changed_from": {
+              "key": "ftc-nd-cal-3-22-cv-00946",
+              "label": "Kurbo Inc. and WW International Inc.",
+              "date": "2022-03-04",
+              "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+              "page": 5
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-3-22-cv-00946",
+                "label": "Kurbo Inc. and WW International Inc.",
+                "date": "2022-03-04",
+                "term": "Release of Personal Information",
+                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+                "page": 5
+              },
+              "counts": {
+                "clauses_added": 0,
+                "clauses_removed": 0,
+                "words_changed": 1
+              }
+            }
+          }
+        ]
       },
-      "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
+      "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
       "citation": {
-        "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
-        "page": null,
+        "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+        "page": 1,
         "paragraph": null,
         "quote": ""
       },
@@ -1917,11 +2021,11 @@
             "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
             "fingerprint": "d3f47af5b372",
             "changed_from": {
-              "key": "ftc-nd-cal-3-22-cv-00946",
-              "label": "Kurbo Inc. and WW International Inc.",
-              "date": "2022-03-04",
-              "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
-              "page": 5
+              "key": "ftc-ednc-5-22-cv-00518",
+              "label": "Epic Games Inc.",
+              "date": "2023-02-07",
+              "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+              "page": 9
             },
             "compare": {
               "relation": "variant",
@@ -1947,6 +2051,13 @@
             "page": 8,
             "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
             "fingerprint": "8fc2269f4876",
+            "changed_from": {
+              "key": "ftc-ednc-5-22-cv-00518",
+              "label": "Epic Games Inc.",
+              "date": "2023-02-07",
+              "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+              "page": 11
+            },
             "compare": {
               "relation": "same",
               "renamed": false,
@@ -3488,20 +3599,15 @@
               "page": 5
             },
             "compare": {
-              "relation": "variant",
+              "relation": "same",
               "renamed": false,
               "from": {
-                "key": "ftc-cd-cal-2-24-cv-05753",
-                "label": "NGL Labs, LLC",
-                "date": "2024-07-14",
+                "key": "ftc-ednc-5-22-cv-00518",
+                "label": "Epic Games Inc.",
+                "date": "2023-02-07",
                 "term": "Personal Information",
-                "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
-                "page": 7
-              },
-              "counts": {
-                "clauses_added": 0,
-                "clauses_removed": 2,
-                "words_changed": 2
+                "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+                "page": 9
               }
             }
           },
@@ -4605,11 +4711,11 @@
             "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
             "fingerprint": "a3a25f9a3d07",
             "changed_from": {
-              "key": "ftc-cd-cal-2-20-cv-06692",
-              "label": "MyLife.com, Inc.",
-              "date": "2021-12-15",
-              "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
-              "page": 3
+              "key": "ftc-ednc-5-22-cv-00518",
+              "label": "Epic Games Inc.",
+              "date": "2023-02-07",
+              "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+              "page": 6
             },
             "compare": {
               "relation": "different",
@@ -6342,5 +6448,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T20:12:31Z"
+  "published_at": "2026-12-26T20:12:47Z"
 }
