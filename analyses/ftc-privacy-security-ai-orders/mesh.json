@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T19:34:46Z",
+  "last_changed": "2026-12-26T19:34:59Z",
   "schema_version": 1,
   "entries": [
     {
@@ -4594,22 +4594,22 @@
             "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
             "fingerprint": "a3a25f9a3d07",
             "changed_from": {
-              "key": "ftc-nd-cal-5-19-cv-02222",
-              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
-              "date": "2019-05-02",
-              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
-              "page": 4
+              "key": "ftc-cd-cal-2-20-cv-06692",
+              "label": "MyLife.com, Inc.",
+              "date": "2021-12-15",
+              "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+              "page": 3
             },
             "compare": {
               "relation": "different",
               "renamed": false,
               "from": {
-                "key": "ftc-nd-ala-3-18-cv-01444",
-                "label": "Sunkey Publishing, Inc.",
-                "date": "2018-09-12",
+                "key": "ftc-cd-cal-2-20-cv-06692",
+                "label": "MyLife.com, Inc.",
+                "date": "2021-12-15",
                 "term": "Covered Information",
-                "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
-                "page": 4
+                "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+                "page": 3
               }
             }
           }
@@ -6254,9 +6254,82 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-cd-cal-2-20-cv-06692",
+      "kind": "ingest",
+      "label": "MyLife.com, Inc.",
+      "date": "2026-12-26T19:34:59Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment: $28,945,968 against the corporate defendant, with $16,000,000 payable and the remainder suspended subject to the order; $5,000,000 against the individual defendant.\nMaintain reasonable FCRA procedures to furnish consumer reports only for permissible purposes, verify users and uses, maximize accuracy, and provide required FCRA notices.\nBefore offering Covered Information, establish and maintain a comprehensive FCRA monitoring program with written procedures, responsible employees, training, marketing review, disclosures, user controls, and ongoing audits.\nDo not misrepresent services, payment or cancellation terms, or material facts about Covered Records, including their accuracy or accessibility.\nDo not claim consumers have or may have Covered Records unless the representation is non-misleading and based on a third-party source; do not call traffic tickets criminal or arrest records.\nDo not offer products or services with a negative option feature; do not use or benefit from pre-order customer information, except as allowed for current customers complying with Sections I through VI.\nLasts 20 years.",
+      "definitions": [],
+      "fields": {
+        "company": "MyLife.com, Inc.",
+        "date": "2021-12-15",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+        "documents": [
+          {
+            "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+            "kind": "order",
+            "date": "2021-12-15",
+            "stage": "final",
+            "status": "current"
+          }
+        ],
+        "case_status": "final",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 3,
+            "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+            "fingerprint": "cbeae88c883f",
+            "changed_from": {
+              "key": "ftc-nd-cal-5-19-cv-02222",
+              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+              "date": "2019-05-02",
+              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+              "page": 4
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-ala-3-18-cv-01444",
+                "label": "Sunkey Publishing, Inc.",
+                "date": "2018-09-12",
+                "term": "Covered Information",
+                "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+                "page": 4
+              }
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+      "citation": {
+        "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+        "page": 2,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T18:31:48Z"
+  "published_at": "2026-12-26T19:34:47Z"
 }
