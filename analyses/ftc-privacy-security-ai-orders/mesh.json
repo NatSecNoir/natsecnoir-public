@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T20:14:18Z",
+  "last_changed": "2026-12-26T20:14:23Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2838,7 +2838,8 @@
       "date": "2026-12-25T14:24:30Z",
       "updates": [
         "2026-12-26T15:44:25Z",
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T20:14:23Z"
       ],
       "source": "run",
       "nsd": null,
@@ -2846,15 +2847,15 @@
       "definitions": [],
       "fields": {
         "company": "Twitter Inc.",
-        "date": "2022-05-25",
-        "order_type": "consent",
+        "date": "2023-12-08",
+        "order_type": "litigated",
         "forum": "court",
         "topics": [
           "privacy",
           "security"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
         "documents": [
           {
@@ -2871,19 +2872,26 @@
             "record_id": "2026-12-26-united-states-v-twitter-inc-complaint-ab7048",
             "kind": "complaint",
             "date": "2022-05-25"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-twitter-inc-703c41",
+            "kind": "order",
+            "date": "2023-12-08",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2022-05-25",
         "authority": "FTC Act § 5(l) (order violation); FTC Act § 5 (deception)",
         "authority_source": "complaint",
         "forum_label": "N.D. Cal.",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
+      "record_id": "2026-12-26-united-states-v-twitter-inc-703c41",
       "citation": {
-        "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
-        "page": 1,
+        "record_id": "2026-12-26-united-states-v-twitter-inc-703c41",
+        "page": 4,
         "paragraph": null,
         "quote": ""
       },
@@ -6591,5 +6599,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T20:13:28Z"
+  "published_at": "2026-12-26T20:14:18Z"
 }
