@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T20:12:31Z",
+  "last_changed": "2026-12-26T20:12:47Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2169,11 +2169,12 @@
       "updates": [
         "2026-12-26T15:44:25Z",
         "2026-12-26T16:06:12Z",
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T20:12:47Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $6 million, suspended due to Edmodo’s inability to pay.\nDo not collect children’s personal information in violation of the COPPA Rule.\nDo not retain children’s personal information longer than reasonably necessary for the purpose collected.\nDo not collect more personal information than reasonably necessary for a child to participate in an offered activity.\nDestroy personal information improperly collected from children under age 13.",
+      "text": "Civil penalty judgment of $6 million ($6,000,000), suspended subject to the order's conditions and inability to pay; it becomes due if financial disclosures are materially false or incomplete.\nObtain Direct Notice and Verifiable Parental Consent or School Authorization before collecting, using, or disclosing children's Personal Information, subject to COPPA exceptions.\nDo not collect more children's Personal Information than reasonably necessary for an activity, retain it longer than reasonably necessary, or condition participation on excessive disclosure.\nDestroy unconsented children's Personal Information within 60 days and delete or destroy Affected Work Product within 90 days.\nMaintain a public retention schedule for children's Personal Information, with retention generally capped at one year after the school agreement ends or data generation.\nThe order permanently restrains and enjoins the specified violations and does not state an expiration period.",
       "definitions": [],
       "fields": {
         "company": "Edmodo, LLC",
@@ -2184,7 +2185,7 @@
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
         "documents": [
           {
@@ -2295,9 +2296,9 @@
         ],
         "awaiting_final": true
       },
-      "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
+      "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
       "citation": {
-        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
+        "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
         "page": 1,
         "paragraph": null,
         "quote": ""
@@ -6341,5 +6342,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T19:35:03Z"
+  "published_at": "2026-12-26T20:12:31Z"
 }
