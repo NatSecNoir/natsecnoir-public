@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+  "status": "approved",
+  "ingested_at": "2026-12-26T15:44:54Z",
+  "title": "United States v. OpenX Technologies, Inc.",
+  "issuing_body": "CD Cal",
+  "doc_type": "court order",
+  "doc_date": "2021-12-27",
+  "docket": "2:21-cv-09693",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.839266/gov.uscourts.cacd.839266.14.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "70d74b788acf9470418aa8a52a54117866016cd684eae354a4d5a6992f838d1b",
+  "approved_at": "2026-12-26T15:51:10Z",
+  "published_at": "2026-12-26T15:51:56Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T15:45:13Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "2:21-cv-09693-DMG-AGR",
+    "document": "14",
+    "filed": "2021-12-27",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 22,
+        "pageid": 75
+      },
+      "2": {
+        "page": 2,
+        "of": 22,
+        "pageid": 76
+      },
+      "3": {
+        "page": 3,
+        "of": 22,
+        "pageid": 77
+      },
+      "4": {
+        "page": 4,
+        "of": 22,
+        "pageid": 78
+      },
+      "5": {
+        "page": 5,
+        "of": 22,
+        "pageid": 79
+      },
+      "6": {
+        "page": 6,
+        "of": 22,
+        "pageid": 80
+      },
+      "7": {
+        "page": 7,
+        "of": 22,
+        "pageid": 81
+      },
+      "8": {
+        "page": 8,
+        "of": 22,
+        "pageid": 82
+      },
+      "9": {
+        "page": 9,
+        "of": 22,
+        "pageid": 83
+      },
+      "10": {
+        "page": 10,
+        "of": 22,
+        "pageid": 84
+      },
+      "11": {
+        "page": 11,
+        "of": 22,
+        "pageid": 85
+      },
+      "12": {
+        "page": 12,
+        "of": 22,
+        "pageid": 86
+      },
+      "13": {
+        "page": 13,
+        "of": 22,
+        "pageid": 87
+      },
+      "14": {
+        "page": 14,
+        "of": 22,
+        "pageid": 88
+      },
+      "15": {
+        "page": 15,
+        "of": 22,
+        "pageid": 89
+      },
+      "16": {
+        "page": 16,
+        "of": 22,
+        "pageid": 90
+      },
+      "17": {
+        "page": 17,
+        "of": 22,
+        "pageid": 91
+      },
+      "18": {
+        "page": 18,
+        "of": 22,
+        "pageid": 92
+      },
+      "19": {
+        "page": 19,
+        "of": 22,
+        "pageid": 93
+      },
+      "20": {
+        "page": 20,
+        "of": 22,
+        "pageid": 94
+      },
+      "21": {
+        "page": 21,
+        "of": 22,
+        "pageid": 95
+      },
+      "22": {
+        "page": 22,
+        "of": 22,
+        "pageid": 96
+      }
+    }
+  }
+}

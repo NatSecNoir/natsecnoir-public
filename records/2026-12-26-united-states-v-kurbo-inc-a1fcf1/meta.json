@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+  "status": "approved",
+  "ingested_at": "2026-12-26T15:50:38Z",
+  "title": "United States v. Kurbo, Inc.",
+  "issuing_body": "ND Cal",
+  "doc_type": "proposed court order",
+  "doc_date": "2022-02-16",
+  "docket": "3:22-cv-00946",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.391880/gov.uscourts.cand.391880.2.1.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "a1fcf10fbdd2e810589e5e674dff4b327d88c45e89b351093d36f444a01fe48c",
+  "approved_at": "2026-12-26T15:51:10Z",
+  "published_at": "2026-12-26T15:51:56Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T15:51:10Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "3:22-cv-00946-TSH",
+    "document": "2-1",
+    "filed": "2022-02-16",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 26
+      },
+      "2": {
+        "page": 2,
+        "of": 26
+      },
+      "3": {
+        "page": 3,
+        "of": 26
+      },
+      "4": {
+        "page": 4,
+        "of": 26
+      },
+      "5": {
+        "page": 5,
+        "of": 26
+      },
+      "6": {
+        "page": 6,
+        "of": 26
+      },
+      "7": {
+        "page": 7,
+        "of": 26
+      },
+      "8": {
+        "page": 8,
+        "of": 26
+      },
+      "9": {
+        "page": 9,
+        "of": 26
+      },
+      "10": {
+        "page": 10,
+        "of": 26
+      },
+      "11": {
+        "page": 11,
+        "of": 26
+      },
+      "12": {
+        "page": 12,
+        "of": 26
+      },
+      "13": {
+        "page": 13,
+        "of": 26
+      },
+      "14": {
+        "page": 14,
+        "of": 26
+      },
+      "15": {
+        "page": 15,
+        "of": 26
+      },
+      "16": {
+        "page": 16,
+        "of": 26
+      },
+      "17": {
+        "page": 17,
+        "of": 26
+      },
+      "18": {
+        "page": 18,
+        "of": 26
+      },
+      "19": {
+        "page": 19,
+        "of": 26
+      },
+      "20": {
+        "page": 20,
+        "of": 26
+      },
+      "21": {
+        "page": 21,
+        "of": 26
+      },
+      "22": {
+        "page": 22,
+        "of": 26
+      },
+      "23": {
+        "page": 23,
+        "of": 26
+      },
+      "24": {
+        "page": 24,
+        "of": 26
+      },
+      "25": {
+        "page": 25,
+        "of": 26
+      },
+      "26": {
+        "page": 26,
+        "of": 26
+      }
+    }
+  }
+}

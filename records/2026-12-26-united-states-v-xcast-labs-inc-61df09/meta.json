@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-26-united-states-v-xcast-labs-inc-61df09",
+  "status": "approved",
+  "ingested_at": "2026-12-26T15:50:24Z",
+  "title": "United States v. XCast Labs, Inc.",
+  "issuing_body": "CD Cal",
+  "doc_type": "court order",
+  "doc_date": "2024-09-19",
+  "docket": "2:23-cv-03646",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.884402/gov.uscourts.cacd.884402.39.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "61df09f8e4b646e9b93f927e47abaa911d3d8a53e088f2e54043f1cb78a5672a",
+  "approved_at": "2026-12-26T15:51:10Z",
+  "published_at": "2026-12-26T15:51:56Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T15:50:28Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "2:23-cv-03646-ODW-JC",
+    "document": "39",
+    "filed": "2024-09-19",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 1
+      }
+    }
+  }
+}

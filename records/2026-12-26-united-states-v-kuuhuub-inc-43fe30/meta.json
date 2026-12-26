@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+  "status": "approved",
+  "ingested_at": "2026-12-26T15:47:16Z",
+  "title": "United States v. KUUHUUB INC.",
+  "issuing_body": "D DC",
+  "doc_type": "court order",
+  "doc_date": "2021-07-21",
+  "docket": "1:21-cv-01758",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.232950/gov.uscourts.dcd.232950.4.0_1.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "43fe30007f71c79cd30747f93445f1dd353a85bd0433b429167a11bd07164328",
+  "approved_at": "2026-12-26T15:51:10Z",
+  "published_at": "2026-12-26T15:51:56Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T15:49:11Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:21-cv-01758-RDM",
+    "document": "4",
+    "filed": "2021-07-21",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 36
+      },
+      "2": {
+        "page": 2,
+        "of": 36
+      },
+      "3": {
+        "page": 3,
+        "of": 36
+      },
+      "4": {
+        "page": 4,
+        "of": 36
+      },
+      "5": {
+        "page": 5,
+        "of": 36
+      },
+      "6": {
+        "page": 6,
+        "of": 36
+      },
+      "7": {
+        "page": 7,
+        "of": 36
+      },
+      "8": {
+        "page": 8,
+        "of": 36
+      },
+      "9": {
+        "page": 9,
+        "of": 36
+      },
+      "10": {
+        "page": 10,
+        "of": 36
+      },
+      "11": {
+        "page": 11,
+        "of": 36
+      },
+      "12": {
+        "page": 12,
+        "of": 36
+      },
+      "13": {
+        "page": 13,
+        "of": 36
+      },
+      "14": {
+        "page": 14,
+        "of": 36
+      },
+      "15": {
+        "page": 15,
+        "of": 36
+      },
+      "16": {
+        "page": 16,
+        "of": 36
+      },
+      "17": {
+        "page": 17,
+        "of": 36
+      },
+      "18": {
+        "page": 18,
+        "of": 36
+      },
+      "19": {
+        "page": 19,
+        "of": 36
+      },
+      "20": {
+        "page": 20,
+        "of": 36
+      },
+      "21": {
+        "page": 21,
+        "of": 36
+      },
+      "22": {
+        "page": 22,
+        "of": 36
+      },
+      "23": {
+        "page": 23,
+        "of": 36
+      },
+      "24": {
+        "page": 24,
+        "of": 36
+      },
+      "25": {
+        "page": 25,
+        "of": 36
+      },
+      "26": {
+        "page": 26,
+        "of": 36
+      },
+      "27": {
+        "page": 27,
+        "of": 36
+      },
+      "28": {
+        "page": 28,
+        "of": 36
+      },
+      "29": {
+        "page": 29,
+        "of": 36
+      },
+      "30": {
+        "page": 30,
+        "of": 36
+      },
+      "31": {
+        "page": 31,
+        "of": 36
+      },
+      "32": {
+        "page": 32,
+        "of": 36
+      },
+      "33": {
+        "page": 33,
+        "of": 36
+      },
+      "34": {
+        "page": 34,
+        "of": 36
+      },
+      "35": {
+        "page": 35,
+        "of": 36
+      },
+      "36": {
+        "page": 36,
+        "of": 36
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-26-united-states-v-disney-worldwide-services-inc-1bcd37",
+  "status": "approved",
+  "ingested_at": "2026-12-26T15:45:35Z",
+  "title": "United States v. Disney Worldwide Services, Inc.",
+  "issuing_body": "CD Cal",
+  "doc_type": "court order",
+  "doc_date": "2025-12-23",
+  "docket": "2:25-cv-08223",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.985210/gov.uscourts.cacd.985210.25.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "1bcd371f2b06f50656a68220db9112fb758af9bdff9f93eb048047f6fb205e39",
+  "approved_at": "2026-12-26T15:51:10Z",
+  "published_at": "2026-12-26T15:51:56Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T15:46:30Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "2:25-cv-08223-GW-RAO",
+    "document": "25",
+    "filed": "2025-12-23",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 24,
+        "pageid": 148
+      },
+      "2": {
+        "page": 2,
+        "of": 24,
+        "pageid": 149
+      },
+      "3": {
+        "page": 3,
+        "of": 24,
+        "pageid": 150
+      },
+      "4": {
+        "page": 4,
+        "of": 24,
+        "pageid": 151
+      },
+      "5": {
+        "page": 5,
+        "of": 24,
+        "pageid": 152
+      },
+      "6": {
+        "page": 6,
+        "of": 24,
+        "pageid": 153
+      },
+      "7": {
+        "page": 7,
+        "of": 24,
+        "pageid": 154
+      },
+      "8": {
+        "page": 8,
+        "of": 24,
+        "pageid": 155
+      },
+      "9": {
+        "page": 9,
+        "of": 24,
+        "pageid": 156
+      },
+      "10": {
+        "page": 10,
+        "of": 24,
+        "pageid": 157
+      },
+      "11": {
+        "page": 11,
+        "of": 24,
+        "pageid": 158
+      },
+      "12": {
+        "page": 12,
+        "of": 24,
+        "pageid": 159
+      },
+      "13": {
+        "page": 13,
+        "of": 24,
+        "pageid": 160
+      },
+      "14": {
+        "page": 14,
+        "of": 24,
+        "pageid": 161
+      },
+      "15": {
+        "page": 15,
+        "of": 24,
+        "pageid": 162
+      },
+      "16": {
+        "page": 16,
+        "of": 24,
+        "pageid": 163
+      },
+      "17": {
+        "page": 17,
+        "of": 24,
+        "pageid": 164
+      },
+      "18": {
+        "page": 18,
+        "of": 24,
+        "pageid": 165
+      },
+      "19": {
+        "page": 19,
+        "of": 24,
+        "pageid": 166
+      },
+      "20": {
+        "page": 20,
+        "of": 24,
+        "pageid": 167
+      },
+      "21": {
+        "page": 21,
+        "of": 24,
+        "pageid": 168
+      },
+      "22": {
+        "page": 22,
+        "of": 24,
+        "pageid": 169
+      },
+      "23": {
+        "page": 23,
+        "of": 24,
+        "pageid": 170
+      },
+      "24": {
+        "page": 24,
+        "of": 24,
+        "pageid": 171
+      }
+    }
+  }
+}

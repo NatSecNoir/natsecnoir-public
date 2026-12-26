@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
+  "status": "approved",
+  "ingested_at": "2026-12-26T15:46:32Z",
+  "title": "United States v. Epic Games, Inc.",
+  "issuing_body": "ED NC",
+  "doc_type": "court order",
+  "doc_date": "2023-02-07",
+  "docket": "5:22-cv-00518",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nced.198190/gov.uscourts.nced.198190.15.0_3.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "e52df6f460de95fa5c4cecc280d464b84ed96c05ee85f5cb50f603aa865f09f4",
+  "approved_at": "2026-12-26T15:51:10Z",
+  "published_at": "2026-12-26T15:51:56Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T15:47:11Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "5:22-cv-00518-BO-RN",
+    "document": "15",
+    "filed": "2023-02-07",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 45
+      },
+      "2": {
+        "page": 2,
+        "of": 45
+      },
+      "3": {
+        "page": 3,
+        "of": 45
+      },
+      "4": {
+        "page": 4,
+        "of": 45
+      },
+      "5": {
+        "page": 5,
+        "of": 45
+      },
+      "6": {
+        "page": 6,
+        "of": 45
+      },
+      "7": {
+        "page": 7,
+        "of": 45
+      },
+      "8": {
+        "page": 8,
+        "of": 45
+      },
+      "9": {
+        "page": 9,
+        "of": 45
+      },
+      "10": {
+        "page": 10,
+        "of": 45
+      },
+      "11": {
+        "page": 11,
+        "of": 45
+      },
+      "12": {
+        "page": 12,
+        "of": 45
+      },
+      "13": {
+        "page": 13,
+        "of": 45
+      },
+      "14": {
+        "page": 14,
+        "of": 45
+      },
+      "15": {
+        "page": 15,
+        "of": 45
+      },
+      "16": {
+        "page": 16,
+        "of": 45
+      },
+      "17": {
+        "page": 17,
+        "of": 45
+      },
+      "18": {
+        "page": 18,
+        "of": 45
+      },
+      "19": {
+        "page": 19,
+        "of": 45
+      },
+      "20": {
+        "page": 20,
+        "of": 45
+      },
+      "21": {
+        "page": 21,
+        "of": 45
+      },
+      "22": {
+        "page": 22,
+        "of": 45
+      },
+      "23": {
+        "page": 23,
+        "of": 45
+      },
+      "24": {
+        "page": 24,
+        "of": 45
+      },
+      "25": {
+        "page": 25,
+        "of": 45
+      },
+      "26": {
+        "page": 26,
+        "of": 45
+      },
+      "27": {
+        "page": 27,
+        "of": 45
+      },
+      "28": {
+        "page": 28,
+        "of": 45
+      },
+      "29": {
+        "page": 29,
+        "of": 45
+      },
+      "30": {
+        "page": 30,
+        "of": 45
+      },
+      "31": {
+        "page": 31,
+        "of": 45
+      },
+      "32": {
+        "page": 32,
+        "of": 45
+      },
+      "33": {
+        "page": 33,
+        "of": 45
+      },
+      "34": {
+        "page": 34,
+        "of": 45
+      },
+      "35": {
+        "page": 35,
+        "of": 45
+      },
+      "36": {
+        "page": 36,
+        "of": 45
+      },
+      "37": {
+        "page": 37,
+        "of": 45
+      },
+      "38": {
+        "page": 38,
+        "of": 45
+      },
+      "39": {
+        "page": 39,
+        "of": 45
+      },
+      "40": {
+        "page": 40,
+        "of": 45
+      },
+      "41": {
+        "page": 41,
+        "of": 45
+      },
+      "42": {
+        "page": 42,
+        "of": 45
+      },
+      "43": {
+        "page": 43,
+        "of": 45
+      },
+      "44": {
+        "page": 44,
+        "of": 45
+      },
+      "45": {
+        "page": 45,
+        "of": 45
+      }
+    }
+  }
+}
