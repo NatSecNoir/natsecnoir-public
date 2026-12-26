@@ -317,7 +317,10 @@ function ftcBadges(f) {
   const status = f.case_status === "withdrawn" ? "withdrawn"
     : (f.documents || []).some((d) => d.kind === "order" && d.stage === "final" && (d.status || "current") === "current")
       ? "final" : (f.documents || []).length ? "proposed" : "";
-  if (status === "proposed") {
+  if (status === "proposed" && f.awaiting_final) {
+    // Still proposed 180 days on (set by the mirror; editor 2026-12-25): clears when the final order is on the row.
+    out.push({ cls: "awaiting", label: "Final order awaiting upload", note: f.proposed_date ? `proposed ${f.proposed_date}` : "" });
+  } else if (status === "proposed") {
     const bits = [f.proposed_date, f.comment_by ? `comments by ${f.comment_by}` : ""].filter(Boolean);
     out.push({ cls: "proposed", label: "Proposed", note: bits.join(" · ") });
   }

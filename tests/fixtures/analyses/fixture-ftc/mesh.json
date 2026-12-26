@@ -179,6 +179,35 @@
      }
     ]
    }
+  },
+  {
+   "key": "ftc-await",
+   "label": "Waiting Co.",
+   "text": "Delete data it no longer needs.",
+   "fields": {
+    "company": "Waiting Co.",
+    "date": "2022-03-01",
+    "order_type": "consent",
+    "forum": "administrative",
+    "topics": [
+     "privacy"
+    ],
+    "requires_source": "FTC analysis",
+    "record_id": "2024-02-27-fix-ftc-analysis-ft0003",
+    "documents": [
+     {
+      "record_id": "2024-02-27-fix-ftc-analysis-ft0003",
+      "kind": "analysis",
+      "date": "2022-03-01",
+      "stage": "proposed",
+      "status": "current"
+     }
+    ],
+    "forum_label": "FTC",
+    "proposed_date": "2022-03-01",
+    "comment_by": "2022-03-31",
+    "awaiting_final": true
+   }
   }
  ]
 }
