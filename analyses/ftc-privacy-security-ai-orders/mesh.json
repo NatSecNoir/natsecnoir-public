@@ -11,18 +11,21 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T14:59:08Z",
+  "last_changed": "2026-12-26T16:06:12Z",
   "schema_version": 1,
   "entries": [
     {
-      "key": "ftc-doj-21e50190",
+      "key": "ftc-nd-cal-3-24-cv-06153",
       "kind": "ingest",
       "label": "Verkada Inc.",
       "date": "2026-12-25T14:24:22Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $2.95 million.\nComply with the CAN-SPAM Act, including honoring requests to opt out of commercial emails.\nDo not misrepresent data security practices.\nEstablish a comprehensive information security program.\nUndergo regular third-party assessments of data security practices.",
+      "text": "Civil penalty: $2,950,000.\nPermanently bans misrepresentations about the privacy, security, confidentiality, or integrity of personal or customer information, compliance programs, HIPAA, and reviewer or endorser status.\nEstablish and maintain a comprehensive information security program protecting personal and customer information, with documented risk assessments, safeguards, access controls, phishing-resistant multi-factor authentication, encryption, monitoring, patching, and testing.\nObtain an initial and biennial independent third-party assessment of the information security program and submit or retain assessments as required.\nSubmit annual senior-management certifications concerning compliance and disclose covered incidents to the Commission within 10 days of notifying a government entity.\nComply with commercial-email requirements, including a physical postal address, opt-out notice, and honoring opt-out requests within 10 business days.\nLasts 20 years.",
       "definitions": [],
       "fields": {
         "company": "Verkada Inc.",
@@ -34,29 +37,71 @@
           "security"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-2-95m-penalty-and-permanent-injunction-resolves-058330",
         "documents": [
+          {
+            "record_id": "2026-12-26-united-states-v-verkada-inc-complaint-33e951",
+            "kind": "complaint",
+            "date": "2024-08-30"
+          },
           {
             "record_id": "2026-12-25-2-95m-penalty-and-permanent-injunction-resolves-058330",
             "kind": "announcement",
             "date": "2024-09-04"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-verkada-inc-4a2498",
+            "kind": "order",
+            "date": "2024-09-04",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2024-09-04",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
+        "authority": "CAN-SPAM; FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-26-united-states-v-verkada-inc-4a2498",
+            "fingerprint": "75f59047ec7c",
+            "changed_from": {
+              "key": "ftc-cd-cal-2-24-cv-05753",
+              "label": "NGL Labs, LLC",
+              "date": "2024-07-14",
+              "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
+              "page": 7
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-ala-3-18-cv-01444",
+                "label": "Sunkey Publishing, Inc.",
+                "date": "2018-09-12",
+                "term": "Covered Information",
+                "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+                "page": 4
+              }
+            }
+          }
+        ]
       },
-      "record_id": "2026-12-25-2-95m-penalty-and-permanent-injunction-resolves-058330",
+      "record_id": "2026-12-26-united-states-v-verkada-inc-4a2498",
       "citation": {
-        "record_id": "2026-12-25-2-95m-penalty-and-permanent-injunction-resolves-058330",
+        "record_id": "2026-12-26-united-states-v-verkada-inc-4a2498",
         "page": 1,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-21e50190"
+      ]
     },
     {
       "key": "ftc-2223156",
@@ -105,11 +150,13 @@
       }
     },
     {
-      "key": "ftc-doj-2cca62c0",
+      "key": "ftc-cd-cal-2-21-cv-09693",
       "kind": "ingest",
       "label": "OpenX Technologies Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty: $2 million.\nDelete data OpenX collected in the past.\nMaintain a comprehensive program to protect the privacy of data collected from consumers and their devices.\nObtain express affirmative consent before collecting location information.\nDo not commit future violations of the COPPA Rule.\nDo not make related misrepresentations.",
@@ -127,6 +174,11 @@
         "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
         "documents": [
           {
+            "record_id": "2026-12-26-united-states-v-openx-technologies-inc-complaint-2df93d",
+            "kind": "complaint",
+            "date": "2021-12-15"
+          },
+          {
             "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
             "kind": "announcement",
             "date": "2021-12-28"
@@ -134,9 +186,9 @@
         ],
         "case_status": "proposed",
         "proposed_date": "2021-12-28",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
+        "authority": "COPPA Rule; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
         "awaiting_final": true
       },
       "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
@@ -145,14 +197,20 @@
         "page": 1,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-2cca62c0"
+      ]
     },
     {
-      "key": "ftc-doj-0e4bce51",
+      "key": "ftc-ddc-1-26-cv-02305",
       "kind": "ingest",
       "label": "Amazon.com Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty of $2.25 million.\nProvide records of transactions alleged to have resulted from identity theft to victims who request them, free of charge within 30 days, subject to verifying the victim’s identity and identity-theft claim.\nPost a website notice explaining how identity-theft victims can request those records.",
@@ -172,6 +230,18 @@
         "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
         "documents": [
           {
+            "record_id": "2026-12-26-united-states-v-amazon-com-inc-c4972e",
+            "kind": "order",
+            "date": "2026-06-29",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-amazon-com-inc-complaint-f298b1",
+            "kind": "complaint",
+            "date": "2026-06-29"
+          },
+          {
             "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
             "kind": "announcement",
             "date": "2026-08-14"
@@ -179,9 +249,9 @@
         ],
         "case_status": "proposed",
         "proposed_date": "2026-08-14",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": ""
+        "authority": "FCRA",
+        "authority_source": "complaint",
+        "forum_label": "D.D.C."
       },
       "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
       "citation": {
@@ -189,7 +259,10 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-0e4bce51"
+      ]
     },
     {
       "key": "ftc-doj-26df8a5a",
@@ -469,11 +542,13 @@
       }
     },
     {
-      "key": "ftc-doj-6a484d05",
+      "key": "ftc-cd-ill-3-09-cv-03073",
       "kind": "ingest",
       "label": "DISH Network LLC",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalties of $126 million to the United States.\nStrictly prohibits future telemarketing violations.\nSignificantly restricts DISH’s future telemarketing activities.\nRequires DISH to prepare and abide by a telemarketing plan.\nRequires compliance materials to be submitted twice annually until 2027.\nRequires compliance reports requested by the department or the FTC.",
@@ -493,6 +568,11 @@
         "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
         "documents": [
           {
+            "record_id": "2026-12-26-united-states-v-dish-network-llc-complaint-a78da3",
+            "kind": "complaint",
+            "date": "2009-03-25"
+          },
+          {
             "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
             "kind": "announcement",
             "date": "2020-12-07"
@@ -502,7 +582,7 @@
         "proposed_date": "2020-12-07",
         "authority": "",
         "authority_source": "",
-        "forum_label": "",
+        "forum_label": "C.D. Ill.",
         "awaiting_final": true
       },
       "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
@@ -511,50 +591,71 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-6a484d05"
+      ]
     },
     {
-      "key": "ftc-doj-a22c6a73",
+      "key": "ftc-cd-cal-2-25-cv-08223",
       "kind": "ingest",
       "label": "Disney Worldwide Services Inc. and Disney Entertainment Operations LLC",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $10 million.\nDo not operate on YouTube in a manner that violates COPPA.\nCreate a program ensuring proper COPPA compliance on YouTube.",
+      "text": "Civil penalty of ten million dollars ($10,000,000).\nProvide direct notice to parents before collecting children's personal information, unless a COPPA exception applies.\nPost a prominent link to an online notice of information practices where children's personal information is collected, unless a COPPA exception applies.\nObtain verifiable parental consent before collecting, using, or disclosing children's personal information, unless a COPPA exception applies.\nDo not violate the COPPA Rule.\nWithin 180 days, establish and implement an audience designation program for YouTube videos, and maintain it for 10 years, including documentation, responsible employees, training, and annual effectiveness assessments.",
       "definitions": [],
       "fields": {
         "company": "Disney Worldwide Services Inc. and Disney Entertainment Operations LLC",
-        "date": "2025-12-30",
+        "date": "2025-12-23",
         "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-disney-agrees-to-10m-civil-penalty-and-injunctio-71dc74",
         "documents": [
+          {
+            "record_id": "2026-12-26-united-states-v-disney-worldwide-services-inc-co-ca82ce",
+            "kind": "complaint",
+            "date": "2025-09-02"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-disney-worldwide-services-inc-1bcd37",
+            "kind": "order",
+            "date": "2025-12-23",
+            "stage": "final",
+            "status": "current"
+          },
           {
             "record_id": "2026-12-25-disney-agrees-to-10m-civil-penalty-and-injunctio-71dc74",
             "kind": "announcement",
             "date": "2025-12-30"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2025-12-30",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
+        "authority": "COPPA Rule",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-disney-agrees-to-10m-civil-penalty-and-injunctio-71dc74",
+      "record_id": "2026-12-26-united-states-v-disney-worldwide-services-inc-1bcd37",
       "citation": {
-        "record_id": "2026-12-25-disney-agrees-to-10m-civil-penalty-and-injunctio-71dc74",
-        "page": null,
+        "record_id": "2026-12-26-united-states-v-disney-worldwide-services-inc-1bcd37",
+        "page": 1,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-a22c6a73"
+      ]
     },
     {
       "key": "ftc-doj-43108734",
@@ -912,11 +1013,13 @@
       }
     },
     {
-      "key": "ftc-doj-541ced38",
+      "key": "ftc-ednc-5-22-cv-00518",
       "kind": "ingest",
       "label": "Epic Games Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty: $275 million.\nDo not collect children’s personal information in a manner that violates the COPPA Rule.\nDo not use children’s personal information previously collected unless verifiable parental consent is obtained.\nMaintain default privacy settings that protect children’s and teens’ privacy.\nDelete certain personal information of children previously collected.\nMaintain a comprehensive privacy program that protects certain personal information.",
@@ -937,13 +1040,18 @@
             "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
             "kind": "announcement",
             "date": "2022-12-19"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-epic-games-inc-complaint-5fea8d",
+            "kind": "complaint",
+            "date": "2022-12-19"
           }
         ],
         "case_status": "proposed",
         "proposed_date": "2022-12-19",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
+        "authority": "COPPA Rule; FTC Act § 5 (unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "E.D.N.C.",
         "awaiting_final": true
       },
       "record_id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
@@ -952,7 +1060,10 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-541ced38"
+      ]
     },
     {
       "key": "ftc-1923172",
@@ -1085,51 +1196,6 @@
       "citation": {
         "record_id": "2026-12-25-flo-health-inc-analysis-of-proposed-consent-orde-1fdbaf",
         "page": 31,
-        "paragraph": null,
-        "quote": ""
-      }
-    },
-    {
-      "key": "ftc-doj-0ef45d29",
-      "kind": "ingest",
-      "label": "Sunkey Publishing Inc.",
-      "date": "2026-12-25T14:24:30Z",
-      "updates": [],
-      "source": "run",
-      "nsd": null,
-      "text": "Civil penalty judgments of $11.1 million against Sunkey; the judgments are otherwise suspended due to inability to pay.\nTurn over websites used to deceive consumers, including army.com and armyenlist.com.\nDo not misrepresent military affiliation, military endorsement of particular schools, or how consumer information is shared.\nDisclose that sites are not official U.S. military recruiting websites and obtain consumers’ acknowledgement.\nGet permission to disclose consumer information collected for lead generation for any purpose.\nNotify companies that bought consumer data of the FTC’s allegations and instruct them to stop using the information.",
-      "definitions": [],
-      "fields": {
-        "company": "Sunkey Publishing Inc.",
-        "date": "2018-09-06",
-        "order_type": "consent",
-        "forum": "court",
-        "topics": [
-          "privacy"
-        ],
-        "authorities": [
-          "tsr"
-        ],
-        "requires_source": "DOJ announcement",
-        "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
-        "documents": [
-          {
-            "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
-            "kind": "announcement",
-            "date": "2018-09-06"
-          }
-        ],
-        "case_status": "proposed",
-        "proposed_date": "2018-09-06",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
-      },
-      "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
-      "citation": {
-        "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
-        "page": 1,
         "paragraph": null,
         "quote": ""
       }
@@ -1507,89 +1573,72 @@
       }
     },
     {
-      "key": "ftc-doj-632659d9",
+      "key": "ftc-cd-cal-2-24-cv-06535",
       "kind": "ingest",
       "label": "TikTok and ByteDance",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T15:44:25Z",
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "No money stated as an order requirement; the text says the settlement includes $300 million paid immediately and an additional $100 million upon entry of an order vacating a prior consent decree.\nImplement stronger safeguards for younger users.\nImprove age-related controls.\nEnhance parental oversight.",
+      "text": "No money\nECF No. 84, a motion to vacate a stipulated order, is stricken.\nNo substantive privacy, data-security, or AI requirements are stated in this document.",
       "definitions": [],
       "fields": {
         "company": "TikTok and ByteDance",
         "date": "2026-08-21",
-        "order_type": "consent",
+        "order_type": "vacated",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
-        "documents": [
-          {
-            "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
-            "kind": "announcement",
-            "date": "2026-08-21"
-          }
-        ],
-        "case_status": "proposed",
-        "proposed_date": "2026-08-21",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": ""
-      },
-      "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
-      "citation": {
-        "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
-        "page": null,
-        "paragraph": null,
-        "quote": ""
-      }
-    },
-    {
-      "key": "ftc-doj-6669e871",
-      "kind": "ingest",
-      "label": "TikTok Inc., ByteDance Ltd., and their affiliates",
-      "date": "2026-12-25T14:24:30Z",
-      "updates": [],
-      "source": "run",
-      "nsd": null,
-      "text": "No money stated; the complaint seeks civil penalties and injunctive relief.\nNo FTC or court order requirements are described in the document; it describes a newly filed civil lawsuit and allegations.\nNo duration stated.",
-      "definitions": [],
-      "fields": {
-        "company": "TikTok Inc., ByteDance Ltd., and their affiliates",
-        "date": "2024-08-02",
-        "order_type": "litigated",
-        "forum": "court",
-        "topics": [
-          "privacy"
-        ],
-        "authorities": [],
-        "requires_source": "DOJ announcement",
-        "record_id": "2026-12-25-justice-department-sues-tiktok-and-parent-compan-c6e557",
         "documents": [
           {
             "record_id": "2026-12-25-justice-department-sues-tiktok-and-parent-compan-c6e557",
             "kind": "announcement",
             "date": "2024-08-02"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-bytedance-ltd-complaint-ada6cb",
+            "kind": "complaint",
+            "date": "2024-08-02"
+          },
+          {
+            "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
+            "kind": "announcement",
+            "date": "2026-08-21"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-bytedance-ltd-82767c",
+            "kind": "order",
+            "date": "2026-08-21",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
-        "proposed_date": "2024-08-02",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
+        "case_status": "final",
+        "proposed_date": "2026-08-21",
+        "authority": "COPPA Rule",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-justice-department-sues-tiktok-and-parent-compan-c6e557",
+      "record_id": "2026-12-26-united-states-v-bytedance-ltd-82767c",
       "citation": {
-        "record_id": "2026-12-25-justice-department-sues-tiktok-and-parent-compan-c6e557",
+        "record_id": "2026-12-26-united-states-v-bytedance-ltd-82767c",
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-632659d9",
+        "ftc-doj-6669e871"
+      ]
     },
     {
       "key": "ftc-doj-dd7cbcdf",
@@ -1637,14 +1686,17 @@
       }
     },
     {
-      "key": "ftc-doj-8e453159",
+      "key": "ftc-ddc-1-21-cv-01758",
       "kind": "ingest",
       "label": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $3 million, with $100,000 due within a specified timeframe and the remainder suspended pending compliance and ability-to-pay considerations.\nDo not engage in the challenged practices going forward.\nNotify customers about the alleged violations.\nDelete children’s personal information currently in their possession.\nSeek deletion of children’s information held by third-party ad networks.\nAllow refunds requested by current subscribers who were underage at sign-up.",
+      "text": "Civil penalty: Three Million Dollars ($3,000,000), with $100,000 due within 7 days and the remainder suspended subject to timely payment and truthful financial representations; net proceeds from a qualifying sale or divestiture are also due.\nPermanently stop violating COPPA, including failures to provide direct parental notice, post children's privacy notices, obtain verifiable parental consent, honor parental deletion requests, or retain children's information longer than reasonably necessary.\nWithin 60 days, delete personal information associated with Covered App Users and instruct third parties that received it to delete it, subject to the stated exceptions.\nWithin 30 days, provide Recolor users an in-app alert and news-feed notice, each remaining for 180 days or until acknowledged as specified.\nProvide qualifying refunds to underage subscribers who request them within 9 months and issue or arrange the refund within 14 days.\nThe order has no stated expiration period; the permanent injunctions are permanent.",
       "definitions": [],
       "fields": {
         "company": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
@@ -1655,29 +1707,102 @@
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-kuuhuub-inc-kuu-huub-oy-and-recolor-oy-to-pay-ci-9cecf2",
         "documents": [
+          {
+            "record_id": "2026-12-26-united-states-v-kuuhuub-inc-complaint-7556e1",
+            "kind": "complaint",
+            "date": "2021-06-30"
+          },
           {
             "record_id": "2026-12-25-kuuhuub-inc-kuu-huub-oy-and-recolor-oy-to-pay-ci-9cecf2",
             "kind": "announcement",
             "date": "2021-07-21"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+            "kind": "order",
+            "date": "2021-07-21",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2021-07-21",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
+        "authority": "COPPA Rule",
+        "authority_source": "complaint",
+        "forum_label": "D.D.C.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+            "fingerprint": "dc04ec3fc481",
+            "changed_from": {
+              "key": "ftc-ddc-1-19-cv-02642",
+              "label": "Google LLC and YouTube, LLC",
+              "date": "2019-09-10",
+              "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+              "page": 7
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-ddc-1-19-cv-02642",
+                "label": "Google LLC and YouTube, LLC",
+                "date": "2019-09-10",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+                "page": 7
+              },
+              "counts": {
+                "clauses_added": 0,
+                "clauses_removed": 0,
+                "words_changed": 6
+              }
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+            "fingerprint": "8fc2269f4876",
+            "changed_from": {
+              "key": "ftc-ddc-1-19-cv-02642",
+              "label": "Google LLC and YouTube, LLC",
+              "date": "2019-09-10",
+              "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+              "page": 8
+            },
+            "compare": {
+              "relation": "same",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-5-19-cv-02222",
+                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+                "date": "2019-05-02",
+                "term": "Release Of Personal Information",
+                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+                "page": 7
+              }
+            }
+          }
+        ]
       },
-      "record_id": "2026-12-25-kuuhuub-inc-kuu-huub-oy-and-recolor-oy-to-pay-ci-9cecf2",
+      "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
       "citation": {
-        "record_id": "2026-12-25-kuuhuub-inc-kuu-huub-oy-and-recolor-oy-to-pay-ci-9cecf2",
+        "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
         "page": 1,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-8e453159"
+      ]
     },
     {
       "key": "ftc-1923022",
@@ -1727,47 +1852,116 @@
       }
     },
     {
-      "key": "ftc-doj-498ff289",
+      "key": "ftc-wd-wash-2-23-cv-00836",
       "kind": "ingest",
       "label": "Microsoft Corp.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty: $20 million.\nClearly communicate with parents about their child’s data.\nLimit what information Microsoft can collect and retain about children.\nNo duration stated in the document.",
+      "text": "Civil penalty of twenty million dollars ($20,000,000), payable to the United States within seven days of entry.\nProvide required direct and online notices, and obtain verifiable parental consent before collecting, using, or disclosing children's personal information.\nDelete children's personal information when it is no longer reasonably necessary; delete consent-related information within two weeks unless consent is provided.\nFor previously collected child-account data, seek consent, stop collecting/using/disclosing without consent, and delete the data if consent is not obtained.\nNotify video game publishers when disclosing data from a child account and identify the user as under 13.\nDocument the purpose, controls, retention limits, safeguards, and authorized access for each personal-information data field; obtain the user's age during registration and provide child-account setup notice.",
       "definitions": [],
       "fields": {
         "company": "Microsoft Corp.",
-        "date": "2023-06-12",
+        "date": "2023-06-09",
         "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-microsoft-agrees-to-pay-20-million-civil-penalty-ab4264",
         "documents": [
+          {
+            "record_id": "2026-12-26-united-states-v-microsoft-corporation-complaint-805dc0",
+            "kind": "complaint",
+            "date": "2023-06-05"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
+            "kind": "order",
+            "date": "2023-06-09",
+            "stage": "final",
+            "status": "current"
+          },
           {
             "record_id": "2026-12-25-microsoft-agrees-to-pay-20-million-civil-penalty-ab4264",
             "kind": "announcement",
             "date": "2023-06-12"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2023-06-12",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
+        "authority": "COPPA Rule",
+        "authority_source": "complaint",
+        "forum_label": "W.D. Wash.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
+            "fingerprint": "d3f47af5b372",
+            "changed_from": {
+              "key": "ftc-nd-cal-3-22-cv-00946",
+              "label": "Kurbo Inc. and WW International Inc.",
+              "date": "2022-03-04",
+              "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+              "page": 5
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-3-22-cv-00946",
+                "label": "Kurbo Inc. and WW International Inc.",
+                "date": "2022-03-04",
+                "term": "Personal Information",
+                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+                "page": 5
+              },
+              "counts": {
+                "clauses_added": 1,
+                "clauses_removed": 0,
+                "words_changed": 0
+              }
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 8,
+            "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
+            "fingerprint": "8fc2269f4876",
+            "compare": {
+              "relation": "same",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-3-22-cv-00946",
+                "label": "Kurbo Inc. and WW International Inc.",
+                "date": "2022-03-04",
+                "term": "Release of Personal Information",
+                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+                "page": 5
+              }
+            }
+          }
+        ]
       },
-      "record_id": "2026-12-25-microsoft-agrees-to-pay-20-million-civil-penalty-ab4264",
+      "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
       "citation": {
-        "record_id": "2026-12-25-microsoft-agrees-to-pay-20-million-civil-penalty-ab4264",
-        "page": null,
+        "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
+        "page": 1,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-498ff289"
+      ]
     },
     {
       "key": "ftc-doj-64ea7b9c",
@@ -1958,11 +2152,15 @@
       }
     },
     {
-      "key": "ftc-doj-0775e7fe",
+      "key": "ftc-nd-cal-3-23-cv-02495",
       "kind": "ingest",
       "label": "Edmodo, LLC",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T15:44:25Z",
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty of $6 million, suspended due to Edmodo’s inability to pay.\nDo not collect children’s personal information in violation of the COPPA Rule.\nDo not retain children’s personal information longer than reasonably necessary for the purpose collected.\nDo not collect more personal information than reasonably necessary for a child to participate in an offered activity.\nDestroy personal information improperly collected from children under age 13.",
@@ -1980,48 +2178,22 @@
         "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
         "documents": [
           {
+            "record_id": "2026-12-26-united-states-v-edmodo-llc-complaint-929b48",
+            "kind": "complaint",
+            "date": "2023-05-22"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
+            "kind": "order",
+            "date": "2023-06-27",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
             "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
             "kind": "announcement",
             "date": "2023-06-28"
-          }
-        ],
-        "case_status": "proposed",
-        "proposed_date": "2023-06-28",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
-      },
-      "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
-      "citation": {
-        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
-        "page": 1,
-        "paragraph": null,
-        "quote": ""
-      }
-    },
-    {
-      "key": "ftc-doj-ff24c2e1",
-      "kind": "ingest",
-      "label": "Edmodo, LLC",
-      "date": "2026-12-25T14:24:30Z",
-      "updates": [],
-      "source": "run",
-      "nsd": null,
-      "text": "Civil penalty of $6 million, suspended due to Edmodo’s inability to pay.\nDo not collect children’s personal information in violation of the COPPA Rule.\nDo not retain children’s personal information longer than reasonably necessary for the purpose collected.\nDo not collect more personal information than reasonably necessary for a child to participate in an activity offered on the service.\nDestroy personal information improperly collected from children under age 13.",
-      "definitions": [],
-      "fields": {
-        "company": "Edmodo, LLC",
-        "date": "2023-06-28",
-        "order_type": "consent",
-        "forum": "court",
-        "topics": [
-          "privacy"
-        ],
-        "authorities": [],
-        "requires_source": "DOJ announcement",
-        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-e1cc8f",
-        "documents": [
+          },
           {
             "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-e1cc8f",
             "kind": "announcement",
@@ -2030,18 +2202,100 @@
         ],
         "case_status": "proposed",
         "proposed_date": "2023-06-28",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
+        "authority": "COPPA Rule; FTC Act § 5 (unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Affected Work Product",
+            "family": "affected work product",
+            "page": 3,
+            "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
+            "fingerprint": "b880949d816c",
+            "changed_from": {
+              "key": "ftc-nd-cal-3-22-cv-00946",
+              "label": "Kurbo Inc. and WW International Inc.",
+              "date": "2022-03-04",
+              "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+              "page": 3
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-3-22-cv-00946",
+                "label": "Kurbo Inc. and WW International Inc.",
+                "date": "2022-03-04",
+                "term": "Affected Work Product",
+                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+                "page": 3
+              },
+              "counts": {
+                "clauses_added": 1,
+                "clauses_removed": 0,
+                "words_changed": 1
+              }
+            }
+          },
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 6,
+            "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
+            "fingerprint": "df7737a0de96",
+            "changed_from": {
+              "key": "ftc-wd-wash-2-23-cv-00836",
+              "label": "Microsoft Corp.",
+              "date": "2023-06-09",
+              "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
+              "page": 7
+            },
+            "compare": {
+              "relation": "same",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-3-22-cv-00946",
+                "label": "Kurbo Inc. and WW International Inc.",
+                "date": "2022-03-04",
+                "term": "Personal Information",
+                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+                "page": 5
+              }
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 6,
+            "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
+            "fingerprint": "8fc2269f4876",
+            "compare": {
+              "relation": "same",
+              "renamed": false,
+              "from": {
+                "key": "ftc-wd-wash-2-23-cv-00836",
+                "label": "Microsoft Corp.",
+                "date": "2023-06-09",
+                "term": "Release of Personal Information",
+                "record_id": "2026-12-26-united-states-v-microsoft-corporation-86d05c",
+                "page": 8
+              }
+            }
+          }
+        ],
         "awaiting_final": true
       },
-      "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-e1cc8f",
+      "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
       "citation": {
-        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-e1cc8f",
-        "page": null,
+        "record_id": "2026-12-25-permanent-injunction-imposed-on-online-education-5f4ad9",
+        "page": 1,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-0775e7fe",
+        "ftc-doj-ff24c2e1"
+      ]
     },
     {
       "key": "ftc-doj-aaeb5d06",
@@ -2364,11 +2618,14 @@
       }
     },
     {
-      "key": "ftc-doj-d523df23",
+      "key": "ftc-nd-cal-3-22-cv-03070",
       "kind": "ingest",
       "label": "Twitter Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T15:44:25Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty of $150 million.\nDevelop and maintain a comprehensive privacy and information-security program.\nConduct a privacy review with a written report before implementing any new product or service that collects users’ private information.\nConduct regular testing of data privacy safeguards.\nObtain regular assessments of the data privacy program from an independent assessor.\nNotify all U.S. customers who joined Twitter before Sept. 17, 2019, about the settlement and provide options for protecting their privacy and security.",
@@ -2390,13 +2647,23 @@
             "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
             "kind": "announcement",
             "date": "2022-05-25"
+          },
+          {
+            "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
+            "kind": "announcement",
+            "date": "2022-05-25"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-twitter-inc-complaint-ab7048",
+            "kind": "complaint",
+            "date": "2022-05-25"
           }
         ],
         "case_status": "proposed",
         "proposed_date": "2022-05-25",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
+        "authority": "FTC Act § 5(l) (order violation); FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Cal.",
         "awaiting_final": true
       },
       "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
@@ -2405,51 +2672,11 @@
         "page": 1,
         "paragraph": null,
         "quote": ""
-      }
-    },
-    {
-      "key": "ftc-doj-780e1217",
-      "kind": "ingest",
-      "label": "Twitter, Inc.",
-      "date": "2026-12-25T14:24:30Z",
-      "updates": [],
-      "source": "run",
-      "nsd": null,
-      "text": "$150 million civil penalty.\nDevelop and maintain a comprehensive privacy and information-security program.\nConduct a privacy review with a written report before implementing any new product or service that collects users’ private information.\nConduct regular testing of data privacy safeguards.\nObtain regular assessments of the data privacy program from an independent assessor.\nNotify all U.S. customers who joined Twitter before September 17, 2019, about the settlement and provide options for protecting their privacy and security.",
-      "definitions": [],
-      "fields": {
-        "company": "Twitter, Inc.",
-        "date": "2022-05-25",
-        "order_type": "consent",
-        "forum": "court",
-        "topics": [
-          "privacy",
-          "security"
-        ],
-        "authorities": [],
-        "requires_source": "DOJ announcement",
-        "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
-        "documents": [
-          {
-            "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
-            "kind": "announcement",
-            "date": "2022-05-25"
-          }
-        ],
-        "case_status": "proposed",
-        "proposed_date": "2022-05-25",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
       },
-      "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
-      "citation": {
-        "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
-        "page": 1,
-        "paragraph": null,
-        "quote": ""
-      }
+      "old_keys": [
+        "ftc-doj-d523df23",
+        "ftc-doj-780e1217"
+      ]
     },
     {
       "key": "ftc-doj-5452c467",
@@ -2497,11 +2724,14 @@
       }
     },
     {
-      "key": "ftc-doj-d7e10189",
+      "key": "ftc-cd-cal-2-23-cv-03646",
       "kind": "ingest",
       "label": "XCast Labs, Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T15:44:25Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "No money\nThe complaint seeks monetary civil penalties and a permanent injunction, but the provided document does not state that an order imposed either.\nNo specific privacy, data-security, or AI obligation is described in the provided document.",
@@ -2524,13 +2754,23 @@
             "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
             "kind": "announcement",
             "date": "2023-05-12"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-xcast-labs-inc-complaint-e55e98",
+            "kind": "complaint",
+            "date": "2023-05-12"
+          },
+          {
+            "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
+            "kind": "announcement",
+            "date": "2024-01-02"
           }
         ],
         "case_status": "proposed",
         "proposed_date": "2023-05-12",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
+        "authority": "TSR",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
         "awaiting_final": true
       },
       "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
@@ -2539,14 +2779,20 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-d7e10189",
+        "ftc-doj-62f66bdb"
+      ]
     },
     {
-      "key": "ftc-doj-0b9cee87",
+      "key": "ftc-cd-cal-8-24-cv-00001",
       "kind": "ingest",
       "label": "Response Tree LLC",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Suspended $7 million civil penalty judgment based on the defendants’ inability to pay.\nDo not violate the Telemarketing Sales Rule.\nDo not collect or sell covered consumer information in connection with lead generation.",
@@ -2566,6 +2812,13 @@
         "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
         "documents": [
           {
+            "record_id": "2026-12-26-united-states-v-response-tree-llc-b89d87",
+            "kind": "order",
+            "date": "2024-01-02",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
             "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
             "kind": "announcement",
             "date": "2024-01-19"
@@ -2575,7 +2828,7 @@
         "proposed_date": "2024-01-19",
         "authority": "",
         "authority_source": "",
-        "forum_label": "",
+        "forum_label": "C.D. Cal.",
         "awaiting_final": true
       },
       "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
@@ -2584,52 +2837,10 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
-    },
-    {
-      "key": "ftc-doj-62f66bdb",
-      "kind": "ingest",
-      "label": "XCast Labs Inc.",
-      "date": "2026-12-25T14:24:30Z",
-      "updates": [],
-      "source": "run",
-      "nsd": null,
-      "text": "$10 million civil penalty judgment, suspended based on XCast’s inability to pay.\nDo not violate the Telemarketing Sales Rule.\nScreen customers and transmitted calls to identify potential illegal telemarketing.",
-      "definitions": [],
-      "fields": {
-        "company": "XCast Labs Inc.",
-        "date": "2024-01-02",
-        "order_type": "consent",
-        "forum": "court",
-        "topics": [
-          "privacy"
-        ],
-        "authorities": [
-          "tsr"
-        ],
-        "requires_source": "DOJ announcement",
-        "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
-        "documents": [
-          {
-            "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
-            "kind": "announcement",
-            "date": "2024-01-02"
-          }
-        ],
-        "case_status": "proposed",
-        "proposed_date": "2024-01-02",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
       },
-      "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
-      "citation": {
-        "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
-        "page": null,
-        "paragraph": null,
-        "quote": ""
-      }
+      "old_keys": [
+        "ftc-doj-0b9cee87"
+      ]
     },
     {
       "key": "ftc-doj-f8bacbbe",
@@ -2816,11 +3027,14 @@
       }
     },
     {
-      "key": "ftc-doj-31ec5222",
+      "key": "ftc-nd-cal-3-22-cv-00946",
       "kind": "ingest",
       "label": "Kurbo Inc. and WW International Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T16:06:12Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty of $1.5 million.\nDelete the children’s personal information previously collected.\nDestroy algorithms derived from the children’s personal information.\nDo not collect personal information from children in violation of the COPPA Rule.\nDo not use previously collected children’s personal information unless verifiable parental consent is obtained.\nNo duration stated in the document.",
@@ -2838,6 +3052,18 @@
         "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
         "documents": [
           {
+            "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+            "kind": "order",
+            "date": "2022-02-16",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-kurbo-inc-complaint-489945",
+            "kind": "complaint",
+            "date": "2022-02-16"
+          },
+          {
             "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
             "kind": "announcement",
             "date": "2022-03-04"
@@ -2845,9 +3071,68 @@
         ],
         "case_status": "proposed",
         "proposed_date": "2022-03-04",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
+        "authority": "COPPA Rule",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Affected Work Product",
+            "family": "affected work product",
+            "page": 3,
+            "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+            "fingerprint": "bb0df4752ca4"
+          },
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+            "fingerprint": "5d016ebe095e",
+            "changed_from": {
+              "key": "ftc-cd-cal-2-22-cv-00073",
+              "label": "ITMEDIA SOLUTIONS LLC",
+              "date": "2022-01-10",
+              "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+              "page": 5
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-5-19-cv-02222",
+                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+                "date": "2019-05-02",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+                "page": 6
+              },
+              "counts": {
+                "clauses_added": 0,
+                "clauses_removed": 0,
+                "words_changed": 1
+              }
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
+            "fingerprint": "8fc2269f4876",
+            "compare": {
+              "relation": "same",
+              "renamed": false,
+              "from": {
+                "key": "ftc-ddc-1-21-cv-01758",
+                "label": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
+                "date": "2021-07-21",
+                "term": "Release of Personal Information",
+                "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+                "page": 7
+              }
+            }
+          }
+        ],
         "awaiting_final": true
       },
       "record_id": "2026-12-25-weight-management-companies-kurbo-inc-and-ww-int-a0a090",
@@ -2856,7 +3141,10 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-31ec5222"
+      ]
     },
     {
       "key": "ftc-2323092",
@@ -3182,11 +3470,11 @@
             "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
             "fingerprint": "4b1a9682d590",
             "changed_from": {
-              "key": "ftc-cd-cal-2-24-cv-05753",
-              "label": "NGL Labs, LLC",
-              "date": "2024-07-14",
-              "record_id": "2026-12-25-federal-trade-commission-v-ngl-labs-llc-b3a245",
-              "page": 7
+              "key": "ftc-nd-cal-3-24-cv-06153",
+              "label": "Verkada Inc.",
+              "date": "2024-09-04",
+              "record_id": "2026-12-26-united-states-v-verkada-inc-4a2498",
+              "page": 5
             },
             "compare": {
               "relation": "variant",
@@ -3212,23 +3500,16 @@
             "page": 8,
             "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
             "fingerprint": "8fc2269f4876",
-            "changed_from": {
-              "key": "ftc-ddc-1-19-cv-02642",
-              "label": "Google LLC and YouTube, LLC",
-              "date": "2019-09-10",
-              "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
-              "page": 8
-            },
             "compare": {
               "relation": "same",
               "renamed": false,
               "from": {
-                "key": "ftc-nd-cal-5-19-cv-02222",
-                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
-                "date": "2019-05-02",
-                "term": "Release Of Personal Information",
-                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
-                "page": 7
+                "key": "ftc-nd-cal-3-23-cv-02495",
+                "label": "Edmodo, LLC",
+                "date": "2023-06-28",
+                "term": "Release of Personal Information",
+                "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
+                "page": 6
               }
             }
           }
@@ -4559,17 +4840,17 @@
               "relation": "variant",
               "renamed": false,
               "from": {
-                "key": "ftc-nd-cal-5-19-cv-02222",
-                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
-                "date": "2019-05-02",
+                "key": "ftc-nd-cal-3-23-cv-02495",
+                "label": "Edmodo, LLC",
+                "date": "2023-06-28",
                 "term": "Personal Information",
-                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+                "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
                 "page": 6
               },
               "counts": {
                 "clauses_added": 0,
                 "clauses_removed": 1,
-                "words_changed": 1
+                "words_changed": 0
               }
             }
           }
@@ -4679,11 +4960,11 @@
             "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
             "fingerprint": "40cdffbb111b",
             "changed_from": {
-              "key": "ftc-cd-cal-2-22-cv-00073",
-              "label": "ITMEDIA SOLUTIONS LLC",
-              "date": "2022-01-10",
-              "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
-              "page": 5
+              "key": "ftc-nd-cal-3-23-cv-02495",
+              "label": "Edmodo, LLC",
+              "date": "2023-06-28",
+              "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
+              "page": 6
             },
             "compare": {
               "relation": "different",
@@ -5373,11 +5654,11 @@
             "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
             "fingerprint": "c3175653e702",
             "changed_from": {
-              "key": "ftc-ddc-1-19-cv-02642",
-              "label": "Google LLC and YouTube, LLC",
-              "date": "2019-09-10",
-              "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
-              "page": 7
+              "key": "ftc-ddc-1-21-cv-01758",
+              "label": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
+              "date": "2021-07-21",
+              "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+              "page": 5
             },
             "compare": {
               "relation": "variant",
@@ -5597,7 +5878,9 @@
       "kind": "ingest",
       "label": "Sunkey Publishing, Inc.",
       "date": "2026-12-26T14:59:08Z",
-      "updates": [],
+      "updates": [
+        "2026-12-26T15:44:25Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty judgment of One Million Dollars ($1,000,000), suspended after transfer of army.com and air-force.com, subject to the order’s conditions.\nDo not sell, transfer, or disclose consumers’ Covered Information from third-party lead generation or offers without express informed consent.\nDo not use or disclose Covered Information obtained before the order, and destroy it within 30 days, unless an exception applies.\nNotify entities that purchased or received Covered Information from January 1, 2012, through entry of the order within 30 days, and provide the order and complaint.\nProvide required clear disclosures and an overlay on military-recruitment websites, and do not misrepresent affiliations, endorsements, or handling of Covered Information.\nDo not sell or disclose military-recruitment Covered Information for purposes other than military recruitment, and comply with specified telemarketing restrictions.\nThe prohibitions and injunctions are permanent.",
@@ -5618,16 +5901,21 @@
         "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
         "documents": [
           {
-            "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
-            "kind": "order",
-            "date": "2018-09-12",
-            "stage": "final",
-            "status": "current"
+            "record_id": "2026-12-25-ftc-takes-action-against-alabama-operators-of-co-e80dd7",
+            "kind": "announcement",
+            "date": "2018-09-06"
           },
           {
             "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-complaint-496c48",
             "kind": "complaint",
             "date": "2018-09-06"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+            "kind": "order",
+            "date": "2018-09-12",
+            "stage": "final",
+            "status": "current"
           }
         ],
         "case_status": "final",
@@ -5674,7 +5962,10 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-0ef45d29"
+      ]
     },
     {
       "key": "ftc-ed-wis-2-20-cv-00859",
@@ -5836,5 +6127,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T13:30:27Z"
+  "published_at": "2026-12-26T14:59:09Z"
 }
