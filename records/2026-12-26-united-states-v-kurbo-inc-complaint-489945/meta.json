@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-26-united-states-v-kurbo-inc-complaint-489945",
+  "status": "approved",
+  "ingested_at": "2026-12-26T15:54:57Z",
+  "title": "United States v. Kurbo, Inc. (complaint)",
+  "issuing_body": "ND Cal",
+  "doc_type": "complaint",
+  "doc_date": "2022-02-16",
+  "docket": "3:22-cv-00946",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.391880/gov.uscourts.cand.391880.1.0.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "48994556b667f807160ae46d74b1f410471e00512c963a26fd8978c5fc91d5b0",
+  "approved_at": "2026-12-26T15:58:26Z",
+  "published_at": "2026-12-26T15:58:58Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T15:57:05Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "3:22-cv-00946-TSH",
+    "document": "1",
+    "filed": "2022-02-16",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 17
+      },
+      "2": {
+        "page": 2,
+        "of": 17
+      },
+      "3": {
+        "page": 3,
+        "of": 17
+      },
+      "4": {
+        "page": 4,
+        "of": 17
+      },
+      "5": {
+        "page": 5,
+        "of": 17
+      },
+      "6": {
+        "page": 6,
+        "of": 17
+      },
+      "7": {
+        "page": 7,
+        "of": 17
+      },
+      "8": {
+        "page": 8,
+        "of": 17
+      },
+      "9": {
+        "page": 9,
+        "of": 17
+      },
+      "10": {
+        "page": 10,
+        "of": 17
+      },
+      "11": {
+        "page": 11,
+        "of": 17
+      },
+      "12": {
+        "page": 12,
+        "of": 17
+      },
+      "13": {
+        "page": 13,
+        "of": 17
+      },
+      "14": {
+        "page": 14,
+        "of": 17
+      },
+      "15": {
+        "page": 15,
+        "of": 17
+      },
+      "16": {
+        "page": 16,
+        "of": 17
+      },
+      "17": {
+        "page": 17,
+        "of": 17
+      }
+    }
+  }
+}

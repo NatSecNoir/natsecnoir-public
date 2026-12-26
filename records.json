@@ -1,5 +1,5 @@
 {
- "count": 750,
+ "count": 756,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -30108,6 +30108,182 @@
    ]
   },
   {
+   "id": "2026-12-26-united-states-v-epic-games-inc-complaint-5fea8d",
+   "status": "approved",
+   "ingested_at": "2026-12-26T15:57:51Z",
+   "title": "United States v. Epic Games, Inc. (complaint)",
+   "issuing_body": "ED NC",
+   "doc_type": "complaint",
+   "doc_date": "2022-12-19",
+   "docket": "5:22-cv-00518",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nced.198190/gov.uscourts.nced.198190.1.0_1.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "5fea8d6c1a5654e3d0eb862ff2176644bf3c039d4b01830e3acc0126233f31c0",
+   "approved_at": "2026-12-26T15:58:26Z",
+   "published_at": "2026-12-26T15:58:58Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T15:58:12Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "5:22-cv-00518-BO",
+    "document": "1",
+    "filed": "2022-12-19",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 32
+     },
+     "2": {
+      "page": 2,
+      "of": 32
+     },
+     "3": {
+      "page": 3,
+      "of": 32
+     },
+     "4": {
+      "page": 4,
+      "of": 32
+     },
+     "5": {
+      "page": 5,
+      "of": 32
+     },
+     "6": {
+      "page": 6,
+      "of": 32
+     },
+     "7": {
+      "page": 7,
+      "of": 32
+     },
+     "8": {
+      "page": 8,
+      "of": 32
+     },
+     "9": {
+      "page": 9,
+      "of": 32
+     },
+     "10": {
+      "page": 10,
+      "of": 32
+     },
+     "11": {
+      "page": 11,
+      "of": 32
+     },
+     "12": {
+      "page": 12,
+      "of": 32
+     },
+     "13": {
+      "page": 13,
+      "of": 32
+     },
+     "14": {
+      "page": 14,
+      "of": 32
+     },
+     "15": {
+      "page": 15,
+      "of": 32
+     },
+     "16": {
+      "page": 16,
+      "of": 32
+     },
+     "17": {
+      "page": 17,
+      "of": 32
+     },
+     "18": {
+      "page": 18,
+      "of": 32
+     },
+     "19": {
+      "page": 19,
+      "of": 32
+     },
+     "20": {
+      "page": 20,
+      "of": 32
+     },
+     "21": {
+      "page": 21,
+      "of": 32
+     },
+     "22": {
+      "page": 22,
+      "of": 32
+     },
+     "23": {
+      "page": 23,
+      "of": 32
+     },
+     "24": {
+      "page": 24,
+      "of": 32
+     },
+     "25": {
+      "page": 25,
+      "of": 32
+     },
+     "26": {
+      "page": 26,
+      "of": 32
+     },
+     "27": {
+      "page": 27,
+      "of": 32
+     },
+     "28": {
+      "page": 28,
+      "of": 32
+     },
+     "29": {
+      "page": 29,
+      "of": 32
+     },
+     "30": {
+      "page": 30,
+      "of": 32
+     },
+     "31": {
+      "page": 31,
+      "of": 32
+     },
+     "32": {
+      "page": 32,
+      "of": 32
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-12-25-epic-games-inc-developer-of-fortnite-video-game-4a06a1",
    "status": "approved",
    "ingested_at": "2026-12-25T13:53:06Z",
@@ -31081,6 +31257,134 @@
    ]
   },
   {
+   "id": "2026-12-26-united-states-v-twitter-inc-complaint-ab7048",
+   "status": "approved",
+   "ingested_at": "2026-12-26T15:57:21Z",
+   "title": "United States v. Twitter, Inc. (complaint)",
+   "issuing_body": "ND Cal",
+   "doc_type": "complaint",
+   "doc_date": "2022-05-25",
+   "docket": "3:22-cv-03070",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.396016/gov.uscourts.cand.396016.1.0_1.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "ab7048e5538574c0f7ca0a0fcf5994c9acc8ea97ebd7167a2df0f20f94e9e447",
+   "approved_at": "2026-12-26T15:58:26Z",
+   "published_at": "2026-12-26T15:58:58Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T15:57:36Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "3:22-cv-03070",
+    "document": "1",
+    "filed": "2022-05-25",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 20
+     },
+     "2": {
+      "page": 2,
+      "of": 20
+     },
+     "3": {
+      "page": 3,
+      "of": 20
+     },
+     "4": {
+      "page": 4,
+      "of": 20
+     },
+     "5": {
+      "page": 5,
+      "of": 20
+     },
+     "6": {
+      "page": 6,
+      "of": 20
+     },
+     "7": {
+      "page": 7,
+      "of": 20
+     },
+     "8": {
+      "page": 8,
+      "of": 20
+     },
+     "9": {
+      "page": 9,
+      "of": 20
+     },
+     "10": {
+      "page": 10,
+      "of": 20
+     },
+     "11": {
+      "page": 11,
+      "of": 20
+     },
+     "12": {
+      "page": 12,
+      "of": 20
+     },
+     "13": {
+      "page": 13,
+      "of": 20
+     },
+     "14": {
+      "page": 14,
+      "of": 20
+     },
+     "15": {
+      "page": 15,
+      "of": 20
+     },
+     "16": {
+      "page": 16,
+      "of": 20
+     },
+     "17": {
+      "page": 17,
+      "of": 20
+     },
+     "18": {
+      "page": 18,
+      "of": 20
+     },
+     "19": {
+      "page": 19,
+      "of": 20
+     },
+     "20": {
+      "page": 20,
+      "of": 20
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-d844e7",
    "status": "approved",
    "ingested_at": "2026-12-25T13:53:38Z",
@@ -31607,6 +31911,122 @@
    "witnesses": [],
    "addressee": "",
    "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-kurbo-inc-complaint-489945",
+   "status": "approved",
+   "ingested_at": "2026-12-26T15:54:57Z",
+   "title": "United States v. Kurbo, Inc. (complaint)",
+   "issuing_body": "ND Cal",
+   "doc_type": "complaint",
+   "doc_date": "2022-02-16",
+   "docket": "3:22-cv-00946",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.391880/gov.uscourts.cand.391880.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "48994556b667f807160ae46d74b1f410471e00512c963a26fd8978c5fc91d5b0",
+   "approved_at": "2026-12-26T15:58:26Z",
+   "published_at": "2026-12-26T15:58:58Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T15:57:05Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "3:22-cv-00946-TSH",
+    "document": "1",
+    "filed": "2022-02-16",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 17
+     },
+     "2": {
+      "page": 2,
+      "of": 17
+     },
+     "3": {
+      "page": 3,
+      "of": 17
+     },
+     "4": {
+      "page": 4,
+      "of": 17
+     },
+     "5": {
+      "page": 5,
+      "of": 17
+     },
+     "6": {
+      "page": 6,
+      "of": 17
+     },
+     "7": {
+      "page": 7,
+      "of": 17
+     },
+     "8": {
+      "page": 8,
+      "of": 17
+     },
+     "9": {
+      "page": 9,
+      "of": 17
+     },
+     "10": {
+      "page": 10,
+      "of": 17
+     },
+     "11": {
+      "page": 11,
+      "of": 17
+     },
+     "12": {
+      "page": 12,
+      "of": 17
+     },
+     "13": {
+      "page": 13,
+      "of": 17
+     },
+     "14": {
+      "page": 14,
+      "of": 17
+     },
+     "15": {
+      "page": 15,
+      "of": 17
+     },
+     "16": {
+      "page": 16,
+      "of": 17
+     },
+     "17": {
+      "page": 17,
+      "of": 17
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -32346,6 +32766,134 @@
    ]
   },
   {
+   "id": "2026-12-26-united-states-v-openx-technologies-inc-complaint-2df93d",
+   "status": "approved",
+   "ingested_at": "2026-12-26T15:54:17Z",
+   "title": "United States v. OpenX Technologies, Inc. (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2021-12-15",
+   "docket": "2:21-cv-09693",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.839266/gov.uscourts.cacd.839266.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "2df93da7fb3904bdb488707a26faf4f586919b6c43021f507cd669aa1098062a",
+   "approved_at": "2026-12-26T15:58:26Z",
+   "published_at": "2026-12-26T15:58:58Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T15:54:42Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:21-cv-09693",
+    "document": "1",
+    "filed": "2021-12-15",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 16,
+      "pageid": 1
+     },
+     "2": {
+      "page": 2,
+      "of": 16,
+      "pageid": 2
+     },
+     "3": {
+      "page": 3,
+      "of": 16,
+      "pageid": 3
+     },
+     "4": {
+      "page": 4,
+      "of": 16,
+      "pageid": 4
+     },
+     "5": {
+      "page": 5,
+      "of": 16,
+      "pageid": 5
+     },
+     "6": {
+      "page": 6,
+      "of": 16,
+      "pageid": 6
+     },
+     "7": {
+      "page": 7,
+      "of": 16,
+      "pageid": 7
+     },
+     "8": {
+      "page": 8,
+      "of": 16,
+      "pageid": 8
+     },
+     "9": {
+      "page": 9,
+      "of": 16,
+      "pageid": 9
+     },
+     "10": {
+      "page": 10,
+      "of": 16,
+      "pageid": 10
+     },
+     "11": {
+      "page": 11,
+      "of": 16,
+      "pageid": 11
+     },
+     "12": {
+      "page": 12,
+      "of": 16,
+      "pageid": 12
+     },
+     "13": {
+      "page": 13,
+      "of": 16,
+      "pageid": 13
+     },
+     "14": {
+      "page": 14,
+      "of": 16,
+      "pageid": 14
+     },
+     "15": {
+      "page": 15,
+      "of": 16,
+      "pageid": 15
+     },
+     "16": {
+      "page": 16,
+      "of": 16,
+      "pageid": 16
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
    "status": "approved",
    "ingested_at": "2026-12-26T01:31:59Z",
@@ -33068,6 +33616,110 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-infosat-able-holdings-inc-letter-of-agreement-te-01157d/source-01157ddc.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-kuuhuub-inc-complaint-7556e1",
+   "status": "approved",
+   "ingested_at": "2026-12-26T15:53:36Z",
+   "title": "United States v. KUUHUUB INC. (complaint)",
+   "issuing_body": "D DC",
+   "doc_type": "complaint",
+   "doc_date": "2021-06-30",
+   "docket": "1:21-cv-01758",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.232950/gov.uscourts.dcd.232950.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "7556e19e1ef1844239e47420781b510d1e96c2293b5217e6a18e14117b733249",
+   "approved_at": "2026-12-26T15:58:26Z",
+   "published_at": "2026-12-26T15:58:58Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T15:54:02Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:21-cv-01758",
+    "document": "1",
+    "filed": "2021-06-30",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 14
+     },
+     "2": {
+      "page": 2,
+      "of": 14
+     },
+     "3": {
+      "page": 3,
+      "of": 14
+     },
+     "4": {
+      "page": 4,
+      "of": 14
+     },
+     "5": {
+      "page": 5,
+      "of": 14
+     },
+     "6": {
+      "page": 6,
+      "of": 14
+     },
+     "7": {
+      "page": 7,
+      "of": 14
+     },
+     "8": {
+      "page": 8,
+      "of": 14
+     },
+     "9": {
+      "page": 9,
+      "of": 14
+     },
+     "10": {
+      "page": 10,
+      "of": 14
+     },
+     "11": {
+      "page": 11,
+      "of": 14
+     },
+     "12": {
+      "page": 12,
+      "of": 14
+     },
+     "13": {
+      "page": 13,
+      "of": 14
+     },
+     "14": {
+      "page": 14,
+      "of": 14
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -43529,6 +44181,48 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-hibernia-atlantic-u-s-llc-letter-of-agreement-te-400f3a/source-400f3a82.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-dish-network-llc-complaint-a78da3",
+   "status": "approved",
+   "ingested_at": "2026-12-26T15:52:41Z",
+   "title": "United States v. Dish Network LLC (complaint)",
+   "issuing_body": "CD Ill",
+   "doc_type": "complaint",
+   "doc_date": "2009-03-25",
+   "docket": "3:09-cv-03073",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.46218.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "a78da3c1f7afa82a21d3546506a093dc9253a8e2bbb26f6246148b43ec52c7fe",
+   "approved_at": "2026-12-26T15:58:25Z",
+   "published_at": "2026-12-26T15:58:58Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T15:53:20Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
    "files": [
     "meta.json",
     "summary.md"

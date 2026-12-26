@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-26-united-states-v-twitter-inc-complaint-ab7048",
+  "status": "approved",
+  "ingested_at": "2026-12-26T15:57:21Z",
+  "title": "United States v. Twitter, Inc. (complaint)",
+  "issuing_body": "ND Cal",
+  "doc_type": "complaint",
+  "doc_date": "2022-05-25",
+  "docket": "3:22-cv-03070",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [],
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.396016/gov.uscourts.cand.396016.1.0_1.pdf",
+  "source_copy_public": false,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "ab7048e5538574c0f7ca0a0fcf5994c9acc8ea97ebd7167a2df0f20f94e9e447",
+  "approved_at": "2026-12-26T15:58:26Z",
+  "published_at": "2026-12-26T15:58:58Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-5.6-luna",
+  "drafted_at": "2026-12-26T15:57:36Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "3:22-cv-03070",
+    "document": "1",
+    "filed": "2022-05-25",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 20
+      },
+      "2": {
+        "page": 2,
+        "of": 20
+      },
+      "3": {
+        "page": 3,
+        "of": 20
+      },
+      "4": {
+        "page": 4,
+        "of": 20
+      },
+      "5": {
+        "page": 5,
+        "of": 20
+      },
+      "6": {
+        "page": 6,
+        "of": 20
+      },
+      "7": {
+        "page": 7,
+        "of": 20
+      },
+      "8": {
+        "page": 8,
+        "of": 20
+      },
+      "9": {
+        "page": 9,
+        "of": 20
+      },
+      "10": {
+        "page": 10,
+        "of": 20
+      },
+      "11": {
+        "page": 11,
+        "of": 20
+      },
+      "12": {
+        "page": 12,
+        "of": 20
+      },
+      "13": {
+        "page": 13,
+        "of": 20
+      },
+      "14": {
+        "page": 14,
+        "of": 20
+      },
+      "15": {
+        "page": 15,
+        "of": 20
+      },
+      "16": {
+        "page": 16,
+        "of": 20
+      },
+      "17": {
+        "page": 17,
+        "of": 20
+      },
+      "18": {
+        "page": 18,
+        "of": 20
+      },
+      "19": {
+        "page": 19,
+        "of": 20
+      },
+      "20": {
+        "page": 20,
+        "of": 20
+      }
+    }
+  }
+}
