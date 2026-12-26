@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:26:07Z",
+  "last_changed": "2026-12-26T02:26:12Z",
   "schema_version": 1,
   "entries": [
     {
@@ -4985,9 +4985,112 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-nd-cal-5-26-cv-16100",
+      "kind": "ingest",
+      "label": "Google LLC",
+      "date": "2026-12-26T02:26:12Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of One Billion Dollars ($1,000,000,000).\nDelete children's personal information collected through Covered Services unless parental notice and verifiable parental consent were provided, an exception applies, or deletion is managed by a Covered School.\nObtain verifiable parental consent before collecting, using, or disclosing children's personal information through Covered Services, and provide required notices.\nRequire affirmative express consent through supervisory controls before eligible child users access Gemini Apps, and provide controls to turn Gemini Apps on or off.\nProvide eligible child users with a control to elect Google Search Web Mode and do not retaliate or charge higher prices for that election.\nMaintain a comprehensive COPPA compliance program, including safeguards, documentation, responsible personnel, and annual training.\nThe compliance program lasts 10 years; supervisory controls and search controls last 5 years.",
+      "definitions": [],
+      "fields": {
+        "company": "Google LLC",
+        "date": "2026-12-16",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "coppa"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
+            "kind": "order",
+            "date": "2026-12-16",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-google-llc-complaint-5ea3f2",
+            "kind": "complaint",
+            "date": "2026-12-16"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2026-12-16",
+        "authority": "COPPA Rule; FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 10,
+            "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
+            "fingerprint": "2fe14affbabb",
+            "changed_from": {
+              "key": "ftc-cd-cal-2-25-cv-00447",
+              "label": "Cognosphere, LLC",
+              "date": "2025-01-21",
+              "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+              "page": 7
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-25-cv-00447",
+                "label": "Cognosphere, LLC",
+                "date": "2025-01-21",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+                "page": 7
+              },
+              "counts": {
+                "clauses_added": 4,
+                "clauses_removed": 0,
+                "words_changed": 2
+              }
+            }
+          },
+          {
+            "term": "Super Intelligence",
+            "family": "artificial intelligence",
+            "page": 11,
+            "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
+            "fingerprint": "d185819b1eed",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-utah-2-25-cv-00752",
+                "label": "Aylo Group Ltd.",
+                "date": "2025-09-08",
+                "term": "Model",
+                "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
+                "page": 7
+              }
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
+        "page": 16,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T02:25:40Z"
+  "published_at": "2026-12-26T02:26:07Z"
 }
