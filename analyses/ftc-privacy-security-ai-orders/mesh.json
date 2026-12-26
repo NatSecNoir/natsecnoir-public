@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:26:34Z",
+  "last_changed": "2026-12-26T02:26:41Z",
   "schema_version": 1,
   "entries": [
     {
@@ -5371,9 +5371,61 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-cd-cal-2-24-cv-09511",
+      "kind": "ingest",
+      "label": "Seek Capital, LLC",
+      "date": "2026-12-26T02:26:41Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of $48,280,328, with $250,000 due within 20 days and the remainder suspended subject to the order's financial-disclosure conditions.\nPermanently stop advertising, marketing, promoting, offering, selling, or assisting with covered funding products and services.\nPermanently stop advertising, marketing, promoting, offering, selling, or assisting with secured or unsecured debt-relief products or services.\nPermanently stop advertising, marketing, promoting, offering, selling, or assisting with credit-repair services.\nDo not misrepresent material facts, including affiliations, credit-score effects, upfront fees, authorization of charges, customer reviews, or service costs and terms.\nDo not bill consumers without express informed consent and a maintained record of that consent.\nDo not disclose, use, or benefit from customer information obtained before the order; destroy it within 30 days after written FTC direction.",
+      "definitions": [],
+      "fields": {
+        "company": "Seek Capital, LLC",
+        "date": "2025-09-30",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-seek-capital-llc-4c6a4e",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-seek-capital-llc-4c6a4e",
+            "kind": "order",
+            "date": "2025-09-30",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-seek-capital-llc-comp-f226c3",
+            "kind": "complaint",
+            "date": "2024-11-04"
+          }
+        ],
+        "case_status": "final",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-seek-capital-llc-4c6a4e",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-seek-capital-llc-4c6a4e",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T02:26:30Z"
+  "published_at": "2026-12-26T02:26:34Z"
 }
