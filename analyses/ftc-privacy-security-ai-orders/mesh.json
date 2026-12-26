@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:26:17Z",
+  "last_changed": "2026-12-26T02:26:30Z",
   "schema_version": 1,
   "entries": [
     {
@@ -5205,9 +5205,60 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-sd-cal-3-23-cv-01674",
+      "kind": "ingest",
+      "label": "Instant Checkmate, LLC; TruthFinder, LLC; The Control Group Media Company, LLC; Intelicare Direct, LLC; and PubRec, LLC",
+      "date": "2026-12-26T02:26:30Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: Five Million, Eight Hundred Thousand, Dollars ($5,800,000), payable jointly and severally within seven days.\nBefore offering Covered Reports, establish and maintain a comprehensive FCRA monitoring program, with written procedures, responsible employees, annual assessments, safeguards, training, audits, and board or senior-officer review.\nDo not furnish Consumer Reports without permissible purposes, identity and purpose certifications, reasonable user verification, accuracy procedures, required FCRA notices, and reinvestigation of disputes within 30 days.\nDo not misrepresent Covered Reports, Covered Records, products or services, or reviewers and endorsers; disclose unexpected material connections clearly and prominently.\nWithin 90 days, obtain endorsers' compliance acknowledgments, monitor their reviews and disclosures, request corrections or removal, and report monitoring results.",
+      "definitions": [],
+      "fields": {
+        "company": "Instant Checkmate, LLC; TruthFinder, LLC; The Control Group Media Company, LLC; Intelicare Direct, LLC; and PubRec, LLC",
+        "date": "2023-10-11",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-instant-checkmate-llc-3d90b4",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-instant-checkmate-llc-3d90b4",
+            "kind": "order",
+            "date": "2023-10-11",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-instant-checkmate-llc-e4a4f1",
+            "kind": "complaint",
+            "date": "2023-09-11"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FCRA; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "S.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-instant-checkmate-llc-3d90b4",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-instant-checkmate-llc-3d90b4",
+        "page": 5,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T02:26:12Z"
+  "published_at": "2026-12-26T02:26:18Z"
 }
