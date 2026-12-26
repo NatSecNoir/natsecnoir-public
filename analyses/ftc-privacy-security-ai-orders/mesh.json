@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T19:35:03Z",
+  "last_changed": "2026-12-26T20:12:31Z",
   "schema_version": 1,
   "entries": [
     {
@@ -549,16 +549,17 @@
       "label": "DISH Network LLC",
       "date": "2026-12-25T14:24:30Z",
       "updates": [
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T20:12:31Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalties of $126 million to the United States.\nStrictly prohibits future telemarketing violations.\nSignificantly restricts DISH’s future telemarketing activities.\nRequires DISH to prepare and abide by a telemarketing plan.\nRequires compliance materials to be submitted twice annually until 2027.\nRequires compliance reports requested by the department or the FTC.",
+      "text": "Civil penalty of $126 million ($126,000,000.00) to the United States under the FTC Act, plus $84 million to four states under the TCPA: $39,942,000.00 California, $13,041,000.00 Illinois, $13,986,000.00 North Carolina, $17,031,000.00 Ohio.\nSettles only the monetary relief; the compliance and reporting measures from the court's 2017 judgment remain in place.\nStrictly prohibits future telemarketing violations.\nRequires DISH to prepare and abide by a telemarketing plan.\nRequires compliance materials to be submitted twice annually until 2027.\nPay the United States and state amounts within 30 days of entry of the Order.",
       "definitions": [],
       "fields": {
         "company": "DISH Network LLC",
-        "date": "2020-12-07",
-        "order_type": "litigated",
+        "date": "2020-12-04",
+        "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
@@ -566,7 +567,7 @@
         "authorities": [
           "tsr"
         ],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
         "documents": [
           {
@@ -575,22 +576,29 @@
             "date": "2009-03-25"
           },
           {
+            "record_id": "2026-12-26-united-states-v-dish-network-llc-708cc9",
+            "kind": "order",
+            "date": "2020-12-04",
+            "stage": "final",
+            "status": "current"
+          },
+          {
             "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
             "kind": "announcement",
             "date": "2020-12-07"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2020-12-07",
         "authority": "",
         "authority_source": "",
         "forum_label": "C.D. Ill.",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
+      "record_id": "2026-12-26-united-states-v-dish-network-llc-708cc9",
       "citation": {
-        "record_id": "2026-12-25-dish-network-to-pay-210-million-for-telemarketin-6de091",
-        "page": null,
+        "record_id": "2026-12-26-united-states-v-dish-network-llc-708cc9",
+        "page": 8,
         "paragraph": null,
         "quote": ""
       },
@@ -6333,5 +6341,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T19:35:00Z"
+  "published_at": "2026-12-26T19:35:03Z"
 }
