@@ -1,5 +1,5 @@
 {
- "count": 756,
+ "count": 763,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -5343,6 +5343,106 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-amazon-com-inc-complaint-f298b1",
+   "status": "approved",
+   "ingested_at": "2026-12-26T16:04:52Z",
+   "title": "UNITED STATES v. AMAZON.COM INC. (complaint)",
+   "issuing_body": "D DC",
+   "doc_type": "complaint",
+   "doc_date": "2026-06-29",
+   "docket": "1:26-cv-02305",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.294023/gov.uscourts.dcd.294023.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "f298b1b5cbd1fb3812f3355a604693d8f475ed9017dfcd2684464dfc147fa575",
+   "approved_at": "2026-12-26T16:05:03Z",
+   "published_at": "2026-12-26T16:05:36Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T16:05:03Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:26-cv-02305",
+    "document": "1",
+    "filed": "2026-06-29",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 13
+     },
+     "2": {
+      "page": 2,
+      "of": 13
+     },
+     "3": {
+      "page": 3,
+      "of": 13
+     },
+     "4": {
+      "page": 4,
+      "of": 13
+     },
+     "5": {
+      "page": 5,
+      "of": 13
+     },
+     "6": {
+      "page": 6,
+      "of": 13
+     },
+     "7": {
+      "page": 7,
+      "of": 13
+     },
+     "8": {
+      "page": 8,
+      "of": 13
+     },
+     "9": {
+      "page": 9,
+      "of": 13
+     },
+     "10": {
+      "page": 10,
+      "of": 13
+     },
+     "11": {
+      "page": 11,
+      "of": 13
+     },
+     "12": {
+      "page": 12,
+      "of": 13
+     },
+     "13": {
+      "page": 13,
+      "of": 13
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
@@ -10869,6 +10969,134 @@
    "witnesses": [],
    "addressee": "",
    "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-disney-worldwide-services-inc-co-ca82ce",
+   "status": "approved",
+   "ingested_at": "2026-12-26T16:04:25Z",
+   "title": "United States v. Disney Worldwide Services, Inc. (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2025-09-02",
+   "docket": "2:25-cv-08223",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.985210/gov.uscourts.cacd.985210.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "ca82ce4e73a4c7daaa79ecdd022ab4eff86aa5c54186e4de0b52e9c6d0c63ca8",
+   "approved_at": "2026-12-26T16:05:03Z",
+   "published_at": "2026-12-26T16:05:36Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T16:04:38Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:25-cv-08223",
+    "document": "1",
+    "filed": "2025-09-02",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 16,
+      "pageid": 1
+     },
+     "2": {
+      "page": 2,
+      "of": 16,
+      "pageid": 2
+     },
+     "3": {
+      "page": 3,
+      "of": 16,
+      "pageid": 3
+     },
+     "4": {
+      "page": 4,
+      "of": 16,
+      "pageid": 4
+     },
+     "5": {
+      "page": 5,
+      "of": 16,
+      "pageid": 5
+     },
+     "6": {
+      "page": 6,
+      "of": 16,
+      "pageid": 6
+     },
+     "7": {
+      "page": 7,
+      "of": 16,
+      "pageid": 7
+     },
+     "8": {
+      "page": 8,
+      "of": 16,
+      "pageid": 8
+     },
+     "9": {
+      "page": 9,
+      "of": 16,
+      "pageid": 9
+     },
+     "10": {
+      "page": 10,
+      "of": 16,
+      "pageid": 10
+     },
+     "11": {
+      "page": 11,
+      "of": 16,
+      "pageid": 11
+     },
+     "12": {
+      "page": 12,
+      "of": 16,
+      "pageid": 12
+     },
+     "13": {
+      "page": 13,
+      "of": 16,
+      "pageid": 13
+     },
+     "14": {
+      "page": 14,
+      "of": 16,
+      "pageid": 14
+     },
+     "15": {
+      "page": 15,
+      "of": 16,
+      "pageid": 15
+     },
+     "16": {
+      "page": 16,
+      "of": 16,
+      "pageid": 16
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -18050,6 +18278,158 @@
    ]
   },
   {
+   "id": "2026-12-26-united-states-v-verkada-inc-complaint-33e951",
+   "status": "approved",
+   "ingested_at": "2026-12-26T16:03:51Z",
+   "title": "United States v. Verkada Inc. (complaint)",
+   "issuing_body": "ND Cal",
+   "doc_type": "complaint",
+   "doc_date": "2024-08-30",
+   "docket": "3:24-cv-06153",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.435717/gov.uscourts.cand.435717.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "33e95190918969afc7b32ac8209e734500f5168e82f69636d9d290009dea7471",
+   "approved_at": "2026-12-26T16:05:03Z",
+   "published_at": "2026-12-26T16:05:36Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T16:04:08Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "3:24-cv-06153",
+    "document": "1",
+    "filed": "2024-08-30",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 26
+     },
+     "2": {
+      "page": 2,
+      "of": 26
+     },
+     "3": {
+      "page": 3,
+      "of": 26
+     },
+     "4": {
+      "page": 4,
+      "of": 26
+     },
+     "5": {
+      "page": 5,
+      "of": 26
+     },
+     "6": {
+      "page": 6,
+      "of": 26
+     },
+     "7": {
+      "page": 7,
+      "of": 26
+     },
+     "8": {
+      "page": 8,
+      "of": 26
+     },
+     "9": {
+      "page": 9,
+      "of": 26
+     },
+     "10": {
+      "page": 10,
+      "of": 26
+     },
+     "11": {
+      "page": 11,
+      "of": 26
+     },
+     "12": {
+      "page": 12,
+      "of": 26
+     },
+     "13": {
+      "page": 13,
+      "of": 26
+     },
+     "14": {
+      "page": 14,
+      "of": 26
+     },
+     "15": {
+      "page": 15,
+      "of": 26
+     },
+     "16": {
+      "page": 16,
+      "of": 26
+     },
+     "17": {
+      "page": 17,
+      "of": 26
+     },
+     "18": {
+      "page": 18,
+      "of": 26
+     },
+     "19": {
+      "page": 19,
+      "of": 26
+     },
+     "20": {
+      "page": 20,
+      "of": 26
+     },
+     "21": {
+      "page": 21,
+      "of": 26
+     },
+     "22": {
+      "page": 22,
+      "of": 26
+     },
+     "23": {
+      "page": 23,
+      "of": 26
+     },
+     "24": {
+      "page": 24,
+      "of": 26
+     },
+     "25": {
+      "page": 25,
+      "of": 26
+     },
+     "26": {
+      "page": 26,
+      "of": 26
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-letter-to-dod-requesting-blacklisting-of-ccp-lin-04827e",
    "status": "approved",
    "ingested_at": "2026-11-12T13:36:17Z",
@@ -18261,6 +18641,209 @@
    "witnesses": [],
    "addressee": "",
    "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-bytedance-ltd-complaint-ada6cb",
+   "status": "approved",
+   "ingested_at": "2026-12-26T16:03:13Z",
+   "title": "United States v. Bytedance Ltd. (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2024-08-02",
+   "docket": "2:24-cv-06535",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.935720/gov.uscourts.cacd.935720.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "ada6cb324d5f1edae2ab4990f7c87c5aa988345a4af11a963689d52d7384854d",
+   "approved_at": "2026-12-26T16:05:03Z",
+   "published_at": "2026-12-26T16:05:36Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T16:03:35Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:24-cv-06535",
+    "document": "1",
+    "filed": "2024-08-02",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 31,
+      "pageid": 1
+     },
+     "2": {
+      "page": 2,
+      "of": 31,
+      "pageid": 2
+     },
+     "3": {
+      "page": 3,
+      "of": 31,
+      "pageid": 3
+     },
+     "4": {
+      "page": 4,
+      "of": 31,
+      "pageid": 4
+     },
+     "5": {
+      "page": 5,
+      "of": 31,
+      "pageid": 5
+     },
+     "6": {
+      "page": 6,
+      "of": 31,
+      "pageid": 6
+     },
+     "7": {
+      "page": 7,
+      "of": 31,
+      "pageid": 7
+     },
+     "8": {
+      "page": 8,
+      "of": 31,
+      "pageid": 8
+     },
+     "9": {
+      "page": 9,
+      "of": 31,
+      "pageid": 9
+     },
+     "10": {
+      "page": 10,
+      "of": 31,
+      "pageid": 10
+     },
+     "11": {
+      "page": 11,
+      "of": 31,
+      "pageid": 11
+     },
+     "12": {
+      "page": 12,
+      "of": 31,
+      "pageid": 12
+     },
+     "13": {
+      "page": 13,
+      "of": 31,
+      "pageid": 13
+     },
+     "14": {
+      "page": 14,
+      "of": 31,
+      "pageid": 14
+     },
+     "15": {
+      "page": 15,
+      "of": 31,
+      "pageid": 15
+     },
+     "16": {
+      "page": 16,
+      "of": 31,
+      "pageid": 16
+     },
+     "17": {
+      "page": 17,
+      "of": 31,
+      "pageid": 17
+     },
+     "18": {
+      "page": 18,
+      "of": 31,
+      "pageid": 18
+     },
+     "19": {
+      "page": 19,
+      "of": 31,
+      "pageid": 19
+     },
+     "20": {
+      "page": 20,
+      "of": 31,
+      "pageid": 20
+     },
+     "21": {
+      "page": 21,
+      "of": 31,
+      "pageid": 21
+     },
+     "22": {
+      "page": 22,
+      "of": 31,
+      "pageid": 22
+     },
+     "23": {
+      "page": 23,
+      "of": 31,
+      "pageid": 23
+     },
+     "24": {
+      "page": 24,
+      "of": 31,
+      "pageid": 24
+     },
+     "25": {
+      "page": 25,
+      "of": 31,
+      "pageid": 25
+     },
+     "26": {
+      "page": 26,
+      "of": 31,
+      "pageid": 26
+     },
+     "27": {
+      "page": 27,
+      "of": 31,
+      "pageid": 27
+     },
+     "28": {
+      "page": 28,
+      "of": 31,
+      "pageid": 28
+     },
+     "29": {
+      "page": 29,
+      "of": 31,
+      "pageid": 29
+     },
+     "30": {
+      "page": 30,
+      "of": 31,
+      "pageid": 30
+     },
+     "31": {
+      "page": 31,
+      "of": 31,
+      "pageid": 31
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
@@ -28652,6 +29235,106 @@
    ]
   },
   {
+   "id": "2026-12-26-united-states-v-microsoft-corporation-complaint-805dc0",
+   "status": "approved",
+   "ingested_at": "2026-12-26T16:02:10Z",
+   "title": "United States v. Microsoft Corporation (complaint)",
+   "issuing_body": "WD Wash",
+   "doc_type": "complaint",
+   "doc_date": "2023-06-05",
+   "docket": "2:23-cv-00836",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.322865/gov.uscourts.wawd.322865.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "805dc0275ad99cdc43f678e0ae0a10f712237085a5920d35d385fa8d8fb7b71e",
+   "approved_at": "2026-12-26T16:05:03Z",
+   "published_at": "2026-12-26T16:05:36Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T16:02:44Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:23-cv-00836",
+    "document": "1",
+    "filed": "2023-06-05",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 13
+     },
+     "2": {
+      "page": 2,
+      "of": 13
+     },
+     "3": {
+      "page": 3,
+      "of": 13
+     },
+     "4": {
+      "page": 4,
+      "of": 13
+     },
+     "5": {
+      "page": 5,
+      "of": 13
+     },
+     "6": {
+      "page": 6,
+      "of": 13
+     },
+     "7": {
+      "page": 7,
+      "of": 13
+     },
+     "8": {
+      "page": 8,
+      "of": 13
+     },
+     "9": {
+      "page": 9,
+      "of": 13
+     },
+     "10": {
+      "page": 10,
+      "of": 13
+     },
+     "11": {
+      "page": 11,
+      "of": 13
+     },
+     "12": {
+      "page": 12,
+      "of": 13
+     },
+     "13": {
+      "page": 13,
+      "of": 13
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-letter-to-secretary-of-commerce-to-take-action-f-7d0897",
    "status": "approved",
    "ingested_at": "2026-11-12T13:47:10Z",
@@ -28867,6 +29550,130 @@
    ]
   },
   {
+   "id": "2026-12-26-united-states-v-edmodo-llc-complaint-929b48",
+   "status": "approved",
+   "ingested_at": "2026-12-26T16:01:39Z",
+   "title": "United States v. Edmodo, LLC (complaint)",
+   "issuing_body": "ND Cal",
+   "doc_type": "complaint",
+   "doc_date": "2023-05-22",
+   "docket": "3:23-cv-02495",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.412997/gov.uscourts.cand.412997.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "929b48c0efa4c36b1e78cc6d3c8da11a9516fb377b5fc2b4c3c20a7e488c90a8",
+   "approved_at": "2026-12-26T16:05:03Z",
+   "published_at": "2026-12-26T16:05:36Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T16:01:53Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "3:23-cv-02495-TSH",
+    "document": "1",
+    "filed": "2023-05-22",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 19
+     },
+     "2": {
+      "page": 2,
+      "of": 19
+     },
+     "3": {
+      "page": 3,
+      "of": 19
+     },
+     "4": {
+      "page": 4,
+      "of": 19
+     },
+     "5": {
+      "page": 5,
+      "of": 19
+     },
+     "6": {
+      "page": 6,
+      "of": 19
+     },
+     "7": {
+      "page": 7,
+      "of": 19
+     },
+     "8": {
+      "page": 8,
+      "of": 19
+     },
+     "9": {
+      "page": 9,
+      "of": 19
+     },
+     "10": {
+      "page": 10,
+      "of": 19
+     },
+     "11": {
+      "page": 11,
+      "of": 19
+     },
+     "12": {
+      "page": 12,
+      "of": 19
+     },
+     "13": {
+      "page": 13,
+      "of": 19
+     },
+     "14": {
+      "page": 14,
+      "of": 19
+     },
+     "15": {
+      "page": 15,
+      "of": 19
+     },
+     "16": {
+      "page": 16,
+      "of": 19
+     },
+     "17": {
+      "page": 17,
+      "of": 19
+     },
+     "18": {
+      "page": 18,
+      "of": 19
+     },
+     "19": {
+      "page": 19,
+      "of": 19
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-11-12-transcript-leveling-the-playing-field-how-to-cou-010cda",
    "status": "approved",
    "ingested_at": "2026-11-12T13:47:21Z",
@@ -28965,6 +29772,119 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-26-united-states-v-xcast-labs-inc-complaint-e55e98",
+   "status": "approved",
+   "ingested_at": "2026-12-26T16:01:09Z",
+   "title": "United States v. XCast Labs, Inc. (complaint)",
+   "issuing_body": "CD Cal",
+   "doc_type": "complaint",
+   "doc_date": "2023-05-12",
+   "docket": "2:23-cv-03646",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.884402/gov.uscourts.cacd.884402.1.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "e55e9850cffa7cbe3becba1a8f5b5697d53fa6f7c0ad0bbe4d075fa2ad657978",
+   "approved_at": "2026-12-26T16:05:03Z",
+   "published_at": "2026-12-26T16:05:36Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T16:01:24Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:23-cv-03646",
+    "document": "1",
+    "filed": "2023-05-12",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 13,
+      "pageid": 1
+     },
+     "2": {
+      "page": 2,
+      "of": 13,
+      "pageid": 2
+     },
+     "3": {
+      "page": 3,
+      "of": 13,
+      "pageid": 3
+     },
+     "4": {
+      "page": 4,
+      "of": 13,
+      "pageid": 4
+     },
+     "5": {
+      "page": 5,
+      "of": 13,
+      "pageid": 5
+     },
+     "6": {
+      "page": 6,
+      "of": 13,
+      "pageid": 6
+     },
+     "7": {
+      "page": 7,
+      "of": 13,
+      "pageid": 7
+     },
+     "8": {
+      "page": 8,
+      "of": 13,
+      "pageid": 8
+     },
+     "9": {
+      "page": 9,
+      "of": 13,
+      "pageid": 9
+     },
+     "10": {
+      "page": 10,
+      "of": 13,
+      "pageid": 10
+     },
+     "11": {
+      "page": 11,
+      "of": 13,
+      "pageid": 11
+     },
+     "12": {
+      "page": 12,
+      "of": 13,
+      "pageid": 12
+     },
+     "13": {
+      "page": 13,
+      "of": 13,
+      "pageid": 13
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
