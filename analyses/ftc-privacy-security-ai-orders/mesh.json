@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:25:40Z",
+  "last_changed": "2026-12-26T02:26:07Z",
   "schema_version": 1,
   "entries": [
     {
@@ -4932,9 +4932,62 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-ed-mich-2-22-cv-11120",
+      "kind": "ingest",
+      "label": "Financial Education Services, Inc.",
+      "date": "2026-12-26T02:26:07Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: THREE HUNDRED AND TWENTY FOUR MILLION, FORTY THREE THOUSAND, EIGHT HUNDRED, AND EIGHTY EIGHT Dollars ($324,043,888), with the monetary judgment of the same amount partially suspended after specified asset transfers and payments; an $8,950,000 equitable monetary judgment against the Relief Defendant is also partially suspended after specified payment.\nPermanently stop advertising, marketing, offering, or selling credit repair services, and assisting others with those activities.\nPermanently stop advertising, marketing, engaging in, participating in, operating, or assisting others with any multi-level marketing program, including product- or service-based pyramid schemes.\nDo not obtain consumer credit reports without a permissible purpose, misrepresent their purpose, or violate the Fair Credit Reporting Act.\nDo not falsely obtain consumer financial information or violate the Gramm-Leach-Bliley Act.\nDo not disclose, use, or benefit from customer information obtained in connection with the covered businesses; destroy it within 30 days after written FTC direction, unless disclosure or retention is legally required.\nLasts 12 years for certain compliance notices and records, with the credit-repair and multi-level-marketing bans imposed permanently.",
+      "definitions": [],
+      "fields": {
+        "company": "Financial Education Services, Inc.",
+        "date": "2024-08-05",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "glba",
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-financial-education-s-155b1f",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-financial-education-s-155b1f",
+            "kind": "order",
+            "date": "2024-08-05",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-financial-education-s-45b7e6",
+            "kind": "complaint",
+            "date": "2022-05-23"
+          }
+        ],
+        "case_status": "final",
+        "authority": "",
+        "authority_source": "",
+        "forum_label": "E.D. Mich.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-financial-education-s-155b1f",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-financial-education-s-155b1f",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T02:25:37Z"
+  "published_at": "2026-12-26T02:25:40Z"
 }
