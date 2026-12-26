@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T20:13:15Z",
+  "last_changed": "2026-12-26T20:13:28Z",
   "schema_version": 1,
   "entries": [
     {
@@ -155,22 +155,23 @@
       "label": "OpenX Technologies Inc.",
       "date": "2026-12-25T14:24:30Z",
       "updates": [
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T20:13:28Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty: $2 million.\nDelete data OpenX collected in the past.\nMaintain a comprehensive program to protect the privacy of data collected from consumers and their devices.\nObtain express affirmative consent before collecting location information.\nDo not commit future violations of the COPPA Rule.\nDo not make related misrepresentations.",
+      "text": "Civil penalty judgment of $7,500,000, with $2,000,000 to be paid within seven days and the remainder suspended subject to the order's financial-attestation conditions.\nEstablish and maintain a comprehensive privacy program within 60 days, including risk assessments, safeguards, COPPA compliance measures, training, app reviews, and service-provider protections.\nObtain an initial independent privacy assessment and biennial assessments for 20 years; annual compliance certifications for 10 years.\nDo not collect personal information from children on child-directed properties without verifiable parental consent, unless a COPPA Rule exception applies.\nDo not materially misrepresent data collection, use, disclosure, opt-out ability, COPPA compliance, or privacy and security protections.\nObtain affirmative express consent before collecting location information through mobile-app software development kits, subject to stated device and app permission conditions.\nDelete all pre-order Ad Request Data, including internal analytics samples, within 90 days; notify demand-side partners within 30 days.",
       "definitions": [],
       "fields": {
         "company": "OpenX Technologies Inc.",
-        "date": "2021-12-28",
+        "date": "2021-12-27",
         "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
         "documents": [
           {
@@ -179,21 +180,112 @@
             "date": "2021-12-15"
           },
           {
+            "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+            "kind": "order",
+            "date": "2021-12-27",
+            "stage": "final",
+            "status": "current"
+          },
+          {
             "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
             "kind": "announcement",
             "date": "2021-12-28"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2021-12-28",
         "authority": "COPPA Rule; FTC Act § 5 (deception)",
         "authority_source": "complaint",
         "forum_label": "C.D. Cal.",
-        "awaiting_final": true
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 3,
+            "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+            "fingerprint": "9a24ce3d2ee7",
+            "changed_from": {
+              "key": "ftc-cd-cal-2-20-cv-06692",
+              "label": "MyLife.com, Inc.",
+              "date": "2021-12-15",
+              "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+              "page": 3
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-dnj-2-17-cv-00758",
+                "label": "VIZIO, Inc.",
+                "date": "2017-02-14",
+                "term": "Covered Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+                "page": 2
+              }
+            }
+          },
+          {
+            "term": "Location Information",
+            "family": "location data",
+            "page": 4,
+            "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+            "fingerprint": "e24c473f119f"
+          },
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 6,
+            "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+            "fingerprint": "82faaa7271b5",
+            "changed_from": {
+              "key": "ftc-ddc-1-21-cv-01758",
+              "label": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
+              "date": "2021-07-21",
+              "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+              "page": 5
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-5-19-cv-02222",
+                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+                "date": "2019-05-02",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+                "page": 6
+              },
+              "counts": {
+                "clauses_added": 0,
+                "clauses_removed": 0,
+                "words_changed": 3
+              }
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+            "fingerprint": "8fc2269f4876",
+            "compare": {
+              "relation": "same",
+              "renamed": false,
+              "from": {
+                "key": "ftc-ddc-1-21-cv-01758",
+                "label": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
+                "date": "2021-07-21",
+                "term": "Release of Personal Information",
+                "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+                "page": 7
+              }
+            }
+          }
+        ]
       },
-      "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
+      "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
       "citation": {
-        "record_id": "2026-12-25-advertising-platform-openx-agrees-to-injunctive-e24047",
+        "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
         "page": 1,
         "paragraph": null,
         "quote": ""
@@ -1085,22 +1177,22 @@
             "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
             "fingerprint": "8aa8ac0dd07d",
             "changed_from": {
-              "key": "ftc-cd-cal-2-20-cv-06692",
-              "label": "MyLife.com, Inc.",
-              "date": "2021-12-15",
-              "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
+              "key": "ftc-cd-cal-2-21-cv-09693",
+              "label": "OpenX Technologies Inc.",
+              "date": "2021-12-27",
+              "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
               "page": 3
             },
             "compare": {
               "relation": "different",
               "renamed": false,
               "from": {
-                "key": "ftc-nd-cal-3-22-cv-00946",
-                "label": "Kurbo Inc. and WW International Inc.",
-                "date": "2022-03-04",
+                "key": "ftc-cd-cal-2-21-cv-09693",
+                "label": "OpenX Technologies Inc.",
+                "date": "2021-12-27",
                 "term": "Personal Information",
-                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
-                "page": 5
+                "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+                "page": 6
               }
             }
           },
@@ -1121,12 +1213,12 @@
               "relation": "variant",
               "renamed": false,
               "from": {
-                "key": "ftc-nd-cal-3-22-cv-00946",
-                "label": "Kurbo Inc. and WW International Inc.",
-                "date": "2022-03-04",
+                "key": "ftc-cd-cal-2-21-cv-09693",
+                "label": "OpenX Technologies Inc.",
+                "date": "2021-12-27",
                 "term": "Personal Information",
-                "record_id": "2026-12-26-united-states-v-kurbo-inc-a1fcf1",
-                "page": 5
+                "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+                "page": 6
               },
               "counts": {
                 "clauses_added": 0,
@@ -3246,11 +3338,11 @@
               "relation": "same",
               "renamed": false,
               "from": {
-                "key": "ftc-ddc-1-21-cv-01758",
-                "label": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
-                "date": "2021-07-21",
+                "key": "ftc-cd-cal-2-21-cv-09693",
+                "label": "OpenX Technologies Inc.",
+                "date": "2021-12-27",
                 "term": "Release of Personal Information",
-                "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
+                "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
                 "page": 7
               }
             }
@@ -4094,14 +4186,38 @@
             "family": "location data",
             "page": 6,
             "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
-            "fingerprint": "d8561c36111c"
+            "fingerprint": "d8561c36111c",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-21-cv-09693",
+                "label": "OpenX Technologies Inc.",
+                "date": "2021-12-27",
+                "term": "Location Information",
+                "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+                "page": 4
+              }
+            }
           },
           {
             "term": "Precise Location Data",
             "family": "location data",
             "page": 6,
             "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
-            "fingerprint": "563afe0a4583"
+            "fingerprint": "563afe0a4583",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-21-cv-09693",
+                "label": "OpenX Technologies Inc.",
+                "date": "2021-12-27",
+                "term": "Location Information",
+                "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+                "page": 4
+              }
+            }
           },
           {
             "term": "Sensitive Locations",
@@ -4115,14 +4231,38 @@
             "family": "location data",
             "page": 7,
             "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
-            "fingerprint": "cecce9ef7256"
+            "fingerprint": "cecce9ef7256",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-21-cv-09693",
+                "label": "OpenX Technologies Inc.",
+                "date": "2021-12-27",
+                "term": "Location Information",
+                "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+                "page": 4
+              }
+            }
           },
           {
             "term": "Supplier-Provided Location Data",
             "family": "location data",
             "page": 8,
             "record_id": "2026-12-25-federal-trade-commission-v-kochava-inc-cb567a",
-            "fingerprint": "5cd42ace9f3c"
+            "fingerprint": "5cd42ace9f3c",
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-21-cv-09693",
+                "label": "OpenX Technologies Inc.",
+                "date": "2021-12-27",
+                "term": "Location Information",
+                "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+                "page": 4
+              }
+            }
           }
         ]
       },
@@ -5772,11 +5912,11 @@
             "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
             "fingerprint": "c3175653e702",
             "changed_from": {
-              "key": "ftc-ddc-1-21-cv-01758",
-              "label": "KuuHuub Inc., Kuu Huub Oy and Recolor Oy",
-              "date": "2021-07-21",
-              "record_id": "2026-12-26-united-states-v-kuuhuub-inc-43fe30",
-              "page": 5
+              "key": "ftc-cd-cal-2-21-cv-09693",
+              "label": "OpenX Technologies Inc.",
+              "date": "2021-12-27",
+              "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+              "page": 6
             },
             "compare": {
               "relation": "variant",
@@ -6449,5 +6589,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T20:13:04Z"
+  "published_at": "2026-12-26T20:13:15Z"
 }
