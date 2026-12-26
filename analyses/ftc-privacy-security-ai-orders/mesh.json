@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:26:12Z",
+  "last_changed": "2026-12-26T02:26:17Z",
   "schema_version": 1,
   "entries": [
     {
@@ -3151,6 +3151,13 @@
             "page": 8,
             "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
             "fingerprint": "8fc2269f4876",
+            "changed_from": {
+              "key": "ftc-ddc-1-19-cv-02642",
+              "label": "Google LLC and YouTube, LLC",
+              "date": "2019-09-10",
+              "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+              "page": 8
+            },
             "compare": {
               "relation": "same",
               "renamed": false,
@@ -4608,11 +4615,11 @@
             "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
             "fingerprint": "40cdffbb111b",
             "changed_from": {
-              "key": "ftc-nd-cal-5-19-cv-02222",
-              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
-              "date": "2019-05-02",
-              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
-              "page": 6
+              "key": "ftc-ddc-1-19-cv-02642",
+              "label": "Google LLC and YouTube, LLC",
+              "date": "2019-09-10",
+              "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+              "page": 7
             },
             "compare": {
               "relation": "different",
@@ -5088,9 +5095,119 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-ddc-1-19-cv-02642",
+      "kind": "ingest",
+      "label": "Google LLC and YouTube, LLC",
+      "date": "2026-12-26T02:26:17Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of $136,000,000 to the FTC; $34,000,000 in damages, restitution, or other compensation to New York.\nDevelop and maintain a system for Channel Owners to designate whether YouTube content is directed to children, with clear notice about COPPA obligations.\nProvide annual COPPA compliance training for each person managing relationships with YouTube Channel Owners.\nProvide direct parental notice, a prominent children’s privacy notice, and obtain verifiable parental consent before collecting, using, or disclosing children’s personal information.\nWithin 90 days after the Compliance Date, refrain from disclosing, using, or benefiting from personal information previously collected from content designated as directed to children, subject to stated exceptions.\nLasts 10 years for specified compliance notices after entry; the injunction provisions are permanent.",
+      "definitions": [],
+      "fields": {
+        "company": "Google LLC and YouTube, LLC",
+        "date": "2019-09-10",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [
+          "coppa"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+            "kind": "order",
+            "date": "2019-09-10",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-google-llc-complaint-bf58fb",
+            "kind": "complaint",
+            "date": "2019-09-04"
+          }
+        ],
+        "case_status": "final",
+        "authority": "COPPA Rule",
+        "authority_source": "complaint",
+        "forum_label": "D.D.C.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 7,
+            "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+            "fingerprint": "7f718df03126",
+            "changed_from": {
+              "key": "ftc-nd-cal-5-19-cv-02222",
+              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+              "date": "2019-05-02",
+              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+              "page": 6
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-5-19-cv-02222",
+                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+                "date": "2019-05-02",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+                "page": 6
+              },
+              "counts": {
+                "clauses_added": 1,
+                "clauses_removed": 0,
+                "words_changed": 1
+              }
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 8,
+            "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+            "fingerprint": "d007a1102545",
+            "changed_from": {
+              "key": "ftc-nd-cal-5-19-cv-02222",
+              "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+              "date": "2019-05-02",
+              "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+              "page": 7
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-5-19-cv-02222",
+                "label": "Unixiz, Inc. (d/b/a i-Dressup.com)",
+                "date": "2019-05-02",
+                "term": "Release Of Personal Information",
+                "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
+                "page": 7
+              }
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T02:26:07Z"
+  "published_at": "2026-12-26T02:26:12Z"
 }
