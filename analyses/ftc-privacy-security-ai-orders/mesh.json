@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T19:34:59Z",
+  "last_changed": "2026-12-26T19:35:03Z",
   "schema_version": 1,
   "entries": [
     {
@@ -209,11 +209,12 @@
       "date": "2026-12-25T14:24:30Z",
       "updates": [
         "2026-12-26T16:06:12Z",
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T19:35:03Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $2.25 million.\nProvide records of transactions alleged to have resulted from identity theft to victims who request them, free of charge within 30 days, subject to verifying the victim’s identity and identity-theft claim.\nPost a website notice explaining how identity-theft victims can request those records.",
+      "text": "Civil penalty of $2.25 million.\nPermanently provide identity-theft victims, without charge and after verification, copies of specified application and business transaction records.\nPost website information explaining how identity-theft victims can request records related to fraudulent transactions or accounts.\nNotify certain eligible identity-theft victims about potentially available records and how to request them.\nSend records to eligible identity-theft victims who respond as required.\nLasts five years for the requirement to provide the Order to certain third parties.",
       "definitions": [],
       "fields": {
         "company": "Amazon.com Inc.",
@@ -226,7 +227,7 @@
         "authorities": [
           "fcra"
         ],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
         "documents": [
           {
@@ -251,12 +252,13 @@
         "proposed_date": "2026-08-14",
         "authority": "FCRA",
         "authority_source": "complaint",
-        "forum_label": "D.D.C."
+        "forum_label": "D.D.C.",
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
+      "record_id": "2026-12-26-united-states-v-amazon-com-inc-c4972e",
       "citation": {
-        "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
-        "page": null,
+        "record_id": "2026-12-26-united-states-v-amazon-com-inc-c4972e",
+        "page": 1,
         "paragraph": null,
         "quote": ""
       },
@@ -6331,5 +6333,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T19:34:47Z"
+  "published_at": "2026-12-26T19:35:00Z"
 }
