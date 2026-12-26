@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:25:37Z",
+  "last_changed": "2026-12-26T02:25:40Z",
   "schema_version": 1,
   "entries": [
     {
@@ -4882,9 +4882,59 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-nd-cal-3-17-cv-00039",
+      "kind": "ingest",
+      "label": "D-Link Systems, Inc.",
+      "date": "2026-12-26T02:25:40Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "No money\nKeep protected discovery material secure and limit access to authorized persons.\nUse protected material only to prosecute, defend, or settle this litigation.\nReturn or destroy protected material within 60 days after final disposition and certify that no copies were retained, subject to counsel archival-copy exceptions.",
+      "definitions": [],
+      "fields": {
+        "company": "D-Link Systems, Inc.",
+        "date": "2017-05-26",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [],
+        "requires_source": "order",
+        "record_id": "2026-12-25-federal-trade-commission-v-d-link-corporation-9dfa2d",
+        "documents": [
+          {
+            "record_id": "2026-12-25-federal-trade-commission-v-d-link-corporation-9dfa2d",
+            "kind": "order",
+            "date": "2017-05-26",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-d-link-corporation-co-cef8d0",
+            "kind": "complaint",
+            "date": "2017-01-05"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2017-05-26",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-25-federal-trade-commission-v-d-link-corporation-9dfa2d",
+      "citation": {
+        "record_id": "2026-12-25-federal-trade-commission-v-d-link-corporation-9dfa2d",
+        "page": 16,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-25T17:09:10Z"
+  "published_at": "2026-12-26T02:25:37Z"
 }
