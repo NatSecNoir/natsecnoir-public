@@ -273,7 +273,7 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   const ftc = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/index.html"), "utf8");
   const main = (ftc.match(/<tr class="row[^"]*"[\s\S]*?<\/tr>/g) || []).map((r) => r.replace(/\s+/g, " "));
   const details = (ftc.match(/<tr class="detail"[\s\S]*?<\/tr>/g) || []).map((r) => r.replace(/\s+/g, " "));
-  assert.equal(main.length, 3, "three published cases; the all-unpublished case is left off");
+  assert.equal(main.length, 4, "four published cases; the all-unpublished case is left off");
   assert.ok(!ftc.includes("Unpublished Co."), "a case with no mirrored Record is not shown");
   assert.ok(!ftc.includes("unpublished-zz9999"), "an unmirrored document is never linked");
   assert.ok(!ftc.includes("Conditional Approvals") && !ftc.includes("Docket / TT case"), "its own template, not another ledger's");
@@ -299,6 +299,10 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   const bb = main.find((r) => r.includes("Blackbaud"));
   const bbD = details[main.indexOf(bb)];
   assert.match(bb, /<span class="foldnote"><span class="b-proposed">Proposed<\/span> 2024-02-27 · comments by 2024-03-28<\/span>/, "Proposed under the company, with dates");
+  const wt = main.find((r) => r.includes("Waiting Co."));
+  assert.match(wt, /<span class="foldnote"><span class="b-awaiting">Final order awaiting upload<\/span> proposed 2022-03-01<\/span>/,
+    "still proposed 180 days on: Final order awaiting upload, with its proposed date");
+  assert.ok(!wt.includes("b-proposed") && !wt.includes("comments by"), "no Proposed badge once awaiting the final order");
   assert.match(bbD, /From the FTC(&#39;|')s analysis of the proposed order; the order(&#39;|')s text is not in yet\./, "analysis-only note");
   assert.match(bbD, /<a href="\/records\/2024-02-27-fix-ftc-analysis-ft0003\/">Covered Information<\/a>/, "no public text: the link goes to the record");
   assert.match(bbD, /worded differently from <a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">BetterHelp, Inc\. \(2023\)<\/a>/, "worded differently, linked");
@@ -310,7 +314,7 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.ok(!/class="chip"/.test(ftc), "no chips: search only, as on the Team Telecom table");
   assert.ok(!/stamp-note|methodology/.test(ftc), "only the opening paragraph of page copy");
   const csv = fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.csv"), "utf8").trim().split("\n");
-  assert.equal(csv.length, 4, "CSV: header plus the three shown cases");
+  assert.equal(csv.length, 5, "CSV: header plus the four shown cases");
   assert.match(csv[0], /^id,date,company,status,order_type,forum,legal_authority,money,topics,requires,requires_from,key_definitions,case_url,record_url$/);
   assert.ok(csv.some((l) => l.includes("Covered Information (p. 4) worded differently from BetterHelp, Inc. (2023)")), "CSV key definitions");
   const json = JSON.parse(fs.readFileSync(path.join(outFix, "analyses/fixture-ftc/fixture-ftc.json"), "utf8"));
@@ -321,7 +325,7 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.equal(json.rows.find((r) => r.company === "BetterHelp, Inc.").requires_from, "order");
   const card = fs.readFileSync(path.join(outFix, "analyses/index.html"), "utf8").match(/href="\/analyses\/fixture-ftc\/"[\s\S]*?<\/a>/);
   assert.ok(card, "the FTC ledger has a tile on the analyses index");
-  assert.match(card[0], /<span class="gn">3<\/span>/, "the tile counts cases, not documents");
+  assert.match(card[0], /<span class="gn">4<\/span>/, "the tile counts cases, not documents");
 }
 
 // ---- CFIUS presidential orders ledger (plan 2026-10-11-001, U4) ----
