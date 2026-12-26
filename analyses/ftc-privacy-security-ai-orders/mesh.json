@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T20:13:28Z",
+  "last_changed": "2026-12-26T20:14:18Z",
   "schema_version": 1,
   "entries": [
     {
@@ -3005,7 +3005,8 @@
       "label": "Response Tree LLC",
       "date": "2026-12-25T14:24:30Z",
       "updates": [
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-26T20:14:18Z"
       ],
       "source": "run",
       "nsd": null,
@@ -3014,7 +3015,7 @@
       "fields": {
         "company": "Response Tree LLC",
         "date": "2024-01-19",
-        "order_type": "consent",
+        "order_type": "litigated",
         "forum": "court",
         "topics": [
           "privacy"
@@ -3022,7 +3023,7 @@
         "authorities": [
           "tsr"
         ],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
         "documents": [
           {
@@ -3043,12 +3044,13 @@
         "authority": "",
         "authority_source": "",
         "forum_label": "C.D. Cal.",
+        "key_definitions": [],
         "awaiting_final": true
       },
-      "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
+      "record_id": "2026-12-26-united-states-v-response-tree-llc-b89d87",
       "citation": {
-        "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
-        "page": null,
+        "record_id": "2026-12-26-united-states-v-response-tree-llc-b89d87",
+        "page": 1,
         "paragraph": null,
         "quote": ""
       },
@@ -6589,5 +6591,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T20:13:15Z"
+  "published_at": "2026-12-26T20:13:28Z"
 }
