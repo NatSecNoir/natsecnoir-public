@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:26:46Z",
+  "last_changed": "2026-12-26T14:59:08Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2955,21 +2955,21 @@
             "record_id": "2026-12-25-united-states-v-unixiz-inc-25b5d8",
             "fingerprint": "c7d244cf7eeb",
             "changed_from": {
-              "key": "ftc-dnj-2-17-cv-00758",
-              "label": "VIZIO, Inc.",
-              "date": "2017-02-14",
-              "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
-              "page": 2
+              "key": "ftc-nd-ala-3-18-cv-01444",
+              "label": "Sunkey Publishing, Inc.",
+              "date": "2018-09-12",
+              "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+              "page": 4
             },
             "compare": {
               "relation": "different",
               "renamed": false,
               "from": {
-                "key": "ftc-d-ariz-2-17-cv-02117",
-                "label": "Blue Global, LLC",
-                "date": "2017-07-05",
-                "term": "Personal Information",
-                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "key": "ftc-nd-ala-3-18-cv-01444",
+                "label": "Sunkey Publishing, Inc.",
+                "date": "2018-09-12",
+                "term": "Covered Information",
+                "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
                 "page": 4
               }
             }
@@ -4152,11 +4152,11 @@
               "relation": "different",
               "renamed": false,
               "from": {
-                "key": "ftc-d-ariz-2-17-cv-02117",
-                "label": "Blue Global, LLC",
-                "date": "2017-07-05",
-                "term": "Personal Information",
-                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "key": "ftc-nd-ala-3-18-cv-01444",
+                "label": "Sunkey Publishing, Inc.",
+                "date": "2018-09-12",
+                "term": "Covered Information",
+                "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
                 "page": 4
               }
             }
@@ -4323,11 +4323,11 @@
               "relation": "different",
               "renamed": false,
               "from": {
-                "key": "ftc-d-ariz-2-17-cv-02117",
-                "label": "Blue Global, LLC",
-                "date": "2017-07-05",
-                "term": "Personal Information",
-                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "key": "ftc-nd-ala-3-18-cv-01444",
+                "label": "Sunkey Publishing, Inc.",
+                "date": "2018-09-12",
+                "term": "Covered Information",
+                "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
                 "page": 4
               }
             }
@@ -4689,12 +4689,12 @@
               "relation": "different",
               "renamed": false,
               "from": {
-                "key": "ftc-cd-cal-2-23-cv-09824",
-                "label": "CRI Genetics, LLC",
-                "date": "2023-12-11",
+                "key": "ftc-nd-ala-3-18-cv-01444",
+                "label": "Sunkey Publishing, Inc.",
+                "date": "2018-09-12",
                 "term": "Covered Information",
-                "record_id": "2026-12-25-federal-trade-commission-v-cri-genetics-llc-c0ac7f",
-                "page": 5
+                "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+                "page": 4
               }
             }
           }
@@ -5591,9 +5591,250 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-nd-ala-3-18-cv-01444",
+      "kind": "ingest",
+      "label": "Sunkey Publishing, Inc.",
+      "date": "2026-12-26T14:59:08Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty judgment of One Million Dollars ($1,000,000), suspended after transfer of army.com and air-force.com, subject to the order’s conditions.\nDo not sell, transfer, or disclose consumers’ Covered Information from third-party lead generation or offers without express informed consent.\nDo not use or disclose Covered Information obtained before the order, and destroy it within 30 days, unless an exception applies.\nNotify entities that purchased or received Covered Information from January 1, 2012, through entry of the order within 30 days, and provide the order and complaint.\nProvide required clear disclosures and an overlay on military-recruitment websites, and do not misrepresent affiliations, endorsements, or handling of Covered Information.\nDo not sell or disclose military-recruitment Covered Information for purposes other than military recruitment, and comply with specified telemarketing restrictions.\nThe prohibitions and injunctions are permanent.",
+      "definitions": [],
+      "fields": {
+        "company": "Sunkey Publishing, Inc.",
+        "date": "2018-09-12",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+        "documents": [
+          {
+            "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+            "kind": "order",
+            "date": "2018-09-12",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-complaint-496c48",
+            "kind": "complaint",
+            "date": "2018-09-06"
+          }
+        ],
+        "case_status": "final",
+        "authority": "TSR; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "N.D. Ala.",
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 4,
+            "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+            "fingerprint": "56052b9355a6",
+            "changed_from": {
+              "key": "ftc-dnj-2-17-cv-00758",
+              "label": "VIZIO, Inc.",
+              "date": "2017-02-14",
+              "record_id": "2026-12-25-federal-trade-commission-v-vizio-inc-f4d47a",
+              "page": 2
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": true,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              },
+              "counts": {
+                "clauses_added": 1,
+                "clauses_removed": 0,
+                "words_changed": 2
+              }
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+      "citation": {
+        "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-ed-wis-2-20-cv-00859",
+      "kind": "ingest",
+      "label": "Kohl's Department Stores, Inc.",
+      "date": "2026-12-26T14:59:08Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: $220,000.\nWithin 30 days of a valid, verified request, provide identity-theft victims, without charge, application and business transaction records required by FCRA Section 609(e).\nMaintain for three years a website notice explaining how victims can request records and confirming records will be sent within 30 days after receiving required documents.\nWithin 14 days, provide certifications and records or notices to eligible victims as specified in the order.\nLasts 10 years for certain compliance notices and record creation; website notice lasts three years. (Standard compliance and recordkeeping provisions omitted.)",
+      "definitions": [],
+      "fields": {
+        "company": "Kohl's Department Stores, Inc.",
+        "date": "2020-06-10",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "glba",
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-26-united-states-v-kohls-department-stores-inc-091e60",
+        "documents": [
+          {
+            "record_id": "2026-12-26-united-states-v-kohls-department-stores-inc-091e60",
+            "kind": "order",
+            "date": "2020-06-10",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-kohls-department-stores-inc-comp-eb7678",
+            "kind": "complaint",
+            "date": "2020-06-08"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FCRA",
+        "authority_source": "complaint",
+        "forum_label": "E.D. Wis.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-26-united-states-v-kohls-department-stores-inc-091e60",
+      "citation": {
+        "record_id": "2026-12-26-united-states-v-kohls-department-stores-inc-091e60",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-ddc-1-20-cv-03563",
+      "kind": "ingest",
+      "label": "AppFolio, Inc.",
+      "date": "2026-12-26T14:59:08Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty of four million two hundred fifty thousand dollars ($4,250,000).\nDo not include civil suits, civil judgments, or records of arrest more than seven years old, or beyond the governing statute of limitations if longer, in Consumer Reports.\nDo not include adverse information more than seven years old in Consumer Reports, except criminal conviction records.\nMaintain reasonable procedures to assure maximum possible accuracy of Consumer Report information.\nThe order permanently restrains and enjoins the specified conduct; no other duration is stated.",
+      "definitions": [],
+      "fields": {
+        "company": "AppFolio, Inc.",
+        "date": "2020-12-08",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-26-united-states-v-appfolio-inc-7f8435",
+        "documents": [
+          {
+            "record_id": "2026-12-26-united-states-v-appfolio-inc-7f8435",
+            "kind": "order",
+            "date": "2020-12-08",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-united-states-v-appfolio-inc-complaint-d7d442",
+            "kind": "complaint",
+            "date": "2020-12-08"
+          }
+        ],
+        "case_status": "proposed",
+        "proposed_date": "2020-12-08",
+        "authority": "FCRA",
+        "authority_source": "complaint",
+        "forum_label": "D.D.C.",
+        "key_definitions": [],
+        "awaiting_final": true
+      },
+      "record_id": "2026-12-26-united-states-v-appfolio-inc-7f8435",
+      "citation": {
+        "record_id": "2026-12-26-united-states-v-appfolio-inc-7f8435",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
+    },
+    {
+      "key": "ftc-cd-cal-8-19-cv-01165",
+      "kind": "ingest",
+      "label": "8 Figure Dream Lifestyle LLC",
+      "date": "2026-12-26T14:59:08Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of $31,988,016, with the remainder suspended after specified payments and transfers.\nPermanently bans creating, marketing, selling, or assisting others with any money-making method.\nPermanently bans Alex Dee and Spirit Consulting Group, Inc. from creating, marketing, selling, or assisting others with any investment opportunity.\nPermanently bans initiating or assisting outbound calls that play prerecorded messages, subject to stated exceptions.\nPermanently bans deceptive or abusive telemarketing and unsupported or misleading claims about goods or services.\nMust provide requested customer-redress information within 14 days, must not disclose, use, or benefit from covered customer information, and must destroy it within 30 days after written direction.\nThe bans and customer-information requirements are permanent.",
+      "definitions": [],
+      "fields": {
+        "company": "8 Figure Dream Lifestyle LLC",
+        "date": "2020-09-06",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy"
+        ],
+        "authorities": [
+          "fcra",
+          "tsr"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-26-federal-trade-commission-v-8-figure-dream-lifest-438f56",
+        "documents": [
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-8-figure-dream-lifest-438f56",
+            "kind": "order",
+            "date": "2020-09-06",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-8-figure-dream-lifest-60be29",
+            "kind": "complaint",
+            "date": "2019-06-12"
+          }
+        ],
+        "case_status": "final",
+        "authority": "TSR; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-26-federal-trade-commission-v-8-figure-dream-lifest-438f56",
+      "citation": {
+        "record_id": "2026-12-26-federal-trade-commission-v-8-figure-dream-lifest-438f56",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T02:26:46Z"
+  "published_at": "2026-12-26T13:30:27Z"
 }
