@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T02:26:30Z",
+  "last_changed": "2026-12-26T02:26:34Z",
   "schema_version": 1,
   "entries": [
     {
@@ -4615,11 +4615,11 @@
             "record_id": "2026-12-25-federal-trade-commission-v-rite-aid-corporation-cab7e3",
             "fingerprint": "40cdffbb111b",
             "changed_from": {
-              "key": "ftc-ddc-1-19-cv-02642",
-              "label": "Google LLC and YouTube, LLC",
-              "date": "2019-09-10",
-              "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
-              "page": 7
+              "key": "ftc-cd-cal-2-22-cv-00073",
+              "label": "ITMEDIA SOLUTIONS LLC",
+              "date": "2022-01-10",
+              "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+              "page": 5
             },
             "compare": {
               "relation": "different",
@@ -5256,9 +5256,124 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-cd-cal-2-22-cv-00073",
+      "kind": "ingest",
+      "label": "ITMEDIA SOLUTIONS LLC",
+      "date": "2026-12-26T02:26:34Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Civil penalty: One Million Five Hundred Thousand Dollars ($1,500,000).\nDo not misrepresent how consumers' Personal Information will be shared, loan assistance, credit requirements, or other material product facts; substantiate representations with competent and reliable evidence.\nDo not sell, transfer, or disclose Sensitive Personal Information unless the consumer requested a Financial Product or Service, the disclosure is necessary, the consumer gave express informed consent, and recipient screening requirements are met.\nScreen recipients of Sensitive Personal Information through signed certifications, verification, ongoing monitoring and audits; stop disclosures upon misuse or materially false certifications.\nUse or obtain Consumer Reports only for Permissible Purposes and follow required end-user identification, purpose certification, and verification procedures when reselling them.\nDo not disclose, use, or benefit from lead-generation Personal Information obtained before entry; destroy it and direct recipients to destroy it within 30 days.\nLasts 10 years for specified compliance notices.",
+      "definitions": [],
+      "fields": {
+        "company": "ITMEDIA SOLUTIONS LLC",
+        "date": "2022-01-10",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+        "documents": [
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+            "kind": "order",
+            "date": "2022-01-10",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-849cca",
+            "kind": "complaint",
+            "date": "2022-01-05"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FCRA; FTC Act § 5 (deception, unfairness)",
+        "authority_source": "complaint",
+        "forum_label": "C.D. Cal.",
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+            "fingerprint": "c3175653e702",
+            "changed_from": {
+              "key": "ftc-ddc-1-19-cv-02642",
+              "label": "Google LLC and YouTube, LLC",
+              "date": "2019-09-10",
+              "record_id": "2026-12-25-federal-trade-commission-v-google-llc-08c5dd",
+              "page": 7
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              },
+              "counts": {
+                "clauses_added": 0,
+                "clauses_removed": 0,
+                "words_changed": 4
+              }
+            }
+          },
+          {
+            "term": "Sensitive Personal Information",
+            "family": "personal information",
+            "page": 6,
+            "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+            "fingerprint": "bb37b76b8bef",
+            "changed_from": {
+              "key": "ftc-d-ariz-2-17-cv-02117",
+              "label": "Blue Global, LLC",
+              "date": "2017-07-05",
+              "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+              "page": 4
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-d-ariz-2-17-cv-02117",
+                "label": "Blue Global, LLC",
+                "date": "2017-07-05",
+                "term": "Sensitive Personal Information",
+                "record_id": "2026-12-25-federal-trade-commission-v-blue-global-llc-78c53c",
+                "page": 4
+              },
+              "counts": {
+                "clauses_added": 2,
+                "clauses_removed": 0,
+                "words_changed": 0
+              }
+            }
+          }
+        ]
+      },
+      "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+      "citation": {
+        "record_id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T02:26:18Z"
+  "published_at": "2026-12-26T02:26:30Z"
 }
