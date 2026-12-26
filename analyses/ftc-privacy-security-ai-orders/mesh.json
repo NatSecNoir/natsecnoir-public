@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T18:31:48Z",
+  "last_changed": "2026-12-26T19:34:46Z",
   "schema_version": 1,
   "entries": [
     {
@@ -6201,9 +6201,62 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "ftc-ed-mo-4-20-cv-01674",
+      "kind": "ingest",
+      "label": "Midwest Recovery Systems, LLC",
+      "date": "2026-12-26T19:34:46Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "Monetary judgment of Twenty-Four Million Three Hundred Thousand Dollars ($24,300,000), with portions suspended subject to specified assignments, payments, transfers, and truthful financial representations.\nPay $56,748 to the Commission within 45 days of entry of the Order.\nBefore furnishing debt information to a consumer reporting agency, communicate with the consumer and provide required debt details, dispute rights, verification, and original-creditor information.\nRequest deletion of debts reported before entry of the Order within 10 days; investigate disputes, report disputes or corrections, delete unverifiable debts, and cease related collection when required.\nPermanently stop false, deceptive, misleading, unfair, or unconscionable debt-collection practices and furnishing information known or reasonably believed to be inaccurate.\nEstablish, implement, train on, audit, and periodically update written policies for accurate and integral furnishing and reasonable investigations of qualified direct disputes.\nThe permanent restraints and injunctions have no stated expiration.",
+      "definitions": [],
+      "fields": {
+        "company": "Midwest Recovery Systems, LLC",
+        "date": "2020-12-23",
+        "order_type": "consent",
+        "forum": "court",
+        "topics": [
+          "privacy",
+          "security"
+        ],
+        "authorities": [
+          "glba",
+          "fcra"
+        ],
+        "requires_source": "order",
+        "record_id": "2026-12-26-federal-trade-commission-v-midwest-recovery-syst-8db87d",
+        "documents": [
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-midwest-recovery-syst-8db87d",
+            "kind": "order",
+            "date": "2020-12-23",
+            "stage": "final",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-26-federal-trade-commission-v-midwest-recovery-syst-899c09",
+            "kind": "complaint",
+            "date": "2020-11-25"
+          }
+        ],
+        "case_status": "final",
+        "authority": "FCRA; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "E.D. Mo.",
+        "key_definitions": []
+      },
+      "record_id": "2026-12-26-federal-trade-commission-v-midwest-recovery-syst-8db87d",
+      "citation": {
+        "record_id": "2026-12-26-federal-trade-commission-v-midwest-recovery-syst-8db87d",
+        "page": 1527,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T16:06:12Z"
+  "published_at": "2026-12-26T18:31:48Z"
 }
