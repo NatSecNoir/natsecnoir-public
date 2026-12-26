@@ -1,5 +1,5 @@
 {
- "count": 711,
+ "count": 712,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -30171,6 +30171,154 @@
    "witnesses": [],
    "addressee": "",
    "ecf": {},
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-26-federal-trade-commission-v-itmedia-solutions-llc-c89693",
+   "status": "approved",
+   "ingested_at": "2026-12-26T01:00:34Z",
+   "title": "Federal Trade Commission v. Itmedia Solutions LLC",
+   "issuing_body": "CD Cal",
+   "doc_type": "court order",
+   "doc_date": "2022-01-10",
+   "docket": "2:22-cv-00073",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.840561/gov.uscourts.cacd.840561.12.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "c8969329a40ed6a7b1034d4180f5fbc666b931f931d7b124a18e0c4543bef870",
+   "approved_at": "2026-12-26T01:00:52Z",
+   "published_at": "2026-12-26T01:01:30Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-26T01:00:52Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "2:22-cv-00073-DSF-E",
+    "document": "12",
+    "filed": "2022-01-10",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 20,
+      "pageid": 119
+     },
+     "2": {
+      "page": 2,
+      "of": 20,
+      "pageid": 120
+     },
+     "3": {
+      "page": 3,
+      "of": 20,
+      "pageid": 121
+     },
+     "4": {
+      "page": 4,
+      "of": 20,
+      "pageid": 122
+     },
+     "5": {
+      "page": 5,
+      "of": 20,
+      "pageid": 123
+     },
+     "6": {
+      "page": 6,
+      "of": 20,
+      "pageid": 124
+     },
+     "7": {
+      "page": 7,
+      "of": 20,
+      "pageid": 125
+     },
+     "8": {
+      "page": 8,
+      "of": 20,
+      "pageid": 126
+     },
+     "9": {
+      "page": 9,
+      "of": 20,
+      "pageid": 127
+     },
+     "10": {
+      "page": 10,
+      "of": 20,
+      "pageid": 128
+     },
+     "11": {
+      "page": 11,
+      "of": 20,
+      "pageid": 129
+     },
+     "12": {
+      "page": 12,
+      "of": 20,
+      "pageid": 130
+     },
+     "13": {
+      "page": 13,
+      "of": 20,
+      "pageid": 131
+     },
+     "14": {
+      "page": 14,
+      "of": 20,
+      "pageid": 132
+     },
+     "15": {
+      "page": 15,
+      "of": 20,
+      "pageid": 133
+     },
+     "16": {
+      "page": 16,
+      "of": 20,
+      "pageid": 134
+     },
+     "17": {
+      "page": 17,
+      "of": 20,
+      "pageid": 135
+     },
+     "18": {
+      "page": 18,
+      "of": 20,
+      "pageid": 136
+     },
+     "19": {
+      "page": 19,
+      "of": 20,
+      "pageid": 137
+     },
+     "20": {
+      "page": 20,
+      "of": 20,
+      "pageid": 138
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
