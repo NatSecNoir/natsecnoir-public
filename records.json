@@ -1,5 +1,5 @@
 {
- "count": 842,
+ "count": 843,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -12130,6 +12130,49 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-12-order-regarding-the-acquisition-of-jupiter-syste-2b4574/source-5b0af0dd.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-27-itc-notice-certain-composite-intermediate-bulk-c-b03b84",
+   "status": "approved",
+   "ingested_at": "2026-12-27T02:03:01Z",
+   "title": "ITC Notice: Certain Composite Intermediate Bulk Containers, Inv. No. 337-TA-1434",
+   "issuing_body": "USITC",
+   "doc_type": "federal register notice",
+   "doc_date": "2025-07-07",
+   "docket": "Inv. No. 337-TA-1434",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-07-10/pdf/2025-12783.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "b03b84f075fb7304e65b10995bb9319e5c143614ca8c3dc814b4d6affceaea4f",
+   "approved_at": "2026-12-27T22:26:46Z",
+   "published_at": "2026-12-27T22:27:31Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T02:11:54Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-itc-notice-certain-composite-intermediate-bulk-c-b03b84/source-b47e0136.pdf",
    "files": [
     "meta.json",
     "summary.md"
