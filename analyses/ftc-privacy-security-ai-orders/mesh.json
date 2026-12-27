@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T22:25:51Z",
+  "last_changed": "2026-12-27T22:31:51Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1849,7 +1849,8 @@
             "label": "Ninth Circuit docket No. 26-7211",
             "url": "https://www.courtlistener.com/docket/75041252/united-states-of-america-v-musically-et-al/"
           }
-        ]
+        ],
+        "money_label": "$400M, pending appeal"
       },
       "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
       "old_keys": [
@@ -1862,7 +1863,7 @@
         "paragraph": null,
         "quote": ""
       },
-      "hand_edited": "2026-12-27T22:25:51Z"
+      "hand_edited": "2026-12-27T22:31:51Z"
     },
     {
       "key": "ftc-doj-dd7cbcdf",
@@ -6629,5 +6630,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T20:28:26Z"
+  "published_at": "2026-12-27T22:25:51Z"
 }
