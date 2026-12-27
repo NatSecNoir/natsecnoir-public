@@ -2,7 +2,7 @@
   "id": "2026-12-26-united-states-v-disney-worldwide-services-inc-co-ca82ce",
   "status": "approved",
   "ingested_at": "2026-12-26T16:04:25Z",
-  "title": "United States v. Disney Worldwide Services, Inc. (complaint)",
+  "title": "Disney’s YouTube Channels Put Children’s Data Behind Targeted Ads, U.S. Says",
   "issuing_body": "CD Cal",
   "doc_type": "complaint",
   "doc_date": "2025-09-02",
@@ -12,11 +12,11 @@
   ],
   "entities": [],
   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.985210/gov.uscourts.cacd.985210.1.0.pdf",
-  "source_copy_public": false,
+  "source_copy_public": true,
   "notes": "",
   "source_file": "source.pdf",
   "sha256": "ca82ce4e73a4c7daaa79ecdd022ab4eff86aa5c54186e4de0b52e9c6d0c63ca8",
-  "approved_at": "2026-12-26T16:05:03Z",
+  "approved_at": "2026-12-27T02:16:47Z",
   "published_at": "2026-12-26T16:05:36Z",
   "reason": "",
   "error": "",
@@ -120,5 +120,6 @@
         "pageid": 16
       }
     }
-  }
+  },
+  "copy_url": "https://docs.natsecnoir.com/records/2026-12-26-united-states-v-disney-worldwide-services-inc-co-ca82ce/source-aa5915bb.pdf"
 }

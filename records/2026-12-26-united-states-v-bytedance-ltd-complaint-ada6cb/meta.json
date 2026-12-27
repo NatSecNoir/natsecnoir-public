@@ -12,11 +12,11 @@
   ],
   "entities": [],
   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.935720/gov.uscourts.cacd.935720.1.0.pdf",
-  "source_copy_public": false,
+  "source_copy_public": true,
   "notes": "",
   "source_file": "source.pdf",
   "sha256": "ada6cb324d5f1edae2ab4990f7c87c5aa988345a4af11a963689d52d7384854d",
-  "approved_at": "2026-12-26T16:05:03Z",
+  "approved_at": "2026-12-27T02:15:50Z",
   "published_at": "2026-12-26T16:05:36Z",
   "reason": "",
   "error": "",
@@ -195,5 +195,6 @@
         "pageid": 31
       }
     }
-  }
+  },
+  "copy_url": "https://docs.natsecnoir.com/records/2026-12-26-united-states-v-bytedance-ltd-complaint-ada6cb/source-de2c0cef.pdf"
 }
