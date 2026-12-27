@@ -942,6 +942,10 @@ assert.ok(idxHtml.indexOf("/analyses/supply-chain-watch-lists/") < idxHtml.index
     case_links: [{ label: "Appeal docket", url: "https://www.courtlistener.com/docket/1/" }, { label: "Bad", url: "javascript:x" }] } }] },
     [{ id: "r1", url: "/records/r1/", title: "Complaint", doc_date: "2024-01-01" }]);
   assert.equal(d.status, "dismissed");
+  assert.equal(d.money, "");
+  const [m] = ftcRows({ entries: [{ key: "ftc-y", text: "No money.", fields: { money_label: "$400M, pending appeal",
+    documents: [{ record_id: "r1", kind: "complaint" }] } }] }, [{ id: "r1", url: "/records/r1/", title: "Complaint" }]);
+  assert.equal(m.money, "$400M, pending appeal", "the editor's Money wording wins over the figure read from the first line");
   assert.deepEqual(d.badges, [{ cls: "dismissed", label: "Dismissed", note: "appeal pending in related case" }]);
   assert.deepEqual(d.court_filings.map((k) => k.label), ["Appeal docket"]);
 }
