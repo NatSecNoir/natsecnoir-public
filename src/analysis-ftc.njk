@@ -80,6 +80,7 @@ eleventyComputed:
           {% endfor %}
           </ul>
         </div>
+        {% if row.court_filings.length %}<p class="case-link">Court filings: {% for k in row.court_filings %}<a href="{{ k.url }}" target="_blank" rel="noopener">{{ k.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
         {% if row.case_url %}<p class="case-link">FTC case page: <a href="{{ row.case_url }}" target="_blank" rel="noopener">ftc.gov</a></p>{% endif %}
       </td></tr>
     {% endfor %}

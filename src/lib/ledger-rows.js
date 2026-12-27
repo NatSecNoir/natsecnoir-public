@@ -314,7 +314,7 @@ function ftcPageLink(r, page) {
 
 function ftcBadges(f) {
   const out = [];
-  const status = f.case_status === "withdrawn" ? "withdrawn"
+  const status = f.case_status === "withdrawn" || f.case_status === "dismissed" ? f.case_status
     : (f.documents || []).some((d) => d.kind === "order" && d.stage === "final" && (d.status || "current") === "current")
       ? "final" : (f.documents || []).length ? "proposed" : "";
   if (status === "proposed" && f.awaiting_final) {
@@ -325,6 +325,7 @@ function ftcBadges(f) {
     out.push({ cls: "proposed", label: "Proposed", note: bits.join(" · ") });
   }
   if (status === "withdrawn") out.push({ cls: "withdrawn", label: "Withdrawn", note: "" });
+  if (status === "dismissed") out.push({ cls: "dismissed", label: "Dismissed", note: f.status_note || "" });
   if (f.order_type === "litigated" || f.order_type === "vacated") {
     out.push({ cls: f.order_type, label: f.order_type === "vacated" ? "Vacated" : "Litigated", note: "" });
   }
@@ -372,6 +373,7 @@ export function ftcRows(mesh, records) {
       id: e.key, date: f.date || docs[0].date, company, badges, status, topics,
       forum: f.forum_label || (f.forum === "administrative" ? "FTC" : ""), authority: f.authority || "",
       lines, money: ftcMoney(lines[0]), source_note, key_definitions: keyDefs, order_type: f.order_type || "",
+      court_filings: (f.case_links || []).filter((k) => k.label && /^https:\/\//.test(k.url || "")),
       case_url: e.case_url || "", documents: docs.filter((d) => !d.earlier), earlier: docs.filter((d) => d.earlier),
       record_url: (main || docs[0]).record_url, pdf_url: (main || docs[0]).pdf_url, links, placeholder: false,
       search: [company, ...topics.map((t) => t.label), f.authority, f.forum_label, ...lines, e.key,
@@ -385,7 +387,7 @@ export function ftcRows(mesh, records) {
       authority: "", lines: [], money: "", source_note: "", key_definitions: [], order_type: "", case_url: "",
       documents: [{ id: r.id, kind: "other", kind_label: "document", date: r.doc_date, title: r.title,
                     record_url: r.url, pdf_url: pdfOf(r) }], earlier: [], record_url: r.url, pdf_url: pdfOf(r),
-      placeholder: true, search: [r.title, r.docket].filter(Boolean).join(" ").toLowerCase() });
+      court_filings: [], placeholder: true, search: [r.title, r.docket].filter(Boolean).join(" ").toLowerCase() });
   }
   rows.sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.id.localeCompare(b.id));
   return rows;

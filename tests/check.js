@@ -932,4 +932,15 @@ assert.ok(idxHtml.indexOf("/analyses/supply-chain-watch-lists/") < idxHtml.index
   assert.match(listSC, /Select Committee on China/, "the list slug has its label");
 }
 
+// A dismissed case (editor 2026-12-27): its own badge and note, no Proposed badge, and https court-filing links only.
+{
+  const [d] = ftcRows({ entries: [{ key: "ftc-x", text: "No order.", fields: { company: "X", case_status: "dismissed",
+    status_note: "appeal pending in related case", documents: [{ record_id: "r1", kind: "complaint", date: "2024-01-01" }],
+    case_links: [{ label: "Appeal docket", url: "https://www.courtlistener.com/docket/1/" }, { label: "Bad", url: "javascript:x" }] } }] },
+    [{ id: "r1", url: "/records/r1/", title: "Complaint", doc_date: "2024-01-01" }]);
+  assert.equal(d.status, "dismissed");
+  assert.deepEqual(d.badges, [{ cls: "dismissed", label: "Dismissed", note: "appeal pending in related case" }]);
+  assert.deepEqual(d.court_filings.map((k) => k.label), ["Appeal docket"]);
+}
+
 console.log("site check: ok");
