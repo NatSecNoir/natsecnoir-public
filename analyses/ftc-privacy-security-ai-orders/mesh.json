@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T02:23:48Z",
+  "last_changed": "2026-12-27T18:15:56Z",
   "schema_version": 1,
   "entries": [
     {
@@ -5448,39 +5448,52 @@
       "label": "D-Link Systems, Inc.",
       "date": "2026-12-26T02:25:40Z",
       "updates": [
-        "2026-12-27T02:17:51Z"
+        "2026-12-27T02:17:51Z",
+        "2026-12-27T18:15:56Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nKeep protected discovery material secure and limit access to authorized persons.\nUse protected material only to prosecute, defend, or settle this litigation.\nReturn or destroy protected material within 60 days after final disposition and certify that no copies were retained, subject to counsel archival-copy exceptions.",
+      "text": "No money.\nMaintain a comprehensive software security program for Covered Devices, including annual risk reviews, secure development safeguards, vulnerability handling, automatic firmware updates, end-of-life notices, and biennial security training.\nObtain an initial and biennial independent third-party assessment of the software security program or Approved Standard, with specified qualifications and reporting requirements.\nDisclose material facts and provide necessary information and materials to the independent assessor.\nStop selling, distributing, or hosting the specified IP Camera setup wizard software containing the representations in Exhibit C.\nWithin 60 days, notify registered consumers with instructions for updating their Covered Devices with the latest firmware update.\nLasts 20 years after entry, unless D-Link stops marketing, distributing, or selling Covered Devices.",
       "definitions": [],
       "fields": {
         "company": "D-Link Systems, Inc.",
-        "date": "2017-01-05",
+        "date": "2019-08-06",
         "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "",
+        "requires_source": "order",
         "record_id": "2026-12-26-federal-trade-commission-v-d-link-corporation-co-cef8d0",
         "documents": [
           {
             "record_id": "2026-12-26-federal-trade-commission-v-d-link-corporation-co-cef8d0",
             "kind": "complaint",
             "date": "2017-01-05"
+          },
+          {
+            "record_id": "2026-12-27-federal-trade-commission-v-d-link-corporation-2faa4e",
+            "kind": "order",
+            "date": "2019-08-06",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2017-01-05",
         "authority": "FTC Act § 5 (deception, unfairness)",
         "authority_source": "complaint",
         "forum_label": "N.D. Cal.",
-        "key_definitions": [],
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-26-federal-trade-commission-v-d-link-corporation-co-cef8d0"
+      "record_id": "2026-12-27-federal-trade-commission-v-d-link-corporation-2faa4e",
+      "citation": {
+        "record_id": "2026-12-27-federal-trade-commission-v-d-link-corporation-2faa4e",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     },
     {
       "key": "ftc-ed-mich-2-22-cv-11120",
