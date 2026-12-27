@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T18:17:11Z",
+  "last_changed": "2026-12-27T18:17:21Z",
   "schema_version": 1,
   "entries": [
     {
@@ -3046,11 +3046,12 @@
       "updates": [
         "2026-12-26T16:06:12Z",
         "2026-12-26T20:14:18Z",
-        "2026-12-27T02:17:51Z"
+        "2026-12-27T02:17:51Z",
+        "2026-12-27T18:17:21Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Suspended $7 million civil penalty judgment based on the defendants’ inability to pay.\nDo not violate the Telemarketing Sales Rule.\nDo not collect or sell covered consumer information in connection with lead generation.",
+      "text": "Civil penalty judgment of $7 million, suspended based on the defendants’ inability to pay.\nDo not violate the Telemarketing Sales Rule.\nDo not collect or sell covered consumer information in connection with lead generation.",
       "definitions": [],
       "fields": {
         "company": "Response Tree LLC",
@@ -3063,7 +3064,7 @@
         "authorities": [
           "tsr"
         ],
-        "requires_source": "",
+        "requires_source": "announcement",
         "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
         "documents": [
           {
@@ -3083,7 +3084,13 @@
       "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
       "old_keys": [
         "ftc-doj-0b9cee87"
-      ]
+      ],
+      "citation": {
+        "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     },
     {
       "key": "ftc-doj-f8bacbbe",
@@ -6600,5 +6607,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T18:16:56Z"
+  "published_at": "2026-12-27T18:17:12Z"
 }
