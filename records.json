@@ -1,5 +1,5 @@
 {
- "count": 755,
+ "count": 758,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -5290,6 +5290,114 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-27-united-states-v-amazon-com-inc-00a256",
+   "status": "approved",
+   "ingested_at": "2026-12-27T02:22:47Z",
+   "title": "UNITED STATES v. AMAZON.COM INC.",
+   "issuing_body": "D DC",
+   "doc_type": "proposed court order",
+   "doc_date": "2026-06-29",
+   "docket": "1:26-cv-02305",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.294023/gov.uscourts.dcd.294023.2.1.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "00a2562764a35ded682b02d3868b1b1bf41b7741b20bfdeef528327b3b07eaf1",
+   "approved_at": "2026-12-27T02:23:00Z",
+   "published_at": "2026-12-27T02:24:25Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T02:23:00Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "1:26-cv-02305",
+    "document": "2-1",
+    "filed": "2026-06-29",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 15
+     },
+     "2": {
+      "page": 2,
+      "of": 15
+     },
+     "3": {
+      "page": 3,
+      "of": 15
+     },
+     "4": {
+      "page": 4,
+      "of": 15
+     },
+     "5": {
+      "page": 5,
+      "of": 15
+     },
+     "6": {
+      "page": 6,
+      "of": 15
+     },
+     "7": {
+      "page": 7,
+      "of": 15
+     },
+     "8": {
+      "page": 8,
+      "of": 15
+     },
+     "9": {
+      "page": 9,
+      "of": 15
+     },
+     "10": {
+      "page": 10,
+      "of": 15
+     },
+     "11": {
+      "page": 11,
+      "of": 15
+     },
+     "12": {
+      "page": 12,
+      "of": 15
+     },
+     "13": {
+      "page": 13,
+      "of": 15
+     },
+     "14": {
+      "page": 14,
+      "of": 15
+     },
+     "15": {
+      "page": 15,
+      "of": 15
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
@@ -31876,6 +31984,146 @@
    ]
   },
   {
+   "id": "2026-12-27-united-states-v-twitter-inc-6645ba",
+   "status": "approved",
+   "ingested_at": "2026-12-27T02:21:52Z",
+   "title": "United States v. Twitter, Inc.",
+   "issuing_body": "ND Cal",
+   "doc_type": "court order",
+   "doc_date": "2022-05-26",
+   "docket": "3:22-cv-03070",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.396016/gov.uscourts.cand.396016.11.0.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "6645bad22bae60da05b82e01ee74eb21e41124cb3b55f2f545ac173dcfcf4555",
+   "approved_at": "2026-12-27T02:22:13Z",
+   "published_at": "2026-12-27T02:24:25Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T02:22:13Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "3:22-cv-03070-TSH",
+    "document": "11",
+    "filed": "2022-05-26",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 23
+     },
+     "2": {
+      "page": 2,
+      "of": 23
+     },
+     "3": {
+      "page": 3,
+      "of": 23
+     },
+     "4": {
+      "page": 4,
+      "of": 23
+     },
+     "5": {
+      "page": 5,
+      "of": 23
+     },
+     "6": {
+      "page": 6,
+      "of": 23
+     },
+     "7": {
+      "page": 7,
+      "of": 23
+     },
+     "8": {
+      "page": 8,
+      "of": 23
+     },
+     "9": {
+      "page": 9,
+      "of": 23
+     },
+     "10": {
+      "page": 10,
+      "of": 23
+     },
+     "11": {
+      "page": 11,
+      "of": 23
+     },
+     "12": {
+      "page": 12,
+      "of": 23
+     },
+     "13": {
+      "page": 13,
+      "of": 23
+     },
+     "14": {
+      "page": 14,
+      "of": 23
+     },
+     "15": {
+      "page": 15,
+      "of": 23
+     },
+     "16": {
+      "page": 16,
+      "of": 23
+     },
+     "17": {
+      "page": 17,
+      "of": 23
+     },
+     "18": {
+      "page": 18,
+      "of": 23
+     },
+     "19": {
+      "page": 19,
+      "of": 23
+     },
+     "20": {
+      "page": 20,
+      "of": 23
+     },
+     "21": {
+      "page": 21,
+      "of": 23
+     },
+     "22": {
+      "page": 22,
+      "of": 23
+     },
+     "23": {
+      "page": 23,
+      "of": 23
+     }
+    }
+   },
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-12-26-united-states-v-twitter-inc-complaint-ab7048",
    "status": "approved",
    "ingested_at": "2026-12-26T15:57:21Z",
@@ -37598,6 +37846,185 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-10-03-clarity-telecom-llc-letter-of-agreement-team-tel-e27ff1/source-e27ff1b9.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
+   "id": "2026-12-27-federal-trade-commission-v-d-link-corporation-2faa4e",
+   "status": "approved",
+   "ingested_at": "2026-12-27T02:20:30Z",
+   "title": "Federal Trade Commission v. D-Link Corporation",
+   "issuing_body": "ND Cal",
+   "doc_type": "court order",
+   "doc_date": "2019-08-06",
+   "docket": "3:17-cv-00039",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.306621/gov.uscourts.cand.306621.276.0_1.pdf",
+   "source_copy_public": false,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "2faa4e5bd11ea8dd43b3842d86fa5613838ae0bc72fc169e6f4b79f3fb47d09c",
+   "approved_at": "2026-12-27T02:21:22Z",
+   "published_at": "2026-12-27T02:24:25Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T02:21:22Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "3:17-cv-00039-JD",
+    "document": "276",
+    "filed": "2019-08-06",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 32
+     },
+     "2": {
+      "page": 2,
+      "of": 32
+     },
+     "3": {
+      "page": 3,
+      "of": 32
+     },
+     "4": {
+      "page": 4,
+      "of": 32
+     },
+     "5": {
+      "page": 5,
+      "of": 32
+     },
+     "6": {
+      "page": 6,
+      "of": 32
+     },
+     "7": {
+      "page": 7,
+      "of": 32
+     },
+     "8": {
+      "page": 8,
+      "of": 32
+     },
+     "9": {
+      "page": 9,
+      "of": 32
+     },
+     "10": {
+      "page": 10,
+      "of": 32
+     },
+     "11": {
+      "page": 11,
+      "of": 32
+     },
+     "12": {
+      "page": 12,
+      "of": 32
+     },
+     "13": {
+      "page": 13,
+      "of": 32
+     },
+     "14": {
+      "page": 14,
+      "of": 32
+     },
+     "15": {
+      "page": 15,
+      "of": 32
+     },
+     "16": {
+      "page": 16,
+      "of": 32
+     },
+     "17": {
+      "page": 17,
+      "of": 32
+     },
+     "18": {
+      "page": 18,
+      "of": 32
+     },
+     "19": {
+      "page": 19,
+      "of": 32
+     },
+     "20": {
+      "page": 20,
+      "of": 32
+     },
+     "21": {
+      "page": 21,
+      "of": 32
+     },
+     "22": {
+      "page": 22,
+      "of": 32
+     },
+     "23": {
+      "page": 23,
+      "of": 32
+     },
+     "24": {
+      "page": 24,
+      "of": 32
+     },
+     "25": {
+      "page": 25,
+      "of": 32
+     },
+     "26": {
+      "page": 26,
+      "of": 32
+     },
+     "27": {
+      "page": 27,
+      "of": 32
+     },
+     "28": {
+      "page": 28,
+      "of": 32
+     },
+     "29": {
+      "page": 29,
+      "of": 32
+     },
+     "30": {
+      "page": 30,
+      "of": 32
+     },
+     "31": {
+      "page": 31,
+      "of": 32
+     },
+     "32": {
+      "page": 31,
+      "of": 31,
+      "case": "3:17-cv-00039-JSC",
+      "document": "1-1",
+      "filed": "2017-01-05"
+     }
+    }
+   },
    "files": [
     "meta.json",
     "summary.md"
