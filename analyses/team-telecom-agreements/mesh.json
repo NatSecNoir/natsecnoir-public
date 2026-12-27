@@ -3908,11 +3908,36 @@
         "paragraph": null,
         "quote": ""
       }
+    },
+    {
+      "key": "2026-12-15-eaglecrest-cub-gp-inc-letter-of-agreement-team-t-0969ea",
+      "kind": "ingest",
+      "label": "EagleCrest CUB GP Inc.",
+      "date": "2026-12-27T18:15:29Z",
+      "updates": [],
+      "source": "run",
+      "nsd": null,
+      "text": "The licensee implemented robust security policies meeting or exceeding industry standards.\nThe licensee complied with the other terms of the mitigation agreement.\nThe licensee provided required deliverables in a timely manner.",
+      "definitions": [],
+      "fields": {
+        "transaction_type": "PDR",
+        "agencies": [
+          "DOJ"
+        ],
+        "country": ""
+      },
+      "record_id": "2026-12-15-eaglecrest-cub-gp-inc-letter-of-agreement-team-t-0969ea",
+      "citation": {
+        "record_id": "2026-12-15-eaglecrest-cub-gp-inc-letter-of-agreement-team-t-0969ea",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     }
   ],
   "sources": {},
   "manifest": [],
   "published_at": "2026-12-08T18:25:26Z",
-  "currency_date": "2026-12-08",
-  "last_changed": "2026-12-08T18:22:17Z"
+  "currency_date": "2026-12-27",
+  "last_changed": "2026-12-27T18:15:29Z"
 }
