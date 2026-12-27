@@ -12,11 +12,11 @@
   ],
   "entities": [],
   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.294023/gov.uscourts.dcd.294023.1.0.pdf",
-  "source_copy_public": false,
+  "source_copy_public": true,
   "notes": "",
   "source_file": "source.pdf",
   "sha256": "f298b1b5cbd1fb3812f3355a604693d8f475ed9017dfcd2684464dfc147fa575",
-  "approved_at": "2026-12-26T16:05:03Z",
+  "approved_at": "2026-12-27T02:15:15Z",
   "published_at": "2026-12-26T16:05:36Z",
   "reason": "",
   "error": "",
@@ -92,5 +92,6 @@
         "of": 13
       }
     }
-  }
+  },
+  "copy_url": "https://docs.natsecnoir.com/records/2026-12-26-united-states-v-amazon-com-inc-complaint-f298b1/source-fda3fb9e.pdf"
 }
