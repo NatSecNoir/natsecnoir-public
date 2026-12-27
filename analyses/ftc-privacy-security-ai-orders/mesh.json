@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T18:16:05Z",
+  "last_changed": "2026-12-27T18:16:22Z",
   "schema_version": 1,
   "entries": [
     {
@@ -304,11 +304,12 @@
         "2026-12-26T16:06:12Z",
         "2026-12-26T19:35:03Z",
         "2026-12-27T02:17:51Z",
-        "2026-12-27T02:23:48Z"
+        "2026-12-27T02:23:48Z",
+        "2026-12-27T18:16:22Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $2.25 million.\nPermanently provide identity-theft victims, without charge and after verification, copies of specified application and business transaction records.\nPost website information explaining how identity-theft victims can request records related to fraudulent transactions or accounts.\nNotify certain eligible identity-theft victims about potentially available records and how to request them.\nSend records to eligible identity-theft victims who respond as required.\nLasts five years for the requirement to provide the Order to certain third parties.",
+      "text": "Civil penalty of two million two hundred and fifty thousand dollars ($2,250,000), payable to the United States Treasury.\nWithin 30 days of a verified request, provide identity theft victims, or authorized law enforcement, free copies of application and business transaction records related to the alleged identity theft.\nFor three years, post website notice explaining how identity theft victims can request those records electronically or by mail.\nWithin 120 days after entry, notify eligible prior requesters with valid contact information about potentially available records and how to request them.\nWithin 180 days after entry, send available records to eligible victims who complete the required request process and provide the required contact information.\nLasts 10 years after entry by the court.",
       "definitions": [],
       "fields": {
         "company": "Amazon.com Inc.",
@@ -321,7 +322,7 @@
         "authorities": [
           "fcra"
         ],
-        "requires_source": "",
+        "requires_source": "order",
         "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
         "documents": [
           {
@@ -349,10 +350,16 @@
         "forum_label": "D.D.C.",
         "key_definitions": []
       },
-      "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
+      "record_id": "2026-12-27-united-states-v-amazon-com-inc-00a256",
       "old_keys": [
         "ftc-doj-0e4bce51"
-      ]
+      ],
+      "citation": {
+        "record_id": "2026-12-27-united-states-v-amazon-com-inc-00a256",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     },
     {
       "key": "ftc-doj-26df8a5a",
@@ -6579,5 +6586,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T18:15:57Z"
+  "published_at": "2026-12-27T18:16:06Z"
 }
