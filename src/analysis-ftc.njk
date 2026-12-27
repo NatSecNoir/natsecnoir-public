@@ -47,7 +47,7 @@ eleventyComputed:
     {% for row in l.rows %}
       <tr class="row{% if row.status == 'withdrawn' %} withdrawn{% endif %}" data-search="{{ row.search }}">
         <td class="date">{{ row.date }}</td>
-        <td><button class="expand" aria-expanded="false" aria-label="Show details">+</button> {{ row.company }}{% if row.badges.length %}<span class="foldnote">{% for b in row.badges %}<span class="b-{{ b.cls }}">{{ b.label }}</span>{% if b.note %} {{ b.note }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</span>{% endif %}</td>
+        <td><button class="expand" aria-expanded="false" aria-label="Show details">+</button> {{ row.company }}{% if row.badges.length %}<span class="foldnote">{% for b in row.badges %}<span class="b-{{ b.cls }}">{{ b.label }}</span>{% if b.note %}{% if b.cls == 'dismissed' %} ·{% endif %} {{ b.note }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</span>{% endif %}</td>
         <td>{% if row.placeholder or not row.forum %}<span class="pending">pending</span>{% else %}{{ row.forum }}{% endif %}</td>
         <td>{% if row.placeholder or not row.authority %}<span class="pending">pending</span>{% else %}{{ row.authority }}{% endif %}</td>
         <td class="c-topics">{% if row.placeholder %}<span class="pending">pending</span>{% else %}{% for t in row.topics %}{{ t.label }}{% if not loop.last %} · {% endif %}{% endfor %}{% if not row.topics.length %}—{% endif %}{% endif %}</td>
