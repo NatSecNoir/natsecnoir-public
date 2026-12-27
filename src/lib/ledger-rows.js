@@ -372,7 +372,7 @@ export function ftcRows(mesh, records) {
     rows.push({
       id: e.key, date: f.date || docs[0].date, company, badges, status, topics,
       forum: f.forum_label || (f.forum === "administrative" ? "FTC" : ""), authority: f.authority || "",
-      lines, money: ftcMoney(lines[0]), source_note, key_definitions: keyDefs, order_type: f.order_type || "",
+      lines, money: f.money_label || ftcMoney(lines[0]), source_note, key_definitions: keyDefs, order_type: f.order_type || "",
       court_filings: (f.case_links || []).filter((k) => k.label && /^https:\/\//.test(k.url || "")),
       case_url: e.case_url || "", documents: docs.filter((d) => !d.earlier), earlier: docs.filter((d) => d.earlier),
       record_url: (main || docs[0]).record_url, pdf_url: (main || docs[0]).pdf_url, links, placeholder: false,
