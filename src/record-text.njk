@@ -15,6 +15,10 @@ eleventyComputed:
   <div class="crumb"><a href="/">The file</a> › <a href="{{ r.url }}">{{ r.title }}</a> › {{ "Transcript" if t.layout == "transcript" else "Full text" }}</div>
   <span class="k cat">{{ r.doc_type or "Record" }}{% if r.issuing_body %} · {{ r.issuing_body }}{% endif %}</span>
   <h1>{{ r.title }}</h1>
+  <p class="note report-note">This text was extracted by machine and may contain errors. Check it against the source.
+    <a class="report-link" href="#" data-user="corrections" data-domain="natsecnoir.com" data-subject="Text error: {{ r.url }}" hidden>Report an error</a>
+    <noscript>Report an error to corrections at natsecnoir dot com.</noscript></p>
+  <script src="/js/report.js" defer></script>
   {% if t.layout == "transcript" %}
   <p class="notice unofficial">Unofficial transcript prepared by NatSec Noir from the court's public recording. The recording is authoritative.</p>
   <p class="note mono">Page numbers follow the transcript PDF{% if t.corrected %}; {{ t.corrected }} page{{ "s" if t.corrected != 1 }} corrected by hand{% endif %}.{% if r.source_url %} <a href="{{ r.source_url }}">Listen to the argument{% if r.sourceHost %} · {{ r.sourceHost }}{% endif %} ↗</a>{% endif %}</p>
