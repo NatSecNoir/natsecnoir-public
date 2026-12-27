@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T18:18:00Z",
+  "last_changed": "2026-12-27T20:28:26Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1795,7 +1795,7 @@
       ],
       "source": "run",
       "nsd": null,
-      "text": "$300 million immediately and an additional $100 million upon entry of an order vacating a prior consent decree.\nThe text states that TikTok implemented measures to strengthen safeguards for younger users, improve age-related controls, and enhance parental oversight.\nThe document does not state additional specific order obligations.\nThe document does not state how long the order lasts.",
+      "text": "$300 million immediately and an additional $100 million upon entry of an order vacating a prior consent decree.\r\nThe text states that TikTok implemented measures to strengthen safeguards for younger users, improve age-related controls, and enhance parental oversight.\r\nThe document does not state additional specific order obligations.\r\nThe document does not state how long the order lasts.",
       "definitions": [],
       "fields": {
         "company": "TikTok and ByteDance",
@@ -1842,7 +1842,8 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "hand_edited": "2026-12-27T20:28:26Z"
     },
     {
       "key": "ftc-doj-dd7cbcdf",
@@ -6609,5 +6610,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T18:17:40Z"
+  "published_at": "2026-12-27T18:18:00Z"
 }
