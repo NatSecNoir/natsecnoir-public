@@ -366,6 +366,10 @@ export function ftcRows(mesh, records) {
     const linkOf = (d) => ({ label: d.kind === "order" && d.stage === "proposed" ? "proposed order" : d.kind_label,
                              record_url: d.record_url, pdf_url: d.pdf_url });
     const links = [complaint, main].filter((d, i, a) => d && a.indexOf(d) === i).map(linkOf);
+    // A court filing the editor also wants in the Links column carries its short label in `column`.
+    for (const k of f.case_links || []) {
+      if (k.column && /^https:\/\//.test(k.url || "")) links.push({ label: k.column, record_url: k.url, pdf_url: "" });
+    }
     const company = f.company || e.label || docs[0].title;
     const source_note = f.requires_source && f.requires_source !== "order" && f.requires_source !== "editor"
       ? `${FTC_SOURCE_NOTE[f.requires_source] || `From the ${f.requires_source}`}; the order's text is not in yet.` : "";
