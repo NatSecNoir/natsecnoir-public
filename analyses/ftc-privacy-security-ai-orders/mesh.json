@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T22:31:51Z",
+  "last_changed": "2026-12-27T22:41:53Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1850,7 +1850,7 @@
             "url": "https://www.courtlistener.com/docket/75041252/united-states-of-america-v-musically-et-al/"
           }
         ],
-        "money_label": "$400M, pending appeal"
+        "money_label": "$300M; $100M pending appeal"
       },
       "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
       "old_keys": [
@@ -1863,7 +1863,7 @@
         "paragraph": null,
         "quote": ""
       },
-      "hand_edited": "2026-12-27T22:31:51Z"
+      "hand_edited": "2026-12-27T22:41:53Z"
     },
     {
       "key": "ftc-doj-dd7cbcdf",
@@ -6630,5 +6630,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T22:25:51Z"
+  "published_at": "2026-12-27T22:31:51Z"
 }
