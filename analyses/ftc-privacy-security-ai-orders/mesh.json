@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T18:16:55Z",
+  "last_changed": "2026-12-27T18:17:11Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2981,11 +2981,12 @@
         "2026-12-26T15:44:25Z",
         "2026-12-26T16:06:12Z",
         "2026-12-26T20:14:31Z",
-        "2026-12-27T02:17:51Z"
+        "2026-12-27T02:17:51Z",
+        "2026-12-27T18:17:11Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nThe complaint seeks monetary civil penalties and a permanent injunction, but the provided document does not state that an order imposed either.\nNo specific privacy, data-security, or AI obligation is described in the provided document.",
+      "text": "$10 million civil penalty judgment, suspended based on XCast’s inability to pay.\nDo not violate the Telemarketing Sales Rule.\nScreen customers and transmitted calls to identify potential illegal telemarketing.",
       "definitions": [],
       "fields": {
         "company": "XCast Labs, Inc.",
@@ -2998,7 +2999,7 @@
         "authorities": [
           "tsr"
         ],
-        "requires_source": "",
+        "requires_source": "announcement",
         "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
         "documents": [
           {
@@ -3025,11 +3026,17 @@
         "key_definitions": [],
         "awaiting_final": true
       },
-      "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
+      "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
       "old_keys": [
         "ftc-doj-d7e10189",
         "ftc-doj-62f66bdb"
-      ]
+      ],
+      "citation": {
+        "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     },
     {
       "key": "ftc-cd-cal-8-24-cv-00001",
@@ -6593,5 +6600,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T18:16:22Z"
+  "published_at": "2026-12-27T18:16:56Z"
 }
