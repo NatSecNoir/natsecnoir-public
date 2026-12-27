@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T18:17:21Z",
+  "last_changed": "2026-12-27T18:17:40Z",
   "schema_version": 1,
   "entries": [
     {
@@ -5278,11 +5278,12 @@
       "label": "Ruby Corp.",
       "date": "2026-12-25T17:09:10Z",
       "updates": [
-        "2026-12-27T02:17:51Z"
+        "2026-12-27T02:17:51Z",
+        "2026-12-27T18:17:40Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nThe document is a complaint requesting a permanent injunction, not an issued order; it states no binding privacy or data-security obligations.\nNo duration is stated.",
+      "text": "",
       "definitions": [],
       "fields": {
         "company": "Ruby Corp.",
@@ -6607,5 +6608,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T18:17:12Z"
+  "published_at": "2026-12-27T18:17:21Z"
 }
