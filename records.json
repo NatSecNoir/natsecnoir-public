@@ -1,5 +1,5 @@
 {
- "count": 769,
+ "count": 770,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -14956,6 +14956,49 @@
     "summary.md",
     "text.json",
     "document.json"
+   ]
+  },
+  {
+   "id": "2026-12-27-itc-notice-of-final-determination-violation-foun-26308e",
+   "status": "approved",
+   "ingested_at": "2026-12-27T02:03:50Z",
+   "title": "ITC Notice of Final Determination (Violation Found): Certain Liquid Transfer Devices with an Integral Vial Adapter, Inv. No. 337-TA-1362",
+   "issuing_body": "USITC",
+   "doc_type": "federal register notice",
+   "doc_date": "2025-02-03",
+   "docket": "Inv. No. 337-TA-1362",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-02-07/pdf/2025-02336.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "26308efa25db3411ba5428abe50ff9c495d5e3a10d5c6561b2665d02cb5c87e2",
+   "approved_at": "2026-12-27T22:15:38Z",
+   "published_at": "2026-12-27T22:16:22Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T02:15:07Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-itc-notice-of-final-determination-violation-foun-26308e/source-0cbae353.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
