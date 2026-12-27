@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T20:28:26Z",
+  "last_changed": "2026-12-27T22:25:51Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1795,18 +1795,18 @@
       ],
       "source": "run",
       "nsd": null,
-      "text": "$300 million immediately and an additional $100 million upon entry of an order vacating a prior consent decree.\r\nThe text states that TikTok implemented measures to strengthen safeguards for younger users, improve age-related controls, and enhance parental oversight.\r\nThe document does not state additional specific order obligations.\r\nThe document does not state how long the order lasts.",
+      "text": "No court order imposes requirements in the 2024 case (C.D. Cal. No. 2:24-cv-06535). It was dismissed with prejudice on August 24, 2026, by the parties' stipulation.\nThe Justice Department announced a settlement of $300 million paid immediately and another $100 million upon entry of an order vacating the 2019 consent order against Musical.ly, TikTok's predecessor.\nOn September 21, 2026, the district court denied without prejudice the government's motion to vacate the 2019 order (C.D. Cal. No. 2:19-cv-01439).\nThe government has appealed that denial to the Ninth Circuit (No. 26-7211). Its opening brief is due February 15, 2027.",
       "definitions": [],
       "fields": {
         "company": "TikTok and ByteDance",
         "date": "2026-08-21",
-        "order_type": "vacated",
+        "order_type": "",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "announcement",
+        "requires_source": "editor",
         "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
         "documents": [
           {
@@ -1825,12 +1825,31 @@
             "date": "2026-08-21"
           }
         ],
-        "case_status": "proposed",
-        "proposed_date": "2026-08-21",
+        "case_status": "dismissed",
+        "proposed_date": "",
         "authority": "COPPA Rule",
         "authority_source": "complaint",
         "forum_label": "C.D. Cal.",
-        "key_definitions": []
+        "key_definitions": [],
+        "status_note": "appeal pending in related case",
+        "case_links": [
+          {
+            "label": "Motion to vacate (Justice Department)",
+            "url": "https://www.courtlistener.com/docket/14573346/12/united-states-v-musically/"
+          },
+          {
+            "label": "Denial of the motion",
+            "url": "https://www.courtlistener.com/docket/14573346/22/united-states-v-musically/"
+          },
+          {
+            "label": "Notice of appeal",
+            "url": "https://www.courtlistener.com/docket/14573346/26/united-states-v-musically/"
+          },
+          {
+            "label": "Ninth Circuit docket No. 26-7211",
+            "url": "https://www.courtlistener.com/docket/75041252/united-states-of-america-v-musically-et-al/"
+          }
+        ]
       },
       "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
       "old_keys": [
@@ -1843,7 +1862,7 @@
         "paragraph": null,
         "quote": ""
       },
-      "hand_edited": "2026-12-27T20:28:26Z"
+      "hand_edited": "2026-12-27T22:25:51Z"
     },
     {
       "key": "ftc-doj-dd7cbcdf",
@@ -6610,5 +6629,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T18:18:00Z"
+  "published_at": "2026-12-27T20:28:26Z"
 }
