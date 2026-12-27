@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-26",
-  "last_changed": "2026-12-26T20:14:31Z",
+  "last_changed": "2026-12-27T02:17:51Z",
   "schema_version": 1,
   "entries": [
     {
@@ -302,7 +302,8 @@
       "updates": [
         "2026-12-26T16:06:12Z",
         "2026-12-26T16:06:12Z",
-        "2026-12-26T19:35:03Z"
+        "2026-12-26T19:35:03Z",
+        "2026-12-27T02:17:51Z"
       ],
       "source": "run",
       "nsd": null,
@@ -319,16 +320,9 @@
         "authorities": [
           "fcra"
         ],
-        "requires_source": "order",
+        "requires_source": "",
         "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
         "documents": [
-          {
-            "record_id": "2026-12-26-united-states-v-amazon-com-inc-c4972e",
-            "kind": "order",
-            "date": "2026-06-29",
-            "stage": "proposed",
-            "status": "current"
-          },
           {
             "record_id": "2026-12-26-united-states-v-amazon-com-inc-complaint-f298b1",
             "kind": "complaint",
@@ -347,13 +341,7 @@
         "forum_label": "D.D.C.",
         "key_definitions": []
       },
-      "record_id": "2026-12-26-united-states-v-amazon-com-inc-c4972e",
-      "citation": {
-        "record_id": "2026-12-26-united-states-v-amazon-com-inc-c4972e",
-        "page": 1,
-        "paragraph": null,
-        "quote": ""
-      },
+      "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
       "old_keys": [
         "ftc-doj-0e4bce51"
       ]
@@ -1786,7 +1774,8 @@
       "updates": [
         "2026-12-26T15:44:25Z",
         "2026-12-26T16:06:12Z",
-        "2026-12-26T16:06:12Z"
+        "2026-12-26T16:06:12Z",
+        "2026-12-27T02:17:51Z"
       ],
       "source": "run",
       "nsd": null,
@@ -1801,7 +1790,7 @@
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "order",
+        "requires_source": "",
         "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
         "documents": [
           {
@@ -1818,29 +1807,16 @@
             "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
             "kind": "announcement",
             "date": "2026-08-21"
-          },
-          {
-            "record_id": "2026-12-26-united-states-v-bytedance-ltd-82767c",
-            "kind": "order",
-            "date": "2026-08-21",
-            "stage": "final",
-            "status": "current"
           }
         ],
-        "case_status": "final",
+        "case_status": "proposed",
         "proposed_date": "2026-08-21",
         "authority": "COPPA Rule",
         "authority_source": "complaint",
         "forum_label": "C.D. Cal.",
         "key_definitions": []
       },
-      "record_id": "2026-12-26-united-states-v-bytedance-ltd-82767c",
-      "citation": {
-        "record_id": "2026-12-26-united-states-v-bytedance-ltd-82767c",
-        "page": null,
-        "paragraph": null,
-        "quote": ""
-      },
+      "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
       "old_keys": [
         "ftc-doj-632659d9",
         "ftc-doj-6669e871"
@@ -2839,7 +2815,8 @@
       "updates": [
         "2026-12-26T15:44:25Z",
         "2026-12-26T16:06:12Z",
-        "2026-12-26T20:14:23Z"
+        "2026-12-26T20:14:23Z",
+        "2026-12-27T02:17:51Z"
       ],
       "source": "run",
       "nsd": null,
@@ -2847,7 +2824,7 @@
       "definitions": [],
       "fields": {
         "company": "Twitter Inc.",
-        "date": "2023-12-08",
+        "date": "2022-05-25",
         "order_type": "litigated",
         "forum": "court",
         "topics": [
@@ -2855,7 +2832,7 @@
           "security"
         ],
         "authorities": [],
-        "requires_source": "order",
+        "requires_source": "",
         "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
         "documents": [
           {
@@ -2872,29 +2849,17 @@
             "record_id": "2026-12-26-united-states-v-twitter-inc-complaint-ab7048",
             "kind": "complaint",
             "date": "2022-05-25"
-          },
-          {
-            "record_id": "2026-12-26-united-states-v-twitter-inc-703c41",
-            "kind": "order",
-            "date": "2023-12-08",
-            "stage": "final",
-            "status": "current"
           }
         ],
-        "case_status": "final",
+        "case_status": "proposed",
         "proposed_date": "2022-05-25",
         "authority": "FTC Act § 5(l) (order violation); FTC Act § 5 (deception)",
         "authority_source": "complaint",
         "forum_label": "N.D. Cal.",
-        "key_definitions": []
+        "key_definitions": [],
+        "awaiting_final": true
       },
-      "record_id": "2026-12-26-united-states-v-twitter-inc-703c41",
-      "citation": {
-        "record_id": "2026-12-26-united-states-v-twitter-inc-703c41",
-        "page": 4,
-        "paragraph": null,
-        "quote": ""
-      },
+      "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
       "old_keys": [
         "ftc-doj-d523df23",
         "ftc-doj-780e1217"
@@ -2953,7 +2918,8 @@
       "updates": [
         "2026-12-26T15:44:25Z",
         "2026-12-26T16:06:12Z",
-        "2026-12-26T20:14:31Z"
+        "2026-12-26T20:14:31Z",
+        "2026-12-27T02:17:51Z"
       ],
       "source": "run",
       "nsd": null,
@@ -2961,7 +2927,7 @@
       "definitions": [],
       "fields": {
         "company": "XCast Labs, Inc.",
-        "date": "2024-09-19",
+        "date": "2024-01-02",
         "order_type": "consent",
         "forum": "court",
         "topics": [
@@ -2970,7 +2936,7 @@
         "authorities": [
           "tsr"
         ],
-        "requires_source": "order",
+        "requires_source": "",
         "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
         "documents": [
           {
@@ -2987,29 +2953,17 @@
             "record_id": "2026-12-25-united-states-settles-suit-against-telecommunica-979ea8",
             "kind": "announcement",
             "date": "2024-01-02"
-          },
-          {
-            "record_id": "2026-12-26-united-states-v-xcast-labs-inc-61df09",
-            "kind": "order",
-            "date": "2024-09-19",
-            "stage": "final",
-            "status": "current"
           }
         ],
-        "case_status": "final",
-        "proposed_date": "2023-05-12",
+        "case_status": "proposed",
+        "proposed_date": "2024-01-02",
         "authority": "TSR",
         "authority_source": "complaint",
         "forum_label": "C.D. Cal.",
-        "key_definitions": []
+        "key_definitions": [],
+        "awaiting_final": true
       },
-      "record_id": "2026-12-26-united-states-v-xcast-labs-inc-61df09",
-      "citation": {
-        "record_id": "2026-12-26-united-states-v-xcast-labs-inc-61df09",
-        "page": 1,
-        "paragraph": null,
-        "quote": ""
-      },
+      "record_id": "2026-12-25-united-states-files-complaint-against-telecommun-9b8a7a",
       "old_keys": [
         "ftc-doj-d7e10189",
         "ftc-doj-62f66bdb"
@@ -3022,7 +2976,8 @@
       "date": "2026-12-25T14:24:30Z",
       "updates": [
         "2026-12-26T16:06:12Z",
-        "2026-12-26T20:14:18Z"
+        "2026-12-26T20:14:18Z",
+        "2026-12-27T02:17:51Z"
       ],
       "source": "run",
       "nsd": null,
@@ -3039,16 +2994,9 @@
         "authorities": [
           "tsr"
         ],
-        "requires_source": "order",
+        "requires_source": "",
         "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
         "documents": [
-          {
-            "record_id": "2026-12-26-united-states-v-response-tree-llc-b89d87",
-            "kind": "order",
-            "date": "2024-01-02",
-            "stage": "proposed",
-            "status": "current"
-          },
           {
             "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
             "kind": "announcement",
@@ -3063,13 +3011,7 @@
         "key_definitions": [],
         "awaiting_final": true
       },
-      "record_id": "2026-12-26-united-states-v-response-tree-llc-b89d87",
-      "citation": {
-        "record_id": "2026-12-26-united-states-v-response-tree-llc-b89d87",
-        "page": 1,
-        "paragraph": null,
-        "quote": ""
-      },
+      "record_id": "2026-12-25-united-states-settles-suit-against-lead-generato-f39cc1",
       "old_keys": [
         "ftc-doj-0b9cee87"
       ]
@@ -4084,14 +4026,16 @@
       "kind": "ingest",
       "label": "Life Management Services of Orange County, LLC",
       "date": "2026-12-25T16:53:18Z",
-      "updates": [],
+      "updates": [
+        "2026-12-27T02:17:51Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Consumer redress or other monetary judgment: No money is imposed by this document; it only proposes a $23,099,878.02 monetary judgment.\nPermanently bans Kevin Guice from telemarketing.\nProhibits Kevin Guice from advertising, marketing, or selling any debt-relief product or service.\nProhibits false or misleading statements in connection with selling any good or service.\nRequires written consent before obtaining a consumer credit-card cash advance or submitting a consumer's billing information.\nProhibits using customer information obtained through the deceptive practices.",
       "definitions": [],
       "fields": {
         "company": "Life Management Services of Orange County, LLC",
-        "date": "2017-05-01",
+        "date": "2016-06-07",
         "order_type": "litigated",
         "forum": "court",
         "topics": [
@@ -4100,16 +4044,9 @@
         "authorities": [
           "tsr"
         ],
-        "requires_source": "order",
-        "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
+        "requires_source": "",
+        "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bd4724",
         "documents": [
-          {
-            "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
-            "kind": "order",
-            "date": "2017-05-01",
-            "stage": "proposed",
-            "status": "current"
-          },
           {
             "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bd4724",
             "kind": "complaint",
@@ -4117,20 +4054,14 @@
           }
         ],
         "case_status": "proposed",
-        "proposed_date": "2017-05-01",
+        "proposed_date": "2016-06-07",
         "authority": "TSR; FTC Act § 5 (deception)",
         "authority_source": "complaint",
         "forum_label": "M.D. Fla.",
         "key_definitions": [],
         "awaiting_final": true
       },
-      "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
-      "citation": {
-        "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bc03c9",
-        "page": 33,
-        "paragraph": null,
-        "quote": ""
-      }
+      "record_id": "2026-12-25-federal-trade-commission-v-life-management-servi-bd4724"
     },
     {
       "key": "ftc-d-idaho-2-22-cv-00377",
@@ -5270,7 +5201,9 @@
       "kind": "ingest",
       "label": "Ruby Corp.",
       "date": "2026-12-25T17:09:10Z",
-      "updates": [],
+      "updates": [
+        "2026-12-27T02:17:51Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "No money\nThe document is a complaint requesting a permanent injunction, not an issued order; it states no binding privacy or data-security obligations.\nNo duration is stated.",
@@ -5285,35 +5218,24 @@
           "security"
         ],
         "authorities": [],
-        "requires_source": "order",
-        "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-0a8ecb",
+        "requires_source": "",
+        "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-complaint-0a8ecb",
         "documents": [
-          {
-            "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-0a8ecb",
-            "kind": "order",
-            "date": "2016-12-14",
-            "stage": "final",
-            "status": "current"
-          },
           {
             "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-complaint-0a8ecb",
             "kind": "complaint",
             "date": "2016-12-14"
           }
         ],
-        "case_status": "final",
+        "case_status": "proposed",
         "authority": "FTC Act § 5 (unfairness)",
         "authority_source": "complaint",
         "forum_label": "D.D.C.",
-        "key_definitions": []
+        "key_definitions": [],
+        "proposed_date": "2016-12-14",
+        "awaiting_final": true
       },
-      "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-0a8ecb",
-      "citation": {
-        "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-0a8ecb",
-        "page": null,
-        "paragraph": null,
-        "quote": ""
-      }
+      "record_id": "2026-12-25-federal-trade-commission-v-ruby-corp-complaint-0a8ecb"
     },
     {
       "key": "ftc-d-utah-2-17-cv-00529",
@@ -5517,30 +5439,25 @@
       "kind": "ingest",
       "label": "D-Link Systems, Inc.",
       "date": "2026-12-26T02:25:40Z",
-      "updates": [],
+      "updates": [
+        "2026-12-27T02:17:51Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "No money\nKeep protected discovery material secure and limit access to authorized persons.\nUse protected material only to prosecute, defend, or settle this litigation.\nReturn or destroy protected material within 60 days after final disposition and certify that no copies were retained, subject to counsel archival-copy exceptions.",
       "definitions": [],
       "fields": {
         "company": "D-Link Systems, Inc.",
-        "date": "2017-05-26",
+        "date": "2017-01-05",
         "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "order",
-        "record_id": "2026-12-25-federal-trade-commission-v-d-link-corporation-9dfa2d",
+        "requires_source": "",
+        "record_id": "2026-12-26-federal-trade-commission-v-d-link-corporation-co-cef8d0",
         "documents": [
-          {
-            "record_id": "2026-12-25-federal-trade-commission-v-d-link-corporation-9dfa2d",
-            "kind": "order",
-            "date": "2017-05-26",
-            "stage": "proposed",
-            "status": "current"
-          },
           {
             "record_id": "2026-12-26-federal-trade-commission-v-d-link-corporation-co-cef8d0",
             "kind": "complaint",
@@ -5548,20 +5465,14 @@
           }
         ],
         "case_status": "proposed",
-        "proposed_date": "2017-05-26",
+        "proposed_date": "2017-01-05",
         "authority": "FTC Act § 5 (deception, unfairness)",
         "authority_source": "complaint",
         "forum_label": "N.D. Cal.",
         "key_definitions": [],
         "awaiting_final": true
       },
-      "record_id": "2026-12-25-federal-trade-commission-v-d-link-corporation-9dfa2d",
-      "citation": {
-        "record_id": "2026-12-25-federal-trade-commission-v-d-link-corporation-9dfa2d",
-        "page": 16,
-        "paragraph": null,
-        "quote": ""
-      }
+      "record_id": "2026-12-26-federal-trade-commission-v-d-link-corporation-co-cef8d0"
     },
     {
       "key": "ftc-ed-mich-2-22-cv-11120",
@@ -6607,5 +6518,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T20:14:23Z"
+  "published_at": "2026-12-26T20:14:31Z"
 }
