@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T18:15:56Z",
+  "last_changed": "2026-12-27T18:16:05Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1173,11 +1173,11 @@
             "record_id": "2026-12-26-united-states-v-epic-games-inc-e52df6",
             "fingerprint": "8aa8ac0dd07d",
             "changed_from": {
-              "key": "ftc-cd-cal-2-21-cv-09693",
-              "label": "OpenX Technologies Inc.",
-              "date": "2021-12-27",
-              "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
-              "page": 3
+              "key": "ftc-nd-cal-3-22-cv-03070",
+              "label": "Twitter Inc.",
+              "date": "2022-05-26",
+              "record_id": "2026-12-27-united-states-v-twitter-inc-6645ba",
+              "page": 9
             },
             "compare": {
               "relation": "different",
@@ -2824,23 +2824,24 @@
         "2026-12-26T15:44:25Z",
         "2026-12-26T16:06:12Z",
         "2026-12-26T20:14:23Z",
-        "2026-12-27T02:17:51Z"
+        "2026-12-27T02:17:51Z",
+        "2026-12-27T18:16:05Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $150 million.\nDevelop and maintain a comprehensive privacy and information-security program.\nConduct a privacy review with a written report before implementing any new product or service that collects users’ private information.\nConduct regular testing of data privacy safeguards.\nObtain regular assessments of the data privacy program from an independent assessor.\nNotify all U.S. customers who joined Twitter before Sept. 17, 2019, about the settlement and provide options for protecting their privacy and security.",
+      "text": "Civil penalty of $150,000,000.00.\nDo not misrepresent the privacy, security, confidentiality, or integrity protections for Covered Information.\nDo not use, provide access to, or disclose security-feature telephone numbers or email addresses for advertising.\nProvide the required notice to specified current U.S. Users within 14 days.\nAllow multi-factor authentication without requiring a telephone number.\nEstablish and maintain a comprehensive privacy and information security program, with independent assessments.\nLasts 20 years.",
       "definitions": [],
       "fields": {
         "company": "Twitter Inc.",
-        "date": "2022-05-25",
-        "order_type": "litigated",
+        "date": "2022-05-26",
+        "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy",
           "security"
         ],
         "authorities": [],
-        "requires_source": "",
+        "requires_source": "order",
         "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
         "documents": [
           {
@@ -2857,21 +2858,60 @@
             "record_id": "2026-12-26-united-states-v-twitter-inc-complaint-ab7048",
             "kind": "complaint",
             "date": "2022-05-25"
+          },
+          {
+            "record_id": "2026-12-27-united-states-v-twitter-inc-6645ba",
+            "kind": "order",
+            "date": "2022-05-26",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2022-05-25",
         "authority": "FTC Act § 5(l) (order violation); FTC Act § 5 (deception)",
         "authority_source": "complaint",
         "forum_label": "N.D. Cal.",
-        "key_definitions": [],
-        "awaiting_final": true
+        "key_definitions": [
+          {
+            "term": "Covered Information",
+            "family": "personal information",
+            "page": 9,
+            "record_id": "2026-12-27-united-states-v-twitter-inc-6645ba",
+            "fingerprint": "9c45a8113dc5",
+            "changed_from": {
+              "key": "ftc-cd-cal-2-21-cv-09693",
+              "label": "OpenX Technologies Inc.",
+              "date": "2021-12-27",
+              "record_id": "2026-12-26-united-states-v-openx-technologies-inc-70d74b",
+              "page": 3
+            },
+            "compare": {
+              "relation": "different",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-ala-3-18-cv-01444",
+                "label": "Sunkey Publishing, Inc.",
+                "date": "2018-09-12",
+                "term": "Covered Information",
+                "record_id": "2026-12-26-united-states-v-sunkey-publishing-inc-f83277",
+                "page": 4
+              }
+            }
+          }
+        ]
       },
-      "record_id": "2026-12-25-twitter-agrees-with-doj-and-ftc-to-pay-150-milli-99366f",
+      "record_id": "2026-12-27-united-states-v-twitter-inc-6645ba",
       "old_keys": [
         "ftc-doj-d523df23",
         "ftc-doj-780e1217"
-      ]
+      ],
+      "citation": {
+        "record_id": "2026-12-27-united-states-v-twitter-inc-6645ba",
+        "page": 1,
+        "paragraph": null,
+        "quote": ""
+      }
     },
     {
       "key": "ftc-doj-5452c467",
@@ -6539,5 +6579,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T02:24:28Z"
+  "published_at": "2026-12-27T18:15:57Z"
 }
