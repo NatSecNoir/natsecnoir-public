@@ -1,5 +1,5 @@
 {
- "count": 766,
+ "count": 767,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -15087,6 +15087,49 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-27-itc-notice-certain-wireless-front-end-modules-de-499e61",
+   "status": "approved",
+   "ingested_at": "2026-12-27T02:03:53Z",
+   "title": "ITC Notice: Certain Wireless Front-End Modules, Devices Containing the Same, and Components Thereof, Inv. No. 337-TA-1413",
+   "issuing_body": "USITC",
+   "doc_type": "federal register notice",
+   "doc_date": "2025-01-28",
+   "docket": "Inv. No. 337-TA-1413",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-31/pdf/2025-02057.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "499e61e0134d844feb9a83308bcc4c574e63a21e9bc621fb33cacaf9b0098227",
+   "approved_at": "2026-12-27T22:08:32Z",
+   "published_at": "2026-12-27T22:09:18Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T02:15:20Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-itc-notice-certain-wireless-front-end-modules-de-499e61/source-edc794c0.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
