@@ -10,8 +10,8 @@
       "ftc-order"
     ]
   },
-  "currency_date": "2026-12-26",
-  "last_changed": "2026-12-27T02:17:51Z",
+  "currency_date": "2026-12-27",
+  "last_changed": "2026-12-27T02:23:48Z",
   "schema_version": 1,
   "entries": [
     {
@@ -303,7 +303,8 @@
         "2026-12-26T16:06:12Z",
         "2026-12-26T16:06:12Z",
         "2026-12-26T19:35:03Z",
-        "2026-12-27T02:17:51Z"
+        "2026-12-27T02:17:51Z",
+        "2026-12-27T02:23:48Z"
       ],
       "source": "run",
       "nsd": null,
@@ -327,6 +328,13 @@
             "record_id": "2026-12-26-united-states-v-amazon-com-inc-complaint-f298b1",
             "kind": "complaint",
             "date": "2026-06-29"
+          },
+          {
+            "record_id": "2026-12-27-united-states-v-amazon-com-inc-00a256",
+            "kind": "order",
+            "date": "2026-06-29",
+            "stage": "proposed",
+            "status": "current"
           },
           {
             "record_id": "2026-12-25-amazon-agrees-to-2-25-million-settlement-and-inj-ede473",
@@ -6518,5 +6526,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-26T20:14:31Z"
+  "published_at": "2026-12-27T02:19:44Z"
 }
