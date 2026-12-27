@@ -1,5 +1,5 @@
 {
- "count": 760,
+ "count": 762,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -15735,6 +15735,49 @@
    ]
   },
   {
+   "id": "2026-12-27-itc-notice-on-rescission-certain-rolled-edge-rig-1e8dd9",
+   "status": "approved",
+   "ingested_at": "2026-12-27T02:03:57Z",
+   "title": "ITC Notice on Rescission: Certain Rolled-Edge Rigid Plastic Food Trays, Inv. No. 337-TA-1203",
+   "issuing_body": "USITC",
+   "doc_type": "federal register notice",
+   "doc_date": "2025-01-03",
+   "docket": "Inv. No. 337-TA-1203",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-10/pdf/2025-00322.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "1e8dd90711418b934f2f4d39e30a6b48d75919b0f91f6e438b3239774f942094",
+   "approved_at": "2026-12-27T22:04:37Z",
+   "published_at": "2026-12-27T22:05:51Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T02:15:39Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-itc-notice-on-rescission-certain-rolled-edge-rig-1e8dd9/source-ba182967.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
+   ]
+  },
+  {
    "id": "2026-10-12-order-regarding-the-proposed-acquisition-of-unit-999be9",
    "status": "approved",
    "ingested_at": "2026-10-12T03:55:31Z",
@@ -15819,6 +15862,49 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-27-itc-notice-certain-video-capable-electronic-devi-8ed172",
+   "status": "approved",
+   "ingested_at": "2026-12-27T02:03:58Z",
+   "title": "ITC Notice: Certain Video Capable Electronic Devices, Including Computers, Streaming Devices, Televisions, and Components and Modules Thereof, Inv. No. 337-TA-1380",
+   "issuing_body": "USITC",
+   "doc_type": "federal register notice",
+   "doc_date": "2024-12-31",
+   "docket": "Inv. No. 337-TA-1380",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-06/pdf/2024-31726.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "8ed1723f9142ec9a12fb4c26eed12d4ac15e3ecd103a3b7b15abbd2a62706501",
+   "approved_at": "2026-12-27T22:04:31Z",
+   "published_at": "2026-12-27T22:05:51Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T02:15:42Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-itc-notice-certain-video-capable-electronic-devi-8ed172/source-a3ef03dd.pdf",
+   "files": [
+    "meta.json",
+    "summary.md"
    ]
   },
   {
