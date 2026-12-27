@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T22:41:53Z",
+  "last_changed": "2026-12-27T22:49:00Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1834,6 +1834,10 @@
         "status_note": "appeal pending in related case",
         "case_links": [
           {
+            "label": "2019 Musical.ly stipulated order",
+            "url": "https://www.courtlistener.com/docket/14573346/10/united-states-v-musically/"
+          },
+          {
             "label": "Motion to vacate (Justice Department)",
             "url": "https://www.courtlistener.com/docket/14573346/12/united-states-v-musically/"
           },
@@ -1863,7 +1867,7 @@
         "paragraph": null,
         "quote": ""
       },
-      "hand_edited": "2026-12-27T22:41:53Z"
+      "hand_edited": "2026-12-27T22:49:00Z"
     },
     {
       "key": "ftc-doj-dd7cbcdf",
@@ -6630,5 +6634,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T22:31:51Z"
+  "published_at": "2026-12-27T22:41:53Z"
 }
