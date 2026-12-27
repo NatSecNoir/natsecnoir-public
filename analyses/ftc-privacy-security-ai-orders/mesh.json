@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T22:54:14Z",
+  "last_changed": "2026-12-27T23:22:58Z",
   "schema_version": 1,
   "entries": [
     {
@@ -801,51 +801,6 @@
       "citation": {
         "record_id": "2026-12-25-district-court-enters-injunctions-against-u-s-ba-04ae4e",
         "page": null,
-        "paragraph": null,
-        "quote": ""
-      }
-    },
-    {
-      "key": "ftc-doj-76a65851",
-      "kind": "ingest",
-      "label": "KFJ Marketing LLC, Sunlight Solar Leads LLC, and Go Green Education",
-      "date": "2026-12-25T14:24:30Z",
-      "updates": [],
-      "source": "run",
-      "nsd": null,
-      "text": "Civil penalty: $1.4 million, with all but $155,000 suspended based on inability to pay.\nThe three companies are permanently banned from engaging in telemarketing activity.\nFrancisco Salvat is permanently banned from engaging in telemarketing activity.\nJulio Salvat is prohibited from violating the Telemarketing Sales Rule.\nJulio Salvat's ability to place robocalls is restricted.",
-      "definitions": [],
-      "fields": {
-        "company": "KFJ Marketing LLC, Sunlight Solar Leads LLC, and Go Green Education",
-        "date": "2017-11-08",
-        "order_type": "consent",
-        "forum": "court",
-        "topics": [
-          "privacy"
-        ],
-        "authorities": [
-          "tsr"
-        ],
-        "requires_source": "DOJ announcement",
-        "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
-        "documents": [
-          {
-            "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
-            "kind": "announcement",
-            "date": "2017-11-08"
-          }
-        ],
-        "case_status": "proposed",
-        "proposed_date": "2017-11-08",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": "",
-        "awaiting_final": true
-      },
-      "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
-      "citation": {
-        "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
-        "page": 1,
         "paragraph": null,
         "quote": ""
       }
@@ -5445,7 +5400,9 @@
       "kind": "ingest",
       "label": "KFJ Marketing, LLC",
       "date": "2026-12-25T17:09:10Z",
-      "updates": [],
+      "updates": [
+        "2026-12-27T23:22:58Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty judgment of $1.4 million dollars ($1,400,000), with $155,000 payable within 7 days and the remainder suspended subject to the order's conditions.\nCorporate defendants and Francisco J. Salvat are permanently banned from telemarketing, assisting telemarketing, prerecorded-message calls, and calls to numbers on the National Do Not Call Registry.\nJulio E. Salvat is permanently banned from calling numbers on the National Do Not Call Registry more than 31 days after listing and from selling data lists containing those numbers.\nJulio E. Salvat is permanently banned from most prerecorded-message calls and deceptive caller ID practices, subject to the stated business-call exception.\nJulio E. Salvat is permanently barred from specified abusive telemarketing practices, including calls to people who opted out and failing to make required disclosures.\nDefendants must not disclose, use, or benefit from personal information obtained in connection with solar-panel sales and installation services, and must destroy it within 30 days.\nThe order's permanent bans and customer-information restrictions have no stated end date.",
@@ -5471,6 +5428,11 @@
             "date": "2017-11-07",
             "stage": "final",
             "status": "current"
+          },
+          {
+            "record_id": "2026-12-25-district-court-enters-order-against-los-angeles-1251a9",
+            "kind": "announcement",
+            "date": "2017-11-08"
           }
         ],
         "case_status": "final",
@@ -5485,7 +5447,10 @@
         "page": 1,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-76a65851"
+      ]
     },
     {
       "key": "ftc-md-fla-6-15-cv-01016",
@@ -6635,5 +6600,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T22:49:00Z"
+  "published_at": "2026-12-27T22:54:14Z"
 }
