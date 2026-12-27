@@ -804,6 +804,9 @@ assert.match(withText, /href="\/records\/2025-11-15-fixture-notice-bbbbbb\/text\
 const textPage = fs.readFileSync(path.join(outFix, "records/2025-11-15-fixture-notice-bbbbbb/text/index.html"), "utf8");
 assert.match(textPage, /id="p2"/, "text page anchors each source page");
 assert.match(textPage, /with 1 page corrected by hand/, "text page discloses hand corrections");
+assert.match(textPage, /extracted by machine and may contain errors/, "text page says it is machine-extracted");
+assert.match(textPage, /class="report-link"[^>]*data-subject="Text error: \/records\/2025-11-15-fixture-notice-bbbbbb\/"/, "text page offers an error report");
+assert.doesNotMatch(textPage, /corrections@|mailto:/, "no address in the page source");
 assert.match(textPage, /&lt;script&gt;alert\(2\)/, "text page escapes the transcription");
 assert.doesNotMatch(page, /Read the full text/, "records without text.json get no full-text link");
 assert.ok(!fs.existsSync(path.join(outFix, "records/2026-01-01-fixture-order-aaaaaa/text/index.html")), "no text page without text.json");
