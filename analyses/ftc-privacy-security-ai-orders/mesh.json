@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T18:16:22Z",
+  "last_changed": "2026-12-27T18:16:55Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1790,11 +1790,12 @@
         "2026-12-26T15:44:25Z",
         "2026-12-26T16:06:12Z",
         "2026-12-26T16:06:12Z",
-        "2026-12-27T02:17:51Z"
+        "2026-12-27T02:17:51Z",
+        "2026-12-27T18:16:55Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nECF No. 84, a motion to vacate a stipulated order, is stricken.\nNo substantive privacy, data-security, or AI requirements are stated in this document.",
+      "text": "$300 million immediately and an additional $100 million upon entry of an order vacating a prior consent decree.\nThe text states that TikTok implemented measures to strengthen safeguards for younger users, improve age-related controls, and enhance parental oversight.\nThe document does not state additional specific order obligations.\nThe document does not state how long the order lasts.",
       "definitions": [],
       "fields": {
         "company": "TikTok and ByteDance",
@@ -1805,7 +1806,7 @@
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "",
+        "requires_source": "announcement",
         "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
         "documents": [
           {
@@ -1835,7 +1836,13 @@
       "old_keys": [
         "ftc-doj-632659d9",
         "ftc-doj-6669e871"
-      ]
+      ],
+      "citation": {
+        "record_id": "2026-12-25-justice-department-secures-400m-settlement-with-30881e",
+        "page": null,
+        "paragraph": null,
+        "quote": ""
+      }
     },
     {
       "key": "ftc-doj-dd7cbcdf",
@@ -6586,5 +6593,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-27T18:16:06Z"
+  "published_at": "2026-12-27T18:16:22Z"
 }
