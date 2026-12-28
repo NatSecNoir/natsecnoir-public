@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-28",
-  "last_changed": "2026-12-28T01:47:47Z",
+  "last_changed": "2026-12-28T03:10:53Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2574,11 +2574,12 @@
       "date": "2026-12-25T14:24:30Z",
       "updates": [
         "2026-12-28T01:47:47Z",
-        "2026-12-28T01:47:47Z"
+        "2026-12-28T01:47:47Z",
+        "2026-12-28T03:10:53Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty of $2.25 million.\nProhibits the alleged misconduct.\nRequires related compliance reporting, monitoring, and recordkeeping.",
+      "text": "Civil penalty of $2.25 million.\nMaintain reasonable procedures to ensure maximum possible accuracy, including preventing duplicate criminal or eviction proceeding entries.\nDisclose vendors used as sources of address history or middle-name data and the categories of vendor data used or potentially used in tenant screening reports.\nMaintain and regularly monitor, document, and correct procedures for handling specified consumer disputes about criminal and eviction records.\nDo not misrepresent whether or to what extent rental housing providers were notified of report changes after a dispute when screening results did not change.\nLasts 10 years after entry.",
       "definitions": [],
       "fields": {
         "company": "RentGrow Inc.",
@@ -2591,7 +2592,7 @@
         "authorities": [
           "fcra"
         ],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
         "documents": [
           {
@@ -2616,11 +2617,12 @@
         "proposed_date": "2026-08-12",
         "authority": "FCRA; FTC Act § 5 (deception)",
         "authority_source": "complaint",
-        "forum_label": "D.D.C."
+        "forum_label": "D.D.C.",
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
+      "record_id": "2026-12-28-record-b253f9",
       "citation": {
-        "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
+        "record_id": "2026-12-28-record-b253f9",
         "page": null,
         "paragraph": null,
         "quote": ""
