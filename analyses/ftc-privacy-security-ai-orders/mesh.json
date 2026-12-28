@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-28",
-  "last_changed": "2026-12-28T04:42:21Z",
+  "last_changed": "2026-12-28T04:42:27Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2381,22 +2381,23 @@
       "label": "Mobilewalla Inc.",
       "date": "2026-12-25T14:24:30Z",
       "updates": [
-        "2026-12-28T04:14:58Z"
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:42:27Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nDo not sell, license, transfer, share, disclose, or use sensitive location data in products or services.\nDo not collect or retain information obtained from real-time bidding exchanges for purposes other than participating in the auctions.\nDo not sell or disclose location data that may determine an individual's private residence.\nAssess suppliers and verify that consumers consented to the collection and use of location data; stop using, selling, or disclosing data without consent.\nProvide ways to withdraw consent or request deletion, then stop collecting and delete location data as required.\nDelete historic location data, phone numbers, and related work product unless the stated consent or deidentification conditions apply.\nMaintain a comprehensive privacy program and a retention schedule; do not retain covered information indefinitely.\nLasts 20 years.",
+      "text": "No money.\nDelete Historic Location Data and phone numbers within 90 days, and delete Data Products developed using that data within 120 days, subject to stated exceptions.\nDo not use, sell, license, transfer, or disclose Sensitive Location Data, except to convert it into data that is not sensitive or location data; establish and maintain a program to identify sensitive locations and prevent prohibited use.\nDo not sell, license, or disclose Location Data that may identify or locate an individual's private residence.\nObtain and document consumer consent for location data through supplier assessments; stop using or sharing data without consent, and provide easy consent withdrawal and deletion options.\nEstablish a comprehensive privacy program and a retention schedule limiting retention to the time reasonably necessary; delete location data following consent withdrawal within 30 days, subject to stated exceptions.\nLasts 20 years, subject to the order's stated conditions.",
       "definitions": [],
       "fields": {
         "company": "Mobilewalla Inc.",
-        "date": "2024-12-06",
+        "date": "2025-01-13",
         "order_type": "consent",
         "forum": "administrative",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-mobilewalla-inc-analysis-of-proposed-consent-ord-1a1dd2",
         "documents": [
           {
@@ -2404,26 +2405,33 @@
             "kind": "analysis",
             "date": "2024-12-06",
             "stage": "proposed",
-            "status": "current"
+            "status": "superseded"
           },
           {
             "record_id": "2026-12-28-mobilewalla-complaint-f57fcc",
             "kind": "complaint",
             "date": "2025-01-13"
+          },
+          {
+            "record_id": "2026-12-28-mobilewalla-d-o-7cf028",
+            "kind": "order",
+            "date": "2025-01-13",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2024-12-06",
         "comment_by": "2025-01-06",
         "authority": "FTC Act § 5 (deception, unfairness)",
         "authority_source": "analysis",
         "forum_label": "FTC",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-mobilewalla-inc-analysis-of-proposed-consent-ord-1a1dd2",
+      "record_id": "2026-12-28-mobilewalla-d-o-7cf028",
       "citation": {
-        "record_id": "2026-12-25-mobilewalla-inc-analysis-of-proposed-consent-ord-1a1dd2",
-        "page": 63,
+        "record_id": "2026-12-28-mobilewalla-d-o-7cf028",
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -7061,5 +7069,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-28T04:42:14Z"
+  "published_at": "2026-12-28T04:42:22Z"
 }
