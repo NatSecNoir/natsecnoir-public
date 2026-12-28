@@ -1,5 +1,5 @@
 {
- "count": 1050,
+ "count": 1052,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -3556,6 +3556,50 @@
    ]
   },
   {
+   "id": "2026-12-27-corrected-general-exclusion-order-certain-ink-ca-6cda90",
+   "status": "approved",
+   "ingested_at": "2026-12-27T23:51:18Z",
+   "title": "Corrected General Exclusion Order: Certain Ink Cartridges and Components Thereof I, Inv. No. 337-TA-1451",
+   "issuing_body": "USITC",
+   "doc_type": "exclusion order",
+   "doc_date": "2026-09-25",
+   "docket": "Inv. No. 337-TA-1451",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "6cda906c36281ac02a657339aa71dc649e3f1f638ce08950240dfac160087802",
+   "approved_at": "2026-12-28T00:17:55Z",
+   "published_at": "2026-12-28T00:19:26Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T23:51:35Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-corrected-general-exclusion-order-certain-ink-ca-6cda90/source-6cda906c.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
+   ]
+  },
+  {
    "id": "2026-09-27-26-1049-2194984-ede67c",
    "status": "approved",
    "ingested_at": "2026-09-27T19:53:17Z",
@@ -3817,6 +3861,50 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-itc-notice-of-final-determination-violation-foun-bdc70b/source-653a10ce.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-27-general-exclusion-order-certain-boiler-protectio-d398e7",
+   "status": "approved",
+   "ingested_at": "2026-12-27T23:52:09Z",
+   "title": "General Exclusion Order: Certain Boiler Protection for Absorption Refrigeration Systems and Components Thereof, Inv. No. 337-TA-1453",
+   "issuing_body": "USITC",
+   "doc_type": "exclusion order",
+   "doc_date": "2026-09-21",
+   "docket": "Inv. No. 337-TA-1453",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "d398e78dceb87dfbaa6e5713730e25b143cb479e8f41749d6b64b9cdc1626223",
+   "approved_at": "2026-12-28T00:16:57Z",
+   "published_at": "2026-12-28T00:19:26Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T23:52:32Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-general-exclusion-order-certain-boiler-protectio-d398e7/source-d398e78d.pdf",
    "files": [
     "meta.json",
     "summary.md",
