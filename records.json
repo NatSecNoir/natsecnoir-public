@@ -1,5 +1,5 @@
 {
- "count": 1056,
+ "count": 1058,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -675,6 +675,51 @@
    ]
   },
   {
+   "id": "2026-12-27-general-exclusion-order-certain-flash-spun-nonwo-19000f",
+   "status": "approved",
+   "ingested_at": "2026-12-27T23:42:58Z",
+   "title": "General Exclusion Order: Certain Flash-Spun Nonwoven Materials and Products Containing Same, Inv. No. 337-TA-1424",
+   "issuing_body": "USITC",
+   "doc_type": "exclusion order",
+   "doc_date": "2026-12-10",
+   "docket": "Inv. No. 337-TA-1424",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "19000f0a64a52602a7a46c7cc7718c2bfa8b58a8738bbf379621e059a6d0f857",
+   "approved_at": "2026-12-28T00:20:33Z",
+   "published_at": "2026-12-28T00:21:52Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T23:43:20Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-general-exclusion-order-certain-flash-spun-nonwo-19000f/source-19000f0a.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
+   ]
+  },
+  {
    "id": "2026-12-15-eaglecrest-cub-gp-inc-letter-of-agreement-team-t-0969ea",
    "status": "approved",
    "ingested_at": "2026-12-15T09:51:14Z",
@@ -718,6 +763,50 @@
     "summary.md",
     "text.json",
     "document.json"
+   ]
+  },
+  {
+   "id": "2026-12-27-limited-exclusion-order-certain-glass-substrates-a02d08",
+   "status": "approved",
+   "ingested_at": "2026-12-27T23:49:15Z",
+   "title": "Limited Exclusion Order: Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and Methods for Manufacturing the Same, Inv. No. 337-TA-1433",
+   "issuing_body": "USITC",
+   "doc_type": "exclusion order",
+   "doc_date": "2026-12-09",
+   "docket": "Inv. No. 337-TA-1433",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "a02d08c6df07501930d31e47c25396a85663e55782d1ae0865e577d54fc857fc",
+   "approved_at": "2026-12-28T00:20:12Z",
+   "published_at": "2026-12-28T00:21:52Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T23:49:24Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-limited-exclusion-order-certain-glass-substrates-a02d08/source-a02d08c6.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
    ]
   },
   {
