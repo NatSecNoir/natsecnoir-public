@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-28",
-  "last_changed": "2026-12-28T04:42:13Z",
+  "last_changed": "2026-12-28T04:42:21Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1602,15 +1602,16 @@
       "label": "Gravy Analytics, Inc.",
       "date": "2026-12-25T14:24:30Z",
       "updates": [
-        "2026-12-28T04:14:58Z"
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:42:21Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nDo not sell, license, transfer, share, disclose, or use sensitive location data in products or services.\nImplement and maintain a program to prevent the use, sale, license, transfer, sharing, or disclosure of sensitive location data.\nPrevent recipients from associating consumers with LGBTQ+ service locations or protests, or using location data to identify or locate a person's home.\nDo not collect, use, maintain, or disclose location data after opt-out or without a prior record of consumer consent; assess suppliers and stop using data without consent.\nProvide consumers ways to identify recipients, request deletion, withdraw consent, and request deletion of previously collected location data.\nDelete or destroy historic location data and data products developed from it, unless consent or qualifying deidentification or nonsensitive treatment permits retention.\nEstablish and maintain a comprehensive privacy program; lasts 20 years.",
+      "text": "No money\nDelete or destroy Historic Location Data within 60 days and Data Products within 90 days, unless consumers consent or the data is deidentified or rendered non-sensitive.\nDo not sell, license, transfer, share, disclose, or use Sensitive Location Data, subject to stated exceptions; establish and maintain a program to identify sensitive locations and prevent those practices.\nObtain and document consumer consent before collecting, using, maintaining, or disclosing precise Location Data; assess suppliers and stop using data without consent.\nMaintain a comprehensive privacy program, including risk assessments, safeguards, employee training, and annual testing.\nProvide ways for consumers to withdraw consent and request deletion; stop use and disclosure within 15 days after withdrawal and delete requested data within 30 days.\nDo not use Location Data received after the order’s effective date to identify home locations or associate individuals with LGBTQ+ service locations or public demonstrations, marches, or protests.\nLasts 20 years, subject to the order’s stated extension terms.",
       "definitions": [],
       "fields": {
         "company": "Gravy Analytics, Inc.",
-        "date": "2024-12-06",
+        "date": "2025-01-13",
         "order_type": "consent",
         "forum": "administrative",
         "topics": [
@@ -1618,7 +1619,7 @@
           "security"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-gravy-analytics-inc-analysis-of-proposed-consent-5afb58",
         "documents": [
           {
@@ -1626,26 +1627,33 @@
             "kind": "analysis",
             "date": "2024-12-06",
             "stage": "proposed",
-            "status": "current"
+            "status": "superseded"
           },
           {
             "record_id": "2026-12-28-gravy-final-complaint-c5d872",
             "kind": "complaint",
             "date": "2025-01-13"
+          },
+          {
+            "record_id": "2026-12-28-gravy-final-order-3ac3ba",
+            "kind": "order",
+            "date": "2025-01-13",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2024-12-06",
         "comment_by": "2025-01-06",
-        "authority": "FTC Act § 5 (unfairness)",
-        "authority_source": "complaint",
+        "authority": "FTC Act § 5 (deception, unfairness)",
+        "authority_source": "analysis",
         "forum_label": "FTC",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-gravy-analytics-inc-analysis-of-proposed-consent-5afb58",
+      "record_id": "2026-12-28-gravy-final-order-3ac3ba",
       "citation": {
-        "record_id": "2026-12-25-gravy-analytics-inc-analysis-of-proposed-consent-5afb58",
-        "page": 53,
+        "record_id": "2026-12-28-gravy-final-order-3ac3ba",
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -7053,5 +7061,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-28T04:42:04Z"
+  "published_at": "2026-12-28T04:42:14Z"
 }
