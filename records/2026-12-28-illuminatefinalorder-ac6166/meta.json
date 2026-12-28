@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-28-illuminatefinalorder-ac6166",
+  "status": "approved",
+  "ingested_at": "2026-12-28T03:08:39Z",
+  "title": "Illuminate Education, Inc.; Decision and Order",
+  "issuing_body": "FTC",
+  "doc_type": "decision and order",
+  "doc_date": "2026-06-05",
+  "docket": "FTC File No. 222 3105",
+  "lists": [
+    "ftc-order"
+  ],
+  "entities": [
+    "Illuminate Education, Inc.",
+    "Federal Trade Commission",
+    "Bureau of Consumer Protection"
+  ],
+  "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2223105c4833illuminatefinalorder.pdf",
+  "source_copy_public": true,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "ac61667eb3d75d8733b03676234e175b464f499b2db15eb6db94f48e8c7cc514",
+  "approved_at": "2026-12-28T03:22:26Z",
+  "published_at": "2026-12-28T03:24:51Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-6-luna",
+  "drafted_at": "2026-12-28T03:08:56Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {},
+  "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-illuminatefinalorder-ac6166/source-70f9c97f.pdf"
+}
