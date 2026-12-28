@@ -380,7 +380,7 @@ export function ftcRows(mesh, records) {
     const lines = (e.text || "").split("\n").map((l) => l.trim()).filter(Boolean);
     const { status, badges } = ftcBadges(f);
     const keyDefs = (f.key_definitions || []).filter((k) => byId.has(k.record_id)).map((k) => (
-      { term: k.term, page: k.page, url: ftcPageLink(byId.get(k.record_id), k.page), cmp: ftcCompare(k.compare, byId, k.term) }));
+      { term: k.term, page: k.page, url: ftcPageLink(byId.get(k.record_id), k.page), cmp: ftcCompare(k.compare, byId, k.term), quote: k.quote || "" }));
     // Links column: the current order if it is in, else the newest current document; the complaint before it
     // (editor 2026-12-25: "complaint · order" or "complaint · proposed order").
     const current = docs.filter((d) => !d.earlier);
