@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-28",
-  "last_changed": "2026-12-28T04:42:27Z",
+  "last_changed": "2026-12-28T04:42:32Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1727,11 +1727,12 @@
       "date": "2026-12-25T14:24:30Z",
       "updates": [
         "2026-12-28T04:14:58Z",
-        "2026-12-28T04:14:58Z"
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:42:32Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nDo not misrepresent the extent to which it implements reasonable and appropriate software development practices or secures consumers' financial assets.\nEstablish, implement, and maintain a comprehensive information security program protecting consumers' financial assets.\nObtain initial and biennial data security assessments for ten years, disclose all material facts to assessors, and not misrepresent facts material to the assessments.\nReturn recovered assets to users and submit a report summarizing compliance at the conclusion of the program.\nLasts 10 years, with exceptions.",
+      "text": "Consumer redress: make recovered assets available for consumers, approximately $37,500,000 in nominal value as of the date of the Breach, or liquidated value.\nEstablish and maintain a comprehensive information security program protecting consumers’ financial assets, with risk assessments, safeguards, secure software practices, monitoring, and a way to pause or limit systems enabling irrevocable actions unless technically infeasible.\nObtain an initial and biennial independent third-party information security assessment; biennial assessments continue for ten years.\nDo not misrepresent the extent of secure software development practices or protection of consumers’ financial assets.\nNotify consumers of the asset return for eleven months and return remaining recovered assets where technically feasible, subject to the stated deadlines.\nLasts 10 years from issuance, subject to the order’s stated extension terms.",
       "definitions": [],
       "fields": {
         "company": "Illusory Systems, Inc. d/b/a Nomad",
@@ -1742,7 +1743,7 @@
           "security"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
         "documents": [
           {
@@ -1771,12 +1772,13 @@
         "authority": "FTC Act § 5 (deception)",
         "authority_source": "analysis",
         "forum_label": "FTC",
+        "key_definitions": [],
         "awaiting_final": true
       },
-      "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
+      "record_id": "2026-12-28-nomadorder-d5ddd4",
       "citation": {
-        "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
-        "page": 38,
+        "record_id": "2026-12-28-nomadorder-d5ddd4",
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -7069,5 +7071,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-28T04:42:22Z"
+  "published_at": "2026-12-28T04:42:28Z"
 }
