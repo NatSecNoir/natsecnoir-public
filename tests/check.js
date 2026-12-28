@@ -322,7 +322,7 @@ assert.match(card[0], /<span class="gn">5<\/span>/, "index card shows the row co
   assert.ok(!wt.includes("b-proposed") && !wt.includes("comments by"), "no Proposed badge once awaiting the final order");
   assert.match(bbD, /From the FTC(&#39;|')s analysis of the proposed order; the order(&#39;|')s text is not in yet\./, "analysis-only note");
   assert.match(bbD, /<a href="\/records\/2024-02-27-fix-ftc-analysis-ft0003\/">Covered Information<\/a>/, "no public text: the link goes to the record");
-  assert.match(bbD, /worded differently from <a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">BetterHelp, Inc\. \(2023\)<\/a>/, "worded differently, linked");
+  assert.match(bbD, /variant of <a href="\/records\/2023-07-07-fix-ftc-order-ft0002\/text\/#p2">BetterHelp, Inc\. \(2023\)<\/a>/, "a variant names the earlier order, linked");
   const lab = main.find((r) => r.includes("Lab Co."));
   assert.match(lab, /class="row withdrawn"/);
   assert.match(lab, /b-withdrawn">Withdrawn<\/span> · <span class="b-vacated">Vacated<\/span>/, "Withdrawn and Vacated under the company");

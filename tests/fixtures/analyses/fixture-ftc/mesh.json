@@ -57,7 +57,7 @@
      }
     ],
     "forum_label": "FTC",
-    "authority": "FTC Act § 5 (deception); FTC Act § 5 (unfairness)",
+    "authority": "FTC Act \u00a7 5 (deception); FTC Act \u00a7 5 (unfairness)",
     "authority_source": "complaint",
     "case_status": "final",
     "key_definitions": [
@@ -104,7 +104,7 @@
      }
     ],
     "forum_label": "FTC",
-    "authority": "GLBA (Safeguards Rule); FTC Act § 5 (unfairness)",
+    "authority": "GLBA (Safeguards Rule); FTC Act \u00a7 5 (unfairness)",
     "authority_source": "analysis",
     "proposed_date": "2024-02-27",
     "comment_by": "2024-03-28",
@@ -121,6 +121,20 @@
        "date": "2023-07-07",
        "record_id": "2023-07-07-fix-ftc-order-ft0002",
        "page": 2
+      },
+      "compare": {
+       "relation": "variant",
+       "from": {
+        "key": "ftc-2023169",
+        "label": "BetterHelp, Inc.",
+        "date": "2023-07-07",
+        "record_id": "2023-07-07-fix-ftc-order-ft0002",
+        "page": 2,
+        "term": "Covered Information"
+       },
+       "counts": {
+        "words_changed": 2
+       }
       }
      }
     ]
@@ -162,8 +176,8 @@
     "date": "2025-09-01",
     "order_type": "vacated",
     "forum": "administrative",
-    "forum_label": "FTC → 11th Cir.",
-    "authority": "FTC Act § 5 (unfairness)",
+    "forum_label": "FTC \u2192 11th Cir.",
+    "authority": "FTC Act \u00a7 5 (unfairness)",
     "topics": [
      "security"
     ],

@@ -66,7 +66,7 @@ eleventyComputed:
           <ul>
           {% for k in row.key_definitions %}
             {%- set c = k.cmp %}
-            {%- set head %}<a href="{{ k.url }}">{{ k.term }}</a>{% if k.page %} · <span class="date">p. {{ k.page }}</span>{% endif %}{% if c %} · {{ c.label }} {% if c.from_url %}<a href="{{ c.from_url }}">{{ c.from }}</a>{% else %}{{ c.from }}{% endif %}{% if c.renamed %} &ldquo;{{ c.renamed }}&rdquo; (renamed {{ k.term }}){% endif %}{% if c.suffix %}, {{ c.suffix }}{% endif %}{% if c.counts %} · {{ c.counts }}{% endif %}{% if c.tag %} · {{ c.tag }}{% endif %}{% elif k.was %} · worded differently from <a href="{{ k.was.url }}">{{ k.was.label }}{% if k.was.year %} ({{ k.was.year }}){% endif %}</a>{% endif %}{% endset %}
+            {%- set head %}<a href="{{ k.url }}">{{ k.term }}</a>{% if k.page %} · <span class="date">p. {{ k.page }}</span>{% endif %}{% if c %} · {{ c.label }} {% if c.from_url %}<a href="{{ c.from_url }}">{{ c.from }}</a>{% else %}{{ c.from }}{% endif %}{% if c.renamed %} &ldquo;{{ c.renamed }}&rdquo; (renamed {{ k.term }}){% endif %}{% if c.suffix %}, {{ c.suffix }}{% endif %}{% if c.counts %} · {{ c.counts }}{% endif %}{% if c.tag %} · {{ c.tag }}{% endif %}{% endif %}{% endset %}
             <li>{% if c and (c.hunks.length or c.note) %}<details class="defchange"><summary>{{ head | safe }}</summary>
               <div class="dc-body">
                 {% if c.note %}<p class="dc-note"><strong>Note</strong> {{ c.note }} <span class="dc-src">Reading assisted by machine generation; checked against the changed words.</span></p>{% endif %}
