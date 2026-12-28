@@ -73,7 +73,8 @@ eleventyComputed:
                 {% if c.hunks.length %}<p class="dc-key">Changed words: <ins>added</ins> <del>removed</del>. Citations, spelling and numbering ignored.</p>
                 <ol class="dc-hunks">{% for h in c.hunks %}<li>{% if h.before %}<span class="ctx">… {{ h.before }}</span> {% endif %}{% if h.removed %}<del>{{ h.removed }}</del>{% endif %}{% if h.removed and h.added %} {% endif %}{% if h.added %}<ins>{{ h.added }}</ins>{% endif %}{% if h.after %} <span class="ctx">{{ h.after }} …</span>{% endif %}</li>{% endfor %}</ol>{% endif %}
                 <p class="dc-links">Read both in full: <a href="{{ k.url }}">this order{% if k.page %}, p. {{ k.page }}{% endif %}</a>{% if c.from_url %} · <a href="{{ c.from_url }}">{{ c.from_short }}{% if c.from_page %}, p. {{ c.from_page }}{% endif %}</a>{% endif %}</p>
-              </div></details>{% else %}{{ head | safe }}{% endif %}</li>
+              </div></details>{% elif k.quote %}<details class="defchange"><summary>{{ head | safe }}</summary>
+              <div class="dc-body"><p>{{ k.quote }}</p><p class="dc-links">Read it in the order: <a href="{{ k.url }}">this order{% if k.page %}, p. {{ k.page }}{% endif %}</a></p></div></details>{% else %}{{ head | safe }}{% endif %}</li>
           {% endfor %}
           </ul>
         </div>
