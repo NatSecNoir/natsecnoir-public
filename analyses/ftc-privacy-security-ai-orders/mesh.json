@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-28T00:58:58Z",
+  "last_changed": "2026-12-28T01:23:30Z",
   "schema_version": 1,
   "entries": [
     {
@@ -5801,7 +5801,8 @@
             "family": "artificial intelligence",
             "page": 11,
             "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
-            "fingerprint": "d185819b1eed"
+            "fingerprint": "d185819b1eed",
+            "quote": "\"Super Intelligence\" means a machine-based system that can, for a given set of human-defined objectives, make predictions, recommendations, or decisions influencing real or virtual environments. Such systems use machine and human-based inputs to: (1) perceive real and virtual environments; (2) abstract such perceptions into models through analysis in an automated manner; and (3) use model inference to formulate options for information or action."
           }
         ]
       },
