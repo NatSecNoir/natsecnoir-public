@@ -12,7 +12,8 @@
   /* table row hover: a cool blue-grey in light, a faint navy wash in dark (owner directive 2026-11-22) */
   --row-hover:#EEF1F5;
   /* status semantic colours (U6, Conditional Approvals) — the one non-greyscale/navy exception,
-     used only on exemption-status badges; the palette guard whitelists exactly these. */
+     used on exemption-status badges and on added/removed words in FTC definitions; the palette guard
+     whitelists exactly these. */
   --ok:#1B7A47; --ok-bg:rgba(27,122,71,.10); --warn:#8A5A00; --warn-bg:rgba(138,90,0,.12);
   --bad:#A23A32; --bad-bg:rgba(162,58,50,.10);
   /* type roles. --serif is the display face (titles, standfirsts, glosses); --text is the reading face for
@@ -527,3 +528,13 @@ article.fulltext.structured :target { background: var(--raised); outline: 3px so
 .history-page .ltable .noresults td { color: var(--muted); text-align: center; padding: 22px; }
 @media (max-width: 820px) { .history-page .ltable { min-width: 760px; } }
 .history-page .ltable.current tr.ctx td { color: var(--muted); }
+
+/* FTC key definitions: how one differs from its closest earlier version (plan 2026-12-25-001, Option A) */
+.ftc-page #ledger details.defchange > summary { cursor: pointer; }
+.ftc-page #ledger .dc-body { margin: 8px 0 8px 18px; padding: 8px 14px; border-left: 2px solid var(--line); }
+.ftc-page #ledger .dc-key, .ftc-page #ledger .dc-src { font-size: 12px; color: var(--muted); }
+.ftc-page #ledger .dc-src { display: block; }
+.ftc-page #ledger .dc-hunks li { margin: 6px 0; line-height: 1.55; }
+.ftc-page #ledger .dc-hunks .ctx { color: var(--muted); }
+.ftc-page #ledger ins { color: var(--ink); background: var(--ok-bg); text-decoration: none; border-bottom: 1px solid var(--ok); padding: 0 2px; }
+.ftc-page #ledger del { color: var(--ink); background: var(--bad-bg); text-decoration: line-through; border-bottom: 1px solid var(--bad); padding: 0 2px; }

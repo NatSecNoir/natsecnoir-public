@@ -65,7 +65,15 @@ eleventyComputed:
         <div class="history keydefs"><strong>Key definitions</strong>
           <ul>
           {% for k in row.key_definitions %}
-            <li><a href="{{ k.url }}">{{ k.term }}</a>{% if k.page %} · <span class="date">p. {{ k.page }}</span>{% endif %}{% if k.was %} · worded differently from <a href="{{ k.was.url }}">{{ k.was.label }}{% if k.was.year %} ({{ k.was.year }}){% endif %}</a>{% endif %}</li>
+            {%- set c = k.cmp %}
+            {%- set head %}<a href="{{ k.url }}">{{ k.term }}</a>{% if k.page %} · <span class="date">p. {{ k.page }}</span>{% endif %}{% if c %} · {{ c.label }} {% if c.from_url %}<a href="{{ c.from_url }}">{{ c.from }}</a>{% else %}{{ c.from }}{% endif %}{% if c.renamed %} &ldquo;{{ c.renamed }}&rdquo; (renamed {{ k.term }}){% endif %}{% if c.suffix %}, {{ c.suffix }}{% endif %}{% if c.counts %} · {{ c.counts }}{% endif %}{% if c.tag %} · {{ c.tag }}{% endif %}{% elif k.was %} · worded differently from <a href="{{ k.was.url }}">{{ k.was.label }}{% if k.was.year %} ({{ k.was.year }}){% endif %}</a>{% endif %}{% endset %}
+            <li>{% if c and (c.hunks.length or c.note) %}<details class="defchange"><summary>{{ head | safe }}</summary>
+              <div class="dc-body">
+                {% if c.note %}<p class="dc-note"><strong>Note</strong> {{ c.note }} <span class="dc-src">Reading assisted by machine generation; checked against the changed words.</span></p>{% endif %}
+                {% if c.hunks.length %}<p class="dc-key">Changed words: <ins>added</ins> <del>removed</del>. Citations, spelling and numbering ignored.</p>
+                <ol class="dc-hunks">{% for h in c.hunks %}<li>{% if h.before %}<span class="ctx">… {{ h.before }}</span> {% endif %}{% if h.removed %}<del>{{ h.removed }}</del>{% endif %}{% if h.removed and h.added %} {% endif %}{% if h.added %}<ins>{{ h.added }}</ins>{% endif %}{% if h.after %} <span class="ctx">{{ h.after }} …</span>{% endif %}</li>{% endfor %}</ol>{% endif %}
+                <p class="dc-links">Read both in full: <a href="{{ k.url }}">this order{% if k.page %}, p. {{ k.page }}{% endif %}</a>{% if c.from_url %} · <a href="{{ c.from_url }}">{{ c.from_short }}{% if c.from_page %}, p. {{ c.from_page }}{% endif %}</a>{% endif %}</p>
+              </div></details>{% else %}{{ head | safe }}{% endif %}</li>
           {% endfor %}
           </ul>
         </div>

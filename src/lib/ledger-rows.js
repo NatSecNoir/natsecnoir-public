@@ -312,6 +312,33 @@ function ftcPageLink(r, page) {
   return r.textUrl && page ? `${r.textUrl}#p${page}` : r.url;
 }
 
+// How a key definition differs from its closest earlier version (plan 2026-12-25-001 R1-R6): the mesh carries
+// an allowlisted `compare`; the changed words are present only when both orders' text is public.
+export function ftcCompare(c, byId, term) {
+  if (!c || !["same", "variant", "different"].includes(c.relation)) return null;
+  const src = c.from || {};
+  const rec = byId.get(src.record_id);
+  const year = (src.date || "").slice(0, 4);
+  const counts = c.counts || {};
+  const parts = [["clauses_added", "clause added", "clauses added"], ["clauses_removed", "clause removed", "clauses removed"],
+    ["words_changed", "word changed", "words changed"]]
+    .filter(([k]) => counts[k]).map(([k, one, many]) => `${counts[k]} ${counts[k] === 1 ? one : many}`);
+  const minor = c.relation === "variant" && c.tag === "wording only";
+  const relation = minor ? "same" : c.relation;
+  return {
+    relation,
+    label: { same: "same wording as", variant: "variant of", different: "a different definition from" }[relation],
+    from: year ? `${src.label} (${year})` : src.label || "an earlier order",
+    from_url: ftcPageLink(rec, src.page), from_short: src.label || "", from_page: src.page,
+    renamed: c.renamed && relation !== "different" && src.term && src.term !== term ? src.term : "",
+    suffix: minor ? "minor edits" : "",
+    counts: relation === "variant" ? parts.join(", ") : "",
+    tag: relation === "variant" ? c.tag || "" : "",
+    note: relation === "variant" ? c.note || "" : "",
+    hunks: relation === "variant" ? c.hunks || [] : [],
+  };
+}
+
 function ftcBadges(f) {
   const out = [];
   const status = f.case_status === "withdrawn" || f.case_status === "dismissed" ? f.case_status
@@ -356,7 +383,8 @@ export function ftcRows(mesh, records) {
       const c = k.changed_from;
       const was = c && byId.has(c.record_id)
         ? { label: c.label, year: (c.date || "").slice(0, 4), url: ftcPageLink(byId.get(c.record_id), c.page) } : null;
-      return { term: k.term, page: k.page, url: ftcPageLink(byId.get(k.record_id), k.page), was };
+      return { term: k.term, page: k.page, url: ftcPageLink(byId.get(k.record_id), k.page), was,
+        cmp: ftcCompare(k.compare, byId, k.term) };
     });
     // Links column: the current order if it is in, else the newest current document; the complaint before it
     // (editor 2026-12-25: "complaint · order" or "complaint · proposed order").

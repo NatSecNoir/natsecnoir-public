@@ -6,7 +6,7 @@ import vm from "node:vm";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
-import { rowGrainRows, partyOf, ftcMoney, ftcRows } from "../src/lib/ledger-rows.js";
+import { rowGrainRows, partyOf, ftcMoney, ftcRows, ftcCompare } from "../src/lib/ledger-rows.js";
 import { firstSentence } from "../src/lib/text.js";
 import { statusOf, daOfDocket, EXPIRING_DAYS, NO_MODELS_SENTINEL } from "../src/lib/approvals-status.js";
 
@@ -952,6 +952,22 @@ assert.ok(idxHtml.indexOf("/analyses/supply-chain-watch-lists/") < idxHtml.index
     case_links: [{ label: "Old order", url: "https://example.gov/o", column: "2019 order" }, { label: "Other", url: "https://example.gov/p" }] } }] },
     [{ id: "r1", url: "/records/r1/", title: "Complaint" }]);
   assert.deepEqual(c.links.map((k) => k.label), ["complaint", "2019 order"], "only a filing with a column label reaches Links");
+}
+
+// Key-definition changes (plan 2026-12-25-001 R1-R6).
+{
+  const byId = new Map([["o", { id: "o", url: "/records/o/", textUrl: "/records/o/text/" }]]);
+  const from = { label: "Old Co.", date: "2019-05-02", record_id: "o", page: 3, term: "Personal Information" };
+  const v = ftcCompare({ relation: "variant", from, counts: { clauses_added: 1, words_changed: 2, clauses_removed: 0 },
+    hunks: [{ added: "x" }], tag: "narrows" }, byId, "Personal Information");
+  assert.equal(v.counts, "1 clause added, 2 words changed");
+  assert.equal(v.tag, "narrows");
+  assert.equal(v.from_url, "/records/o/text/#p3");
+  const w = ftcCompare({ relation: "variant", renamed: true, from, tag: "wording only", hunks: [{ added: "x" }] }, byId, "Covered Information");
+  assert.equal(`${w.label} ${w.suffix}`, "same wording as minor edits");
+  assert.equal(w.renamed, "Personal Information");
+  assert.equal(w.hunks.length, 0);
+  assert.equal(ftcCompare(undefined, byId, "x"), null);
 }
 
 console.log("site check: ok");
