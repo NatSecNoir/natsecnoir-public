@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-28",
-  "last_changed": "2026-12-28T03:22:37Z",
+  "last_changed": "2026-12-28T04:14:58Z",
   "schema_version": 1,
   "entries": [
     {
@@ -109,21 +109,24 @@
       "kind": "ingest",
       "label": "accessiBe Inc. and accessiBe Ltd. (collectively, accessiBe)",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "Monetary relief of $1,000,000.\nDo not claim that automated products, including accessWidget's artificial intelligence and other automated technology, make any website WCAG compliant or ensure continued compliance without competent and reliable evidence.\nDo not misrepresent material facts about products or services, including their value, cost, restrictions, performance, features, benefits, efficacy, nature, or characteristics.\nDo not misrepresent third-party reviews, articles, or blog posts as independent or impartial, or endorsers as independent users or organizations providing objective information.\nClearly and conspicuously disclose unexpected material connections between endorsers and accessiBe, its products or services, or affiliated persons or entities.\nClearly and conspicuously disclose before consumers incur a financial obligation that the products do not correct barriers on third-party domains or subdomains unless those domains also use the product.\nLasts 20 years.",
+      "text": "Consumer redress: $1,000,000.\nSubstantiate claims about accessibility products, including claims of WCAG compliance or continued automatic compliance, with competent and reliable evidence.\nDo not make material misrepresentations about products or services.\nDo not misrepresent reviews, endorsements, or reviewers’ independence; disclose unexpected material connections with endorsers clearly and near the endorsement.\nBefore consumers incur a financial obligation, clearly disclose that the product will not correct barriers on third-party domains or subdomains unless those domains also use it.\nProvide customer information sufficient for the Commission to administer redress to accessWidget purchasers or subscribers.\nThe Order terminates 20 years after issuance, subject to the stated extension if a federal complaint alleging a violation is filed.",
       "definitions": [],
       "fields": {
         "company": "accessiBe Inc. and accessiBe Ltd. (collectively, accessiBe)",
-        "date": "2025-01-06",
+        "date": "2025-04-21",
         "order_type": "consent",
         "forum": "administrative",
         "topics": [
           "ai"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-accessibe-analysis-of-proposed-consent-order-to-efa97b",
         "documents": [
           {
@@ -131,21 +134,33 @@
             "kind": "analysis",
             "date": "2025-01-06",
             "stage": "proposed",
+            "status": "superseded"
+          },
+          {
+            "record_id": "2026-12-28-complaint-222-3156-accessibe-final-consent-packa-c249a1",
+            "kind": "complaint",
+            "date": "2025-04-21"
+          },
+          {
+            "record_id": "2026-12-28-d-o-222-3156-accessibe-final-consent-package-wit-f3fe2d",
+            "kind": "order",
+            "date": "2025-04-21",
+            "stage": "final",
             "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2025-01-06",
         "comment_by": "2025-02-05",
         "authority": "FTC Act § 5 (deception)",
         "authority_source": "analysis",
         "forum_label": "FTC",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-accessibe-analysis-of-proposed-consent-order-to-efa97b",
+      "record_id": "2026-12-28-d-o-222-3156-accessibe-final-consent-package-wit-f3fe2d",
       "citation": {
-        "record_id": "2026-12-25-accessibe-analysis-of-proposed-consent-order-to-efa97b",
-        "page": 66,
+        "record_id": "2026-12-28-d-o-222-3156-accessibe-final-consent-package-wit-f3fe2d",
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -1416,7 +1431,9 @@
       "kind": "ingest",
       "label": "General Motors LLC, General Motors Holdings LLC, and OnStar, LLC",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "No money\nFor five years, do not share certain geolocation and driver behavior data with consumer reporting agencies.\nObtain affirmative express consent before collecting, using, or sharing certain geolocation and driver behavior data.\nLet consumers withhold or withdraw affirmative express consent to collection, use, and sharing of covered data.\nLimit data collection to what is reasonably necessary for the specific purpose for which it was collected.\nCreate a purpose-based retention schedule and delete covered data previously collected without affirmative express consent, subject to stated exceptions.\nGive consumers access to copies of their data, deletion requests, and the ability to disable precise geolocation collection and opt out of all data collection, subject to stated exceptions.\nRequest third parties delete previously shared covered data and stop sharing with third parties that do not respond; do not misrepresent collection, use, sharing, or deletion practices.\nLasts 20 years.",
@@ -1439,13 +1456,18 @@
             "date": "2025-01-30",
             "stage": "proposed",
             "status": "current"
+          },
+          {
+            "record_id": "2026-12-28-2423052c4828gmlexisfinalcomplaint-b3656d",
+            "kind": "complaint",
+            "date": "2026-01-13"
           }
         ],
         "case_status": "proposed",
         "proposed_date": "2025-01-30",
         "comment_by": "2025-03-03",
         "authority": "FTC Act § 5 (deception, unfairness)",
-        "authority_source": "analysis",
+        "authority_source": "complaint",
         "forum_label": "FTC",
         "awaiting_final": true
       },
@@ -1509,14 +1531,17 @@
       "kind": "ingest",
       "label": "GoDaddy Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nDo not misrepresent the security, confidentiality, integrity, or availability of hosting services or consumers’ personal information.\nEstablish, implement, and document a comprehensive information security program tailored to the prior data-security shortcomings.\nObtain initial and biennial information-security assessments by an independent third party for 20 years.\nLasts 20 years.",
+      "text": "No money\nDo not misrepresent the security of Hosting Services or Covered Information, security measures used, or participation in privacy or security programs.\nEstablish and maintain a comprehensive information security program with documented risk assessments, safeguards, and specified security controls for hosting services and covered information.\nImplement specified security measures, including asset inventories and alerts, event monitoring and logging, secure authentication, phishing-resistant multifactor authentication, and API protections.\nObtain an initial and biennial independent third-party information-security assessment.\nReport covered incidents to the Commission within 10 days of notifying a government entity.\nLasts 20 years.",
       "definitions": [],
       "fields": {
         "company": "GoDaddy Inc.",
-        "date": "2025-02-13",
+        "date": "2025-05-21",
         "order_type": "consent",
         "forum": "administrative",
         "topics": [
@@ -1524,7 +1549,7 @@
           "security"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-godaddy-inc-analysis-of-proposed-consent-order-t-c57ff5",
         "documents": [
           {
@@ -1532,21 +1557,33 @@
             "kind": "analysis",
             "date": "2025-02-13",
             "stage": "proposed",
+            "status": "superseded"
+          },
+          {
+            "record_id": "2026-12-28-godaddy-complaint-6a1301",
+            "kind": "complaint",
+            "date": "2025-05-21"
+          },
+          {
+            "record_id": "2026-12-28-godaddy-d-o-c5ab32",
+            "kind": "order",
+            "date": "2025-05-21",
+            "stage": "final",
             "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2025-02-13",
         "comment_by": "2025-03-17",
         "authority": "FTC Act § 5 (deception, unfairness)",
         "authority_source": "analysis",
         "forum_label": "FTC",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-godaddy-inc-analysis-of-proposed-consent-order-t-c57ff5",
+      "record_id": "2026-12-28-godaddy-d-o-c5ab32",
       "citation": {
-        "record_id": "2026-12-25-godaddy-inc-analysis-of-proposed-consent-order-t-c57ff5",
-        "page": 16,
+        "record_id": "2026-12-28-godaddy-d-o-c5ab32",
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -1556,7 +1593,9 @@
       "kind": "ingest",
       "label": "Gravy Analytics, Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "No money\nDo not sell, license, transfer, share, disclose, or use sensitive location data in products or services.\nImplement and maintain a program to prevent the use, sale, license, transfer, sharing, or disclosure of sensitive location data.\nPrevent recipients from associating consumers with LGBTQ+ service locations or protests, or using location data to identify or locate a person's home.\nDo not collect, use, maintain, or disclose location data after opt-out or without a prior record of consumer consent; assess suppliers and stop using data without consent.\nProvide consumers ways to identify recipients, request deletion, withdraw consent, and request deletion of previously collected location data.\nDelete or destroy historic location data and data products developed from it, unless consent or qualifying deidentification or nonsensitive treatment permits retention.\nEstablish and maintain a comprehensive privacy program; lasts 20 years.",
@@ -1580,13 +1619,18 @@
             "date": "2024-12-06",
             "stage": "proposed",
             "status": "current"
+          },
+          {
+            "record_id": "2026-12-28-gravy-final-complaint-c5d872",
+            "kind": "complaint",
+            "date": "2025-01-13"
           }
         ],
         "case_status": "proposed",
         "proposed_date": "2024-12-06",
         "comment_by": "2025-01-06",
-        "authority": "FTC Act § 5 (deception, unfairness)",
-        "authority_source": "analysis",
+        "authority": "FTC Act § 5 (unfairness)",
+        "authority_source": "complaint",
         "forum_label": "FTC",
         "awaiting_final": true
       },
@@ -1603,14 +1647,17 @@
       "kind": "ingest",
       "label": "Illuminate Education, Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nDelete or destroy covered information not retained to provide products or services under customer contracts or as requested by customers.\nDocument and follow a retention schedule stating purposes for collecting covered information and when it will be deleted.\nEstablish, implement, and maintain a comprehensive information security program protecting covered information.\nObtain initial and biennial independent information-security assessments for 10 years.\nDo not misrepresent protections for covered information or the timing of breach or unintended-disclosure notifications.\nLasts 10 years.",
+      "text": "No money.\nWithin 90 days, delete or destroy Covered Information not reasonably necessary for contracted services or requested by customers; stop collecting, processing, or maintaining unnecessary information.\nWithin 90 days, publish and follow a retention schedule for Covered Information that must be deleted, with purposes, business needs, and deletion timeframes.\nEstablish and maintain a comprehensive information-security program, including risk assessments, safeguards, encryption, phishing-resistant multifactor authentication, training, testing, and incident response.\nObtain an initial and biennial independent third-party information-security assessment; biennial assessments cover each two-year period for ten years after issuance.\nDo not misrepresent privacy or security protections or breach-notification timing; report Covered Incidents to the FTC within 14 days of notifying a government entity.\nLasts 10 years from issuance, subject to the order's stated extension terms.",
       "definitions": [],
       "fields": {
         "company": "Illuminate Education, Inc.",
-        "date": "2025-12-04",
+        "date": "2026-06-05",
         "order_type": "consent",
         "forum": "administrative",
         "topics": [
@@ -1618,7 +1665,7 @@
           "security"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-illuminate-education-inc-analysis-of-proposed-co-1b3efd",
         "documents": [
           {
@@ -1626,21 +1673,33 @@
             "kind": "analysis",
             "date": "2025-12-04",
             "stage": "proposed",
+            "status": "superseded"
+          },
+          {
+            "record_id": "2026-12-28-illuminatefinalcomplaint-270e36",
+            "kind": "complaint",
+            "date": "2026-06-05"
+          },
+          {
+            "record_id": "2026-12-28-illuminatefinalorder-ac6166",
+            "kind": "order",
+            "date": "2026-06-05",
+            "stage": "final",
             "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2025-12-04",
         "comment_by": "2026-01-05",
         "authority": "FTC Act § 5 (deception, unfairness)",
         "authority_source": "analysis",
         "forum_label": "FTC",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-illuminate-education-inc-analysis-of-proposed-co-1b3efd",
+      "record_id": "2026-12-28-illuminatefinalorder-ac6166",
       "citation": {
-        "record_id": "2026-12-25-illuminate-education-inc-analysis-of-proposed-co-1b3efd",
-        "page": 24,
+        "record_id": "2026-12-28-illuminatefinalorder-ac6166",
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -1650,7 +1709,10 @@
       "kind": "ingest",
       "label": "Illusory Systems, Inc. d/b/a Nomad",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "No money\nDo not misrepresent the extent to which it implements reasonable and appropriate software development practices or secures consumers' financial assets.\nEstablish, implement, and maintain a comprehensive information security program protecting consumers' financial assets.\nObtain initial and biennial data security assessments for ten years, disclose all material facts to assessors, and not misrepresent facts material to the assessments.\nReturn recovered assets to users and submit a report summarizing compliance at the conclusion of the program.\nLasts 10 years, with exceptions.",
@@ -1667,6 +1729,18 @@
         "requires_source": "FTC analysis",
         "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
         "documents": [
+          {
+            "record_id": "2026-12-28-nomadcomplaintclean-71f8dc",
+            "kind": "complaint",
+            "date": "2025-12-16"
+          },
+          {
+            "record_id": "2026-12-28-nomadorder-d5ddd4",
+            "kind": "order",
+            "date": "2025-12-16",
+            "stage": "proposed",
+            "status": "current"
+          },
           {
             "record_id": "2026-12-25-illusory-systems-inc-analysis-of-proposed-consen-cd861b",
             "kind": "analysis",
@@ -2055,7 +2129,9 @@
       "kind": "ingest",
       "label": "Marriott International, Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "No money\nDo not misrepresent how consumer personal information is collected, maintained, used, deleted, disclosed, or protected.\nEstablish, implement, and document a comprehensive information security program with safeguards addressing prior security shortcomings.\nObtain initial and biennial information security assessments by an independent third party for 20 years.\nProvide U.S. consumers a clear method and website and mobile-app link to request deletion of personal information associated with an email address or Loyalty Rewards Program account number.\nLasts 20 years.",
@@ -2079,6 +2155,11 @@
             "date": "2024-10-11",
             "stage": "proposed",
             "status": "current"
+          },
+          {
+            "record_id": "2026-12-28-1923022marriottcomplaint-0-9dbf48",
+            "kind": "complaint",
+            "date": "2024-12-20"
           }
         ],
         "case_status": "proposed",
@@ -2275,7 +2356,9 @@
       "kind": "ingest",
       "label": "Mobilewalla Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "No money\nDo not sell, license, transfer, share, disclose, or use sensitive location data in products or services.\nDo not collect or retain information obtained from real-time bidding exchanges for purposes other than participating in the auctions.\nDo not sell or disclose location data that may determine an individual's private residence.\nAssess suppliers and verify that consumers consented to the collection and use of location data; stop using, selling, or disclosing data without consent.\nProvide ways to withdraw consent or request deletion, then stop collecting and delete location data as required.\nDelete historic location data, phone numbers, and related work product unless the stated consent or deidentification conditions apply.\nMaintain a comprehensive privacy program and a retention schedule; do not retain covered information indefinitely.\nLasts 20 years.",
@@ -2298,6 +2381,11 @@
             "date": "2024-12-06",
             "stage": "proposed",
             "status": "current"
+          },
+          {
+            "record_id": "2026-12-28-mobilewalla-complaint-f57fcc",
+            "kind": "complaint",
+            "date": "2025-01-13"
           }
         ],
         "case_status": "proposed",
@@ -2636,21 +2724,25 @@
       "kind": "ingest",
       "label": "Rytr LLC",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nRytr must not advertise, promote, market, offer for sale, or sell any service dedicated to or offered as generating consumer or customer reviews or testimonials.\nLasts 20 years",
+      "text": "No money\nMust not advertise, market, promote, offer for sale, or sell any service dedicated to or promoted as generating consumer or customer reviews or testimonials.\nLasts 20 years from issuance, or 20 years from the most recent complaint alleging an order violation, whichever is later.",
       "definitions": [],
       "fields": {
         "company": "Rytr LLC",
-        "date": "2024-10-03",
+        "date": "2024-12-16",
         "order_type": "consent",
         "forum": "administrative",
         "topics": [
           "ai"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-rytr-llc-analysis-of-proposed-consent-order-to-a-b89b6d",
         "documents": [
           {
@@ -2658,21 +2750,38 @@
             "kind": "analysis",
             "date": "2024-10-03",
             "stage": "proposed",
+            "status": "superseded"
+          },
+          {
+            "record_id": "2026-12-28-2323052c4806finalorder-1782e1",
+            "kind": "order",
+            "date": "2024-12-16",
+            "stage": "final",
             "status": "current"
+          },
+          {
+            "record_id": "2026-12-28-2323052c4806rytrfinalcomplaint-9a6bac",
+            "kind": "complaint",
+            "date": "2024-12-16"
+          },
+          {
+            "record_id": "2026-12-28-rytr-order-727c64",
+            "kind": "other",
+            "date": "2025-12-22"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2024-10-03",
         "comment_by": "2024-11-04",
         "authority": "FTC Act § 5 (deception, unfairness)",
         "authority_source": "analysis",
         "forum_label": "FTC",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-rytr-llc-analysis-of-proposed-consent-order-to-a-b89b6d",
+      "record_id": "2026-12-28-2323052c4806finalorder-1782e1",
       "citation": {
-        "record_id": "2026-12-25-rytr-llc-analysis-of-proposed-consent-order-to-a-b89b6d",
-        "page": 115,
+        "record_id": "2026-12-28-2323052c4806finalorder-1782e1",
+        "page": 1,
         "paragraph": null,
         "quote": ""
       }
@@ -2776,40 +2885,114 @@
       "kind": "ingest",
       "label": "Apitor Technology Co., Ltd.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty: $500,000, suspended due to Apitor’s inability to pay.\nDo not collect or use data from children without making reasonable efforts to directly notify parents and obtaining verifiable parental consent.\nDelete children’s personal information previously collected without parental consent.",
+      "text": "Civil penalty judgment of $500,000, suspended subject to the stated financial representations.\nProvide direct notice to parents and obtain verifiable parental consent before collecting, using, or disclosing children's personal information, subject to COPPA exceptions.\nDelete a child's personal information at a parent's request and do not retain it longer than reasonably necessary for its collection purpose.\nWithin 60 days, delete affected users' personal information unless direct notice was provided and verifiable parental consent obtained; submit a sworn statement about the notice, consent, retained data, and deletions.\nLasts permanently.",
       "definitions": [],
       "fields": {
         "company": "Apitor Technology Co., Ltd.",
-        "date": "2025-09-30",
+        "date": "2025-09-29",
         "order_type": "consent",
         "forum": "court",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "DOJ announcement",
+        "requires_source": "order",
         "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
         "documents": [
+          {
+            "record_id": "2026-12-28-apitor-complaint-9e4a1b",
+            "kind": "complaint",
+            "date": "2025-09-02"
+          },
+          {
+            "record_id": "2026-12-28-apitor-order-bdb625",
+            "kind": "order",
+            "date": "2025-09-29",
+            "stage": "final",
+            "status": "current"
+          },
           {
             "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
             "kind": "announcement",
             "date": "2025-09-30"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2025-09-30",
-        "authority": "",
-        "authority_source": "",
+        "authority": "COPPA Rule",
+        "authority_source": "complaint",
         "forum_label": "N.D. Cal.",
-        "awaiting_final": true
+        "key_definitions": [
+          {
+            "term": "Personal Information",
+            "family": "personal information",
+            "page": 5,
+            "record_id": "2026-12-28-apitor-order-bdb625",
+            "fingerprint": "22b4f17bd644",
+            "changed_from": {
+              "key": "ftc-cd-cal-2-25-cv-00447",
+              "label": "Cognosphere, LLC",
+              "date": "2025-01-21",
+              "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+              "page": 7
+            },
+            "compare": {
+              "relation": "variant",
+              "renamed": false,
+              "from": {
+                "key": "ftc-nd-cal-3-23-cv-02495",
+                "label": "Edmodo, LLC",
+                "date": "2023-06-28",
+                "term": "Personal Information",
+                "record_id": "2026-12-26-united-states-v-edmodo-llc-34bee9",
+                "page": 6
+              },
+              "counts": {
+                "clauses_added": 1,
+                "clauses_removed": 0,
+                "words_changed": 0
+              },
+              "hunks": [
+                {
+                  "before": "physical address including street name and name of a city or town;",
+                  "removed": "",
+                  "added": "STIP. ORDER FOR PERM. INJUNCTION, CIV. PENALTY JUDGMENT & OTHER RELIEF Case No. 3:25-cv-07363 3.",
+                  "after": "Online Contact Information; 4. A screen or user name where it functions in"
+                }
+              ]
+            }
+          },
+          {
+            "term": "Release of Personal Information",
+            "family": "personal information",
+            "page": 6,
+            "record_id": "2026-12-28-apitor-order-bdb625",
+            "fingerprint": "8fc2269f4876",
+            "compare": {
+              "relation": "same",
+              "renamed": false,
+              "from": {
+                "key": "ftc-cd-cal-2-25-cv-00447",
+                "label": "Cognosphere, LLC",
+                "date": "2025-01-21",
+                "term": "Release of Personal Information",
+                "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
+                "page": 8
+              }
+            }
+          }
+        ]
       },
-      "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
+      "record_id": "2026-12-28-apitor-order-bdb625",
       "citation": {
-        "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
-        "page": 1,
+        "record_id": "2026-12-28-apitor-order-bdb625",
+        "page": 4,
         "paragraph": null,
         "quote": ""
       },
@@ -3493,43 +3676,58 @@
       "kind": "ingest",
       "label": "Workado, LLC, f/k/a Content at Scale AI",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:14:58Z"
+      ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nMake no misleading claims about the efficacy of covered AI-content detection products and have competent and reliable evidence supporting efficacy claims.\nKeep competent and reliable evidence used to substantiate efficacy claims.\nPost, within one day after making covered claims, a webpage statement describing the substantiating evidence.\nEmail eligible customers notice of the consent order and settlement.\nLasts 20 years, with exceptions.",
+      "text": "No money\nDo not make misleading or unsubstantiated claims about the effectiveness of covered AI-generated-content detection products; claims require competent and reliable evidence.\nPreserve underlying and supporting data and documents for evidence used to substantiate covered claims.\nEmail settlement notices to identified customers who subscribed to the AI detector, within the order’s specified deadlines.\nLasts 20 years, subject to the order’s stated extension provisions.",
       "definitions": [],
       "fields": {
         "company": "Workado, LLC, f/k/a Content at Scale AI",
-        "date": "2025-05-02",
+        "date": "2025-08-21",
         "order_type": "consent",
         "forum": "administrative",
         "topics": [
           "ai"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-workado-llc-f-k-a-content-at-scale-ai-analysis-o-86fd5f",
         "documents": [
+          {
+            "record_id": "2026-12-28-complaint-pages-from-232-3092-content-at-scale-a-210bf6",
+            "kind": "complaint",
+            "date": "2025-04-28"
+          },
           {
             "record_id": "2026-12-25-workado-llc-f-k-a-content-at-scale-ai-analysis-o-86fd5f",
             "kind": "analysis",
             "date": "2025-05-02",
             "stage": "proposed",
+            "status": "superseded"
+          },
+          {
+            "record_id": "2026-12-28-contentatscaleai-decisionandorder-08781d",
+            "kind": "order",
+            "date": "2025-08-21",
+            "stage": "final",
             "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2025-05-02",
         "comment_by": "2025-06-02",
         "authority": "FTC Act § 5 (deception)",
-        "authority_source": "analysis",
+        "authority_source": "complaint",
         "forum_label": "FTC",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-workado-llc-f-k-a-content-at-scale-ai-analysis-o-86fd5f",
+      "record_id": "2026-12-28-contentatscaleai-decisionandorder-08781d",
       "citation": {
-        "record_id": "2026-12-25-workado-llc-f-k-a-content-at-scale-ai-analysis-o-86fd5f",
-        "page": 29,
+        "record_id": "2026-12-28-contentatscaleai-decisionandorder-08781d",
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -5788,11 +5986,11 @@
             "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
             "fingerprint": "2fe14affbabb",
             "changed_from": {
-              "key": "ftc-cd-cal-2-25-cv-00447",
-              "label": "Cognosphere, LLC",
-              "date": "2025-01-21",
-              "record_id": "2026-12-25-united-states-v-cognosphere-llc-f2155d",
-              "page": 7
+              "key": "ftc-nd-cal-3-25-cv-07363",
+              "label": "Apitor Technology Co., Ltd.",
+              "date": "2025-09-29",
+              "record_id": "2026-12-28-apitor-order-bdb625",
+              "page": 5
             },
             "compare": {
               "relation": "variant",
