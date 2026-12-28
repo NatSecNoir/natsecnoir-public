@@ -14,12 +14,12 @@
 // express a grain test — the same reason analyses.js returns a pre-filtered `pages` array.
 import loadRecords from "./records.js";
 import loadAnalyses from "./analyses.js";
-import { recordGrainRows, rowGrainRows, orderRows, committeeRows, ftcRows, FTC_TOPIC_LABELS } from "../lib/ledger-rows.js";
+import { recordGrainRows, rowGrainRows, orderRows, committeeRows, ftcRows, FTC_TOPIC_LABELS, itcRows, itcExports } from "../lib/ledger-rows.js";
 import { EXPIRING_DAYS } from "../lib/approvals-status.js";
 
 export default function () {
   const analyses = loadAnalyses().all.filter((a) => a.kind === "ledger");
-  if (!analyses.length) return { all: [], byId: {}, recordGrain: [], rowGrain: [], orders: [], committee: [], ftc: [] };
+  if (!analyses.length) return { all: [], byId: {}, recordGrain: [], rowGrain: [], orders: [], committee: [], ftc: [], itc: [] };
 
   const records = loadRecords().all;
   // Compute the build stamp once here, never at module import, so a long-lived process re-derives
@@ -33,13 +33,22 @@ export default function () {
   const orders = [];
   const committee = [];
   const ftc = [];
+  const itc = [];
   for (const mesh of analyses) {
     const grain = mesh.grain || "record";
     // R14: the stamp is the last accepted change; fall back to currency_date only when a mesh has
     // never accepted anything, so a check run that accepts nothing does not move the stamp.
     const currency_date = mesh.last_changed || mesh.currency_date || "";
     let led;
-    if (mesh.profile === "ftc-order") {
+    if (mesh.profile === "itc-337") {
+      // ITC 337 import bans: one row per investigation, its own template (analysis-itc.njk).
+      const rows = itcRows(mesh, records);
+      const built_at = today.toISOString();
+      const exports = itcExports(rows);
+      led = { ...mesh, rows, count: rows.length, currency_date, built_at, csv_rows: exports.csv,
+              export_json: { built_at, currency_date, rows: exports.rows } };
+      itc.push(led);
+    } else if (mesh.profile === "ftc-order") {
       // FTC Privacy, Security & AI Orders: case grain (one row per matter, many Records), its own template.
       const rows = ftcRows(mesh, records);
       const built_at = today.toISOString();
@@ -129,5 +138,5 @@ export default function () {
     idIndex[mesh.id] = led;
   }
   all.sort((a, b) => (b.doc_date || "").localeCompare(a.doc_date || "") || b.id.localeCompare(a.id));
-  return { all, byId: idIndex, recordGrain, rowGrain, orders, committee, ftc };
+  return { all, byId: idIndex, recordGrain, rowGrain, orders, committee, ftc, itc };
 }

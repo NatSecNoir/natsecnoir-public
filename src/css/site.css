@@ -538,3 +538,43 @@ article.fulltext.structured :target { background: var(--raised); outline: 3px so
 .ftc-page #ledger .dc-hunks .ctx { color: var(--muted); }
 .ftc-page #ledger ins { color: var(--ink); background: var(--ok-bg); text-decoration: none; border-bottom: 1px solid var(--ok); padding: 0 2px; }
 .ftc-page #ledger del { color: var(--ink); background: var(--bad-bg); text-decoration: line-through; border-bottom: 1px solid var(--bad); padding: 0 2px; }
+
+/* ---- ITC 337 import bans (mockup approved 2026-12-27) ---- */
+.itc-page #ledger{min-width:1040px}
+.itc-page #ledger .date{font:12px var(--mono);color:var(--muted)} .itc-page #ledger td{overflow-wrap:break-word} .itc-page #ledger .mono{font:12px var(--mono)}
+.itc-page #ledger .prod{margin-top:3px;font-weight:600} .itc-page #ledger .v{color:var(--muted);font-style:italic}
+.itc-page #ledger p{margin:0 0 4px}
+.itc-page #ledger .disp{margin-bottom:4px;font-weight:600} .itc-page #ledger .disp a{font-weight:400} .itc-page #ledger .order{padding-top:6px;margin-top:6px;border-top:1px solid var(--line)}
+.itc-page #ledger .ostat{font-weight:600} .itc-page #ledger .ostat.doubt{font-style:italic}
+.itc-page #ledger blockquote{margin:3px 0 6px;padding-left:9px;border-left:2px solid var(--line);font:14px/1.5 var(--text)}
+.itc-page #ledger .pg{font:11px var(--mono);color:var(--muted);white-space:nowrap} .itc-page #ledger .ql{margin-top:6px;font-size:12px;color:var(--muted)}
+.itc-page #ledger .fixed{color:var(--muted)} .itc-page #ledger summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-size:12.5px;margin:3px 0}
+.itc-page #ledger .ap+.ap{margin-top:9px;padding-top:9px;border-top:1px solid var(--line)} .itc-page #ledger thead th{white-space:normal}
+.itc-page #ledger a{text-decoration:underline;text-underline-offset:2px} .itc-page #ledger .pp{max-width:110ch} .itc-page .fine{font-size:13.5px;color:var(--muted);margin:6px 0 0}
+.itc-page .chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--paper)}
+.itc-page .controls .chips{flex:0 0 auto}
+.itc-page #ledger .rtag,.itc-page #tagoff{font:600 12px/1.35 var(--sans);text-align:left;color:var(--navy);background:none;border:1px solid var(--navy);border-radius:3px;padding:3px 8px;margin:6px 0 2px;cursor:pointer} .itc-page #ledger .rtag:hover{background:var(--navy);color:var(--paper)} .itc-page #tagoff{margin:0}
+.itc-page #ledger .pats{list-style:none;margin:2px 0 8px;padding:0} .itc-page #ledger .pats li{margin:0 0 3px;white-space:nowrap}
+/* Import Ban? column */
+.itc-page #ledger .ban .lead{display:block;font:600 14px/1.3 var(--sans)}
+.itc-page #ledger .ban.b-no .lead,.itc-page #ledger .ban.b-check .lead{font-weight:500}
+.itc-page #ledger .ban.b-pending .lead{color:var(--navy)} .itc-page #ledger .ban.b-check .lead{font-style:italic}
+.itc-page #ledger .ban+.ban{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.itc-page #ledger .nb{white-space:nowrap} .itc-page #ledger .sub2{display:block;margin-top:3px;font-size:12px;color:var(--muted)}
+.itc-page #banf{font:12px var(--mono);letter-spacing:.04em;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:5px 8px;max-width:100%}
+.itc-page .banlab{font:12px var(--mono);color:var(--muted);display:inline-flex;align-items:center;gap:7px}
+/* one band per investigation: alternating shade, and a heavy rule where each case starts */
+.itc-page{--itc-band:var(--row-hover);--itc-rule:var(--muted)}
+.itc-page #ledger tbody tr.row>td{border-top:2px solid var(--itc-rule);border-bottom:0;padding-top:14px;padding-bottom:18px}
+.itc-page #ledger tbody tr.detail>td{background:none;border-top:1px dashed var(--itc-rule);border-bottom:0;padding-bottom:18px}
+.itc-page #ledger tbody tr.alt,.itc-page #ledger tbody tr.alt.row:hover>td{background:var(--itc-band)} .itc-page #ledger tbody tr.row:hover>td{background:inherit}
+/* phones: each case becomes a stacked card, with the answer directly under the case name */
+@media(max-width:720px){
+ .itc-page .scroll{max-height:none;overflow:visible}
+ .itc-page #ledger{display:block;min-width:0!important;width:100%} .itc-page #ledger colgroup,.itc-page #ledger thead{display:none}
+ .itc-page #ledger tbody{display:block} .itc-page #ledger tr{display:flex;flex-direction:column;padding:10px 0;border:0} .itc-page #ledger tbody tr.row{border-top:3px solid var(--itc-rule)} .itc-page #ledger tbody tr.row>td,.itc-page #ledger tbody tr.detail>td{border:0;padding:5px 8px} .itc-page #ledger tr[hidden]{display:none}
+ .itc-page #ledger td{display:block;border:0;padding:5px 4px} .itc-page #ledger td.c-case{order:-2} .itc-page #ledger td.c-ban{order:-1}
+ .itc-page #ledger td[data-l]::before{content:attr(data-l);display:block;margin-bottom:2px;font:600 10.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+ .itc-page #ledger tr.detail{padding:6px 8px} .itc-page #ledger .pats li{display:inline-block;margin-right:12px}
+ .itc-page #ledger .prod{font-size:15px} .itc-page .controls #q{flex-basis:100%;max-width:none} .itc-page .controls .count{margin-left:0}
+}

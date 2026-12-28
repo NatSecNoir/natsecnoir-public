@@ -419,3 +419,65 @@ export function ftcRows(mesh, records) {
   rows.sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.id.localeCompare(b.id));
   return rows;
 }
+
+// ITC Section 337 import bans (private plan 2026-12-25-001 U16): one row per investigation, built by the private
+// app. The page shows what the mesh says; it decides only which links exist. A document is linked through its
+// mirrored Record; its PDF only when the Record's copy is public, else the official page it came from.
+const ITC_BAN_FILTER = { "in force": "yes", pending: "pending", none: "no" };
+const ITC_BAN_CLASS = { "in force": "yes", pending: "pending", none: "no", checking: "check" };
+
+export function itcRows(mesh, records) {
+  const byId = new Map(records.map((r) => [r.id, r]));
+  const doc = (d) => {
+    const r = d && d.record ? byId.get(d.record) : null;
+    if (!r) return { record_url: "", pdf_url: "", source_url: "" };
+    const pdf = pdfOf(r);
+    return { record_url: r.url, pdf_url: pdf, source_url: pdf ? "" : (/^https:\/\//.test(d.link || "") ? d.link : "") };
+  };
+  const rows = [];
+  for (const e of mesh.entries || []) {
+    const f = e.fields || {};
+    const timeline = (f.timeline || []).map((t) => ({ date: t.date, text: t.text, ...doc(t) }));
+    if (!timeline.some((t) => t.record_url)) continue; // no published document: the row stays off the page
+    let above = "";
+    const orders = (f.orders || []).map((o) => {
+      const same = Boolean(o.status) && o.status === above; // the exclusion order's line drops "Final and in force"
+      above = o.status || above;
+      return { ...o, ...doc(o), same_as_above: same };
+    });
+    const bans = (f.import_ban || []).map((b) => ({ ...b, cls: ITC_BAN_CLASS[b.state] || "check" }));
+    const respondents = f.respondents || [];
+    const countries = [...new Set(respondents.map((r) => r.country).filter(Boolean))].sort();
+    const patents = f.patents || [];
+    const appeals = (f.appeals || []).map((a) => ({ ...a, url: /^https:\/\//.test(a.link || "") ? a.link : "" }));
+    const tag = f.no_violation_reason || null;
+    const latest = f.latest_ruling ? { ...f.latest_ruling, ...doc(f.latest_ruling) } : null;
+    rows.push({
+      id: e.key, number: f.number || "", product: f.product || "", complainants: f.complainants || [], respondents,
+      countries, disposition: f.disposition || "", tag, orders, patents, appeals, latest, timeline, bans,
+      ban_note: f.import_ban_note || "", notes: f.notes || [],
+      ban_filter: [...new Set(bans.map((b) => ITC_BAN_FILTER[b.state]).filter(Boolean))].join(" "),
+      search: [f.number, f.product, ...(f.complainants || []), ...respondents.flatMap((r) => [r.name, r.country]),
+        ...bans.map((b) => `${b.answer} ${b.text}`), f.disposition, ...patents.flatMap((p) => [p.number, String(p.number).replace(/,/g, "")]),
+        tag && tag.tag].filter(Boolean).join(" ").toLowerCase().replace(/\s+/g, " "),
+    });
+  }
+  const at = (r) => (r.latest && r.latest.date) || "";
+  rows.sort((a, b) => at(b).localeCompare(at(a)) || b.id.localeCompare(a.id));
+  return rows;
+}
+
+export function itcExports(rows) {
+  const out = rows.map((r) => ({
+    case: r.number, product: r.product, complainants: r.complainants,
+    respondents: r.respondents.map((x) => (x.country ? `${x.name} (${x.country})` : x.name)),
+    import_ban: [...r.bans.map((b) => `${b.answer} ${b.text}`.trim()), r.ban_note].filter(Boolean),
+    disposition: r.disposition, tag: r.tag ? r.tag.tag : "",
+    orders: r.orders.map((o) => [o.type, o.status, o.term].filter(Boolean).join(": ")),
+    patents: r.patents.map((p) => (p.expires ? `${p.number} (expires ${p.expires})` : p.number)),
+    appeals: r.appeals.map((a) => (a.numbers && a.numbers.length ? `${a.numbers.join(", ")}: ${a.text}` : a.text)),
+    latest_ruling_date: r.latest ? r.latest.date : "", latest_ruling: r.latest ? r.latest.text : "",
+  }));
+  const head = Object.keys(out[0] || { case: "" });
+  return { rows: out, csv: [head, ...out.map((r) => head.map((k) => (Array.isArray(r[k]) ? r[k].join("; ") : r[k])))] };
+}

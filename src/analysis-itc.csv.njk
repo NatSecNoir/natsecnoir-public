@@ -1,0 +1,11 @@
+---
+pagination:
+  data: ledgers.itc
+  size: 1
+  alias: l
+permalink: "{{ l.url }}{{ l.id }}.csv"
+eleventyExcludeFromCollections: true
+---
+{%- for r in l.csv_rows %}
+{{ r | csv | safe }}
+{%- endfor %}
