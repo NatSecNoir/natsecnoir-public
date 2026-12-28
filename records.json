@@ -353,7 +353,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -395,7 +397,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -1021,7 +1025,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -1859,7 +1864,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -8694,7 +8701,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -9149,7 +9157,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -15538,7 +15547,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -17670,7 +17680,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -18772,7 +18783,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -18902,7 +18915,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -21340,7 +21355,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -21519,7 +21535,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -28156,7 +28173,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -28428,7 +28447,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -29553,7 +29574,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -29814,7 +29836,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -30269,7 +30293,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -31309,7 +31335,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -31553,7 +31581,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -31770,7 +31800,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -32473,7 +32505,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -32686,7 +32720,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -32938,7 +32974,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -32980,7 +33018,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -33397,7 +33436,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -34116,7 +34157,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -34501,7 +34544,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -35827,7 +35872,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -35869,7 +35916,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -36600,7 +36649,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -37167,7 +37217,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -37455,7 +37507,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -37883,7 +37937,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -38290,7 +38345,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -38533,7 +38589,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -39234,7 +39292,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -39394,7 +39454,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -39436,7 +39498,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -39478,7 +39542,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -40062,7 +40128,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -40338,7 +40406,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -41168,7 +41238,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -41496,7 +41568,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -41846,7 +41919,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -41932,7 +42007,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -42322,7 +42399,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -42451,7 +42529,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -42551,7 +42631,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -42723,7 +42805,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -42890,7 +42974,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -43104,7 +43190,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -44064,7 +44152,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -44385,7 +44475,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -45623,7 +45715,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -45751,7 +45844,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -45879,7 +45974,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -46414,7 +46511,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -46566,7 +46665,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -46714,7 +46815,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -46947,7 +47049,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -47148,7 +47252,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -47276,7 +47382,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -47459,7 +47567,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -47882,7 +47991,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -48118,7 +48229,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -48666,7 +48779,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -48800,7 +48914,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -48904,7 +49020,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -48989,7 +49106,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -49031,7 +49149,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -49330,7 +49450,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -49731,7 +49853,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -49818,7 +49941,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -50434,7 +50559,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -50586,7 +50712,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -50812,7 +50940,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -50988,7 +51117,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -51112,7 +51243,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -51200,7 +51333,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -51470,7 +51605,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -51649,7 +51786,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -51971,7 +52109,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -52156,7 +52296,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -52261,7 +52403,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -52303,7 +52447,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -52345,7 +52490,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -52582,7 +52729,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -52810,7 +52958,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -53084,7 +53234,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -53172,7 +53324,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -53415,7 +53568,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -53691,7 +53846,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -53960,7 +54117,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -54260,7 +54418,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -54571,7 +54730,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -54656,7 +54816,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -54754,7 +54915,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -54796,7 +54959,8 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -55376,7 +55540,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -55484,7 +55649,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -55716,7 +55883,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -56024,7 +56192,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -56232,7 +56402,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -56336,7 +56508,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -56593,7 +56767,8 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json"
    ]
   },
   {
@@ -56705,7 +56880,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -57236,7 +57413,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -57514,7 +57693,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -57738,7 +57919,9 @@
    },
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
@@ -58368,7 +58551,9 @@
    "ecf": {},
    "files": [
     "meta.json",
-    "summary.md"
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
