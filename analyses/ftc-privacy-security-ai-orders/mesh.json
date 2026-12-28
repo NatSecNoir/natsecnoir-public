@@ -10,8 +10,8 @@
       "ftc-order"
     ]
   },
-  "currency_date": "2026-12-27",
-  "last_changed": "2026-12-28T01:39:50Z",
+  "currency_date": "2026-12-28",
+  "last_changed": "2026-12-28T01:47:47Z",
   "schema_version": 1,
   "entries": [
     {
@@ -2568,11 +2568,14 @@
       ]
     },
     {
-      "key": "ftc-doj-aaeb5d06",
+      "key": "ftc-ddc-1-26-cv-02415",
       "kind": "ingest",
       "label": "RentGrow Inc.",
       "date": "2026-12-25T14:24:30Z",
-      "updates": [],
+      "updates": [
+        "2026-12-28T01:47:47Z",
+        "2026-12-28T01:47:47Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Civil penalty of $2.25 million.\nProhibits the alleged misconduct.\nRequires related compliance reporting, monitoring, and recordkeeping.",
@@ -2592,6 +2595,18 @@
         "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
         "documents": [
           {
+            "record_id": "2026-12-28-record-b253f9",
+            "kind": "order",
+            "date": "2026-07-09",
+            "stage": "proposed",
+            "status": "current"
+          },
+          {
+            "record_id": "2026-12-28-record-df1c61",
+            "kind": "complaint",
+            "date": "2026-07-09"
+          },
+          {
             "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
             "kind": "announcement",
             "date": "2026-08-12"
@@ -2599,9 +2614,9 @@
         ],
         "case_status": "proposed",
         "proposed_date": "2026-08-12",
-        "authority": "",
-        "authority_source": "",
-        "forum_label": ""
+        "authority": "FCRA; FTC Act § 5 (deception)",
+        "authority_source": "complaint",
+        "forum_label": "D.D.C."
       },
       "record_id": "2026-12-25-rentgrow-inc-agrees-to-2-25m-civil-penalty-and-i-063f0f",
       "citation": {
@@ -2609,7 +2624,10 @@
         "page": null,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-aaeb5d06"
+      ]
     },
     {
       "key": "ftc-2323052",
@@ -6809,5 +6827,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-28T01:23:30Z"
+  "published_at": "2026-12-28T01:39:50Z"
 }
