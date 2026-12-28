@@ -1,5 +1,5 @@
 {
- "count": 1072,
+ "count": 1074,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -29731,6 +29731,109 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-28-gravy-final-order-3ac3ba",
+   "status": "approved",
+   "ingested_at": "2026-12-28T03:52:14Z",
+   "title": "Gravy Analytics and Venntel; Decision and Order",
+   "issuing_body": "FTC",
+   "doc_type": "decision and order",
+   "doc_date": "2025-01-13",
+   "docket": "FTC File No. 212 3035",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [
+    "Gravy Analytics, Inc.",
+    "Venntel, Inc.",
+    "Federal Trade Commission",
+    "FTC Bureau of Consumer Protection"
+   ],
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/212_3035_-_gravy_analytics_final_consent_package_without_signatures.pdf",
+   "source_copy_public": true,
+   "notes": "Pages cut from the FTC's final consent package (complaint pp. 1-14, order pp. 15-30).",
+   "source_file": "source.pdf",
+   "sha256": "3ac3ba4cbf2c14ea9d79f6373381e8400a98e0369639a36bd800e14cf60b8b4d",
+   "approved_at": "2026-12-28T04:08:38Z",
+   "published_at": "2026-12-28T04:10:35Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-6-luna",
+   "drafted_at": "2026-12-28T03:52:35Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-gravy-final-order-3ac3ba/source-3ac3ba4c.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-28-gravy-final-complaint-c5d872",
+   "status": "approved",
+   "ingested_at": "2026-12-28T03:52:01Z",
+   "title": "Gravy Analytics and Venntel; Complaint",
+   "issuing_body": "FTC",
+   "doc_type": "complaint",
+   "doc_date": "2025-01-13",
+   "docket": "FTC File No. 212 3035",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [
+    "Gravy Analytics, Inc.",
+    "Venntel, Inc.",
+    "Federal Trade Commission",
+    "Lina M. Khan",
+    "Rebecca Kelly Slaughter",
+    "Alvaro M. Bedoya",
+    "Melissa Holyoak",
+    "Andrew Ferguson"
+   ],
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/212_3035_-_gravy_analytics_final_consent_package_without_signatures.pdf",
+   "source_copy_public": true,
+   "notes": "Pages cut from the FTC's final consent package (complaint pp. 1-14, order pp. 15-30).",
+   "source_file": "source.pdf",
+   "sha256": "c5d872605c0d21302362b9dac5681e74e72821e9dabaff6d487367d731cda56f",
+   "approved_at": "2026-12-28T04:08:30Z",
+   "published_at": "2026-12-28T04:10:35Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-6-luna",
+   "drafted_at": "2026-12-28T03:52:30Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-gravy-final-complaint-c5d872/source-c5d87260.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
