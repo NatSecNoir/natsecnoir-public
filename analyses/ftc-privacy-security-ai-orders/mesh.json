@@ -259,7 +259,21 @@
                 "clauses_added": 0,
                 "clauses_removed": 0,
                 "words_changed": 3
-              }
+              },
+              "hunks": [
+                {
+                  "before": "is not limited to a customer number held in a cookie, an",
+                  "removed": "Internet Protocol",
+                  "added": "",
+                  "after": "IP address, a processor or device serial number, or unique device identifier;"
+                },
+                {
+                  "before": "online from the Child and combines with an identifier described in this",
+                  "removed": "section.",
+                  "added": "definition.",
+                  "after": ""
+                }
+              ]
             }
           },
           {
@@ -1182,7 +1196,27 @@
                 "clauses_added": 0,
                 "clauses_removed": 2,
                 "words_changed": 2
-              }
+              },
+              "hunks": [
+                {
+                  "before": "Contact Information; 5. A telephone number; 6. A Social Security number; 7. A Persistent Identifier;",
+                  "removed": "that can be used to recognize a user over time and across different Web sites or online services. Such persistent identifier includes but is not limited to a customer number held in a cookie, an IP address, a processor or device serial number, or unique device identifier;",
+                  "added": "",
+                  "after": "8. A photograph, video, or audio file where such file contains a Child's"
+                },
+                {
+                  "before": "Child that the Operator Collects online from the Child and combines with",
+                  "removed": "an",
+                  "added": "a Persistent",
+                  "after": "Identifier."
+                },
+                {
+                  "before": "Operator Collects online from the Child and combines with a Persistent Identifier.",
+                  "removed": "described in this definition.",
+                  "added": "",
+                  "after": ""
+                }
+              ]
             }
           },
           {
@@ -1213,7 +1247,15 @@
                 "clauses_added": 0,
                 "clauses_removed": 0,
                 "words_changed": 1
-              }
+              },
+              "hunks": [
+                {
+                  "before": "of Personal Information\" means the sharing, selling, renting, or transfer of Personal",
+                  "removed": "Information",
+                  "added": "lnfom1ation",
+                  "after": "to any Third Party."
+                }
+              ]
             }
           }
         ]
@@ -1947,7 +1989,21 @@
                 "clauses_added": 0,
                 "clauses_removed": 0,
                 "words_changed": 6
-              }
+              },
+              "hunks": [
+                {
+                  "before": "street name and name of a city or town; 3. Online Contact Information,",
+                  "removed": "",
+                  "added": "as defined above;",
+                  "after": "4. A screen or user name where it functions in the same manner"
+                },
+                {
+                  "before": "name where it functions in the same manner as Online Contact Information,",
+                  "removed": "",
+                  "added": "as defined above;",
+                  "after": "5. A telephone number; 6. A Social Security number; 7. A persistent identifier that can"
+                }
+              ]
             }
           },
           {
@@ -2113,7 +2169,15 @@
                 "clauses_added": 1,
                 "clauses_removed": 0,
                 "words_changed": 0
-              }
+              },
+              "hunks": [
+                {
+                  "before": "from the Child and combines with an identifier described in this definition,",
+                  "removed": "",
+                  "added": "including but not limited to the following information concerning the Child that the Operator Collects online from the Child and combines with an identifier described above: avatars generated from a Child's image; biometric data (including but not limited to eye tracking, iris and retina scans, voiceprint, scan and hand and face geometry, fingerprint, and gait); health information; physiological responses; and vital signs.",
+                  "after": ""
+                }
+              ]
             }
           },
           {
@@ -2427,7 +2491,15 @@
                 "clauses_added": 1,
                 "clauses_removed": 0,
                 "words_changed": 1
-              }
+              },
+              "hunks": [
+                {
+                  "before": "or in part using Personal Information Collected from Children through the Edmodo",
+                  "removed": "Program.",
+                  "added": "Platform without Verifiable Parental Consent or School Authorization.",
+                  "after": ""
+                }
+              ]
             }
           },
           {
@@ -3342,7 +3414,15 @@
                 "clauses_added": 0,
                 "clauses_removed": 0,
                 "words_changed": 1
-              }
+              },
+              "hunks": [
+                {
+                  "before": "online from the Child and combines with an identifier described in this",
+                  "removed": "section.",
+                  "added": "definition.",
+                  "after": ""
+                }
+              ]
             }
           },
           {
@@ -5116,7 +5196,15 @@
                 "clauses_added": 0,
                 "clauses_removed": 1,
                 "words_changed": 0
-              }
+              },
+              "hunks": [
+                {
+                  "before": "time and across different websites or online services. Such persistent identifier includes",
+                  "removed": "but is not limited to,",
+                  "added": "",
+                  "after": "a customer number held in a cookie, an Internet Protocol (IP) address,"
+                }
+              ]
             }
           }
         ]
@@ -5680,7 +5768,39 @@
                 "clauses_added": 4,
                 "clauses_removed": 0,
                 "words_changed": 2
-              }
+              },
+              "hunks": [
+                {
+                  "before": "in the same manner as Online Contact Information; 5. A telephone number; 6. A",
+                  "removed": "",
+                  "added": "government-issued identifier, such as a",
+                  "after": "Social Security, State identification card, birth certificate, or passport number; 7. A Persistent"
+                },
+                {
+                  "before": "Information; 5. A telephone number; 6. A government-issued identifier, such as a Social Security,",
+                  "removed": "",
+                  "added": "State identification card, birth certificate, or passport",
+                  "after": "number; 7. A Persistent Identifier; 8. A photograph, video, or audio file where such"
+                },
+                {
+                  "before": "sufficient to identify street name and name of a city or town;",
+                  "removed": "",
+                  "added": "10. A biometric identifier that can be used for the automated or semiautomated recognition of an individual, such as fingerprints; handprints; retina patterns; iris patterns; genetic data, including a DNA sequence; voiceprints; gait patterns; facial templates; or faceprints;",
+                  "after": "or 11. Information concerning the Child or the Parents of that Child that"
+                },
+                {
+                  "before": "Child that the Operator Collects online from the Child and combines with",
+                  "removed": "a Persistent",
+                  "added": "an",
+                  "after": "identifier described in this definition."
+                },
+                {
+                  "before": "the Operator Collects online from the Child and combines with an identifier",
+                  "removed": "",
+                  "added": "described in this definition.",
+                  "after": ""
+                }
+              ]
             }
           },
           {
@@ -5783,7 +5903,21 @@
                 "clauses_added": 1,
                 "clauses_removed": 0,
                 "words_changed": 1
-              }
+              },
+              "hunks": [
+                {
+                  "before": "recognize a user over time and across different websites or online services,",
+                  "removed": "",
+                  "added": "where such persistent identifier is used for functions other than or in addition to Support for the Internal Operations of the Website or Online Service.",
+                  "after": "Such persistent identifier includes, but is not limited to, a customer number"
+                },
+                {
+                  "before": "online from the Child and combines with an identifier described in this",
+                  "removed": "section.",
+                  "added": "definition.",
+                  "after": ""
+                }
+              ]
             }
           },
           {
@@ -5944,7 +6078,27 @@
                 "clauses_added": 0,
                 "clauses_removed": 0,
                 "words_changed": 4
-              }
+              },
+              "hunks": [
+                {
+                  "before": "information from or about an individual consumer including but not limited to",
+                  "removed": "",
+                  "added": "the following:",
+                  "after": "(1) a first name and last name; (2) a home or other physical address,"
+                },
+                {
+                  "before": "an individual consumer including but not limited to the following: (1) a first",
+                  "removed": "",
+                  "added": "name",
+                  "after": "and last name; (2) a home or other physical address, including street name"
+                },
+                {
+                  "before": "contact information; (4) a telephone number; (5) a Social Security number; (6) a driver's license",
+                  "removed": "",
+                  "added": "number",
+                  "after": "or other government-issued identification number; (7) a financial institution account number; (8) credit or"
+                }
+              ]
             }
           },
           {
@@ -5975,7 +6129,21 @@
                 "clauses_added": 2,
                 "clauses_removed": 0,
                 "words_changed": 0
-              }
+              },
+              "hunks": [
+                {
+                  "before": "Social Security number; (2) financial institution account number; (3) credit or debit card information;",
+                  "removed": "",
+                  "added": "(4) taxpayer identification number; (5) passport number; (6) a driver's license number",
+                  "after": "or other government-issued identification number; (7) date of birth (other than year); (8) any"
+                },
+                {
+                  "before": "card information; (4) taxpayer identification number; (5) passport number; (6) a driver's license number or",
+                  "removed": "",
+                  "added": "other government-issued identification number; (7) date of birth (other than year);",
+                  "after": "(8) any other information by which a consumer's financial account can be accessed,"
+                }
+              ]
             }
           }
         ]
@@ -6220,7 +6388,27 @@
                 "clauses_added": 1,
                 "clauses_removed": 0,
                 "words_changed": 2
-              }
+              },
+              "hunks": [
+                {
+                  "before": "",
+                  "removed": "\"Personal",
+                  "added": "\"Covered",
+                  "after": "Information\" means information from or about an individual consumer, including, but not"
+                },
+                {
+                  "before": "information from or about an individual consumer, including, but not limited to",
+                  "removed": "(a) a",
+                  "added": "",
+                  "after": "(a) first and last name; (b) a home or other physical address, including street"
+                },
+                {
+                  "before": "of city or town; (c) an email address or other online contact information,",
+                  "removed": "",
+                  "added": "such as an instant messaging user identifier or a screen name;",
+                  "after": "(d) a telephone number; (e) a Social Security number; (f) a driver's license or other"
+                }
+              ]
             }
           }
         ]
