@@ -1,5 +1,5 @@
 {
- "count": 1047,
+ "count": 1048,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -7421,6 +7421,50 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-itc-notice-of-final-determination-violation-foun-130a8c/source-36ef187a.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-27-general-exclusion-order-certain-crafting-machine-fb5c66",
+   "status": "approved",
+   "ingested_at": "2026-12-27T23:43:22Z",
+   "title": "General Exclusion Order: Certain Crafting Machines and Components Thereof, Inv. No. 337-TA-1426",
+   "issuing_body": "USITC",
+   "doc_type": "exclusion order",
+   "doc_date": "2026-07-07",
+   "docket": "Inv. No. 337-TA-1426",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "fb5c6693f99c67eb8ad09589ae49cfbcb21fae81d7b02299540922733ace5746",
+   "approved_at": "2026-12-28T00:15:17Z",
+   "published_at": "2026-12-28T00:16:12Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T23:43:43Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-general-exclusion-order-certain-crafting-machine-fb5c66/source-fb5c6693.pdf",
    "files": [
     "meta.json",
     "summary.md",
