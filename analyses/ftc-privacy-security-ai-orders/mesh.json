@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-28",
-  "last_changed": "2026-12-28T04:42:03Z",
+  "last_changed": "2026-12-28T04:42:13Z",
   "schema_version": 1,
   "entries": [
     {
@@ -1432,22 +1432,23 @@
       "label": "General Motors LLC, General Motors Holdings LLC, and OnStar, LLC",
       "date": "2026-12-25T14:24:30Z",
       "updates": [
-        "2026-12-28T04:14:58Z"
+        "2026-12-28T04:14:58Z",
+        "2026-12-28T04:42:13Z"
       ],
       "source": "run",
       "nsd": null,
-      "text": "No money\nFor five years, do not share certain geolocation and driver behavior data with consumer reporting agencies.\nObtain affirmative express consent before collecting, using, or sharing certain geolocation and driver behavior data.\nLet consumers withhold or withdraw affirmative express consent to collection, use, and sharing of covered data.\nLimit data collection to what is reasonably necessary for the specific purpose for which it was collected.\nCreate a purpose-based retention schedule and delete covered data previously collected without affirmative express consent, subject to stated exceptions.\nGive consumers access to copies of their data, deletion requests, and the ability to disable precise geolocation collection and opt out of all data collection, subject to stated exceptions.\nRequest third parties delete previously shared covered data and stop sharing with third parties that do not respond; do not misrepresent collection, use, sharing, or deletion practices.\nLasts 20 years.",
+      "text": "No money.\nFor five years, do not disclose Covered Driver Data to consumer reporting agencies.\nObtain separate affirmative express consent before collecting, using, or disclosing Covered Driver Data to third parties, except for specified purposes.\nDo not penalize consumers for withholding or withdrawing consent; limit data collection, use, disclosure, and retention to stated purposes.\nCreate and publish retention schedules; delete prior-retained Covered Driver Data within 180 days, subject to specified exceptions.\nProvide consumers means to access and request deletion of their data; request deletion by prior data-sharing partners.\nAllow consumers to disable location collection and remote data collection when declining or leaving OnStar, subject to specified exceptions.\nLasts 20 years, subject to the order's stated extension terms.",
       "definitions": [],
       "fields": {
         "company": "General Motors LLC, General Motors Holdings LLC, and OnStar, LLC",
-        "date": "2025-01-30",
+        "date": "2026-01-13",
         "order_type": "consent",
         "forum": "administrative",
         "topics": [
           "privacy"
         ],
         "authorities": [],
-        "requires_source": "FTC analysis",
+        "requires_source": "order",
         "record_id": "2026-12-25-general-motors-and-onstar-llc-analysis-of-propos-1f91b0",
         "documents": [
           {
@@ -1455,26 +1456,33 @@
             "kind": "analysis",
             "date": "2025-01-30",
             "stage": "proposed",
-            "status": "current"
+            "status": "superseded"
           },
           {
             "record_id": "2026-12-28-2423052c4828gmlexisfinalcomplaint-b3656d",
             "kind": "complaint",
             "date": "2026-01-13"
+          },
+          {
+            "record_id": "2026-12-28-gmadminorderdec2025-048560",
+            "kind": "order",
+            "date": "2026-01-13",
+            "stage": "final",
+            "status": "current"
           }
         ],
-        "case_status": "proposed",
+        "case_status": "final",
         "proposed_date": "2025-01-30",
         "comment_by": "2025-03-03",
         "authority": "FTC Act § 5 (deception, unfairness)",
-        "authority_source": "complaint",
+        "authority_source": "analysis",
         "forum_label": "FTC",
-        "awaiting_final": true
+        "key_definitions": []
       },
-      "record_id": "2026-12-25-general-motors-and-onstar-llc-analysis-of-propos-1f91b0",
+      "record_id": "2026-12-28-gmadminorderdec2025-048560",
       "citation": {
-        "record_id": "2026-12-25-general-motors-and-onstar-llc-analysis-of-propos-1f91b0",
-        "page": 17,
+        "record_id": "2026-12-28-gmadminorderdec2025-048560",
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -7045,5 +7053,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-28T04:15:31Z"
+  "published_at": "2026-12-28T04:42:04Z"
 }
