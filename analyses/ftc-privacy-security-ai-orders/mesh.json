@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-28",
-  "last_changed": "2026-12-28T03:10:53Z",
+  "last_changed": "2026-12-28T03:19:08Z",
   "schema_version": 1,
   "entries": [
     {
@@ -25,7 +25,7 @@
       ],
       "source": "run",
       "nsd": null,
-      "text": "Civil penalty: $2,950,000.\nPermanently bans misrepresentations about the privacy, security, confidentiality, or integrity of personal or customer information, compliance programs, HIPAA, and reviewer or endorser status.\nEstablish and maintain a comprehensive information security program protecting personal and customer information, with documented risk assessments, safeguards, access controls, phishing-resistant multi-factor authentication, encryption, monitoring, patching, and testing.\nObtain an initial and biennial independent third-party assessment of the information security program and submit or retain assessments as required.\nSubmit annual senior-management certifications concerning compliance and disclose covered incidents to the Commission within 10 days of notifying a government entity.\nComply with commercial-email requirements, including a physical postal address, opt-out notice, and honoring opt-out requests within 10 business days.\nLasts 20 years.",
+      "text": "Civil penalty: $2,950,000.\r\nPermanently bans misrepresentations about the privacy, security, confidentiality, or integrity of personal or customer information, compliance programs, HIPAA, and reviewer or endorser status.\r\nEstablish and maintain a comprehensive information security program protecting personal and customer information, with documented risk assessments, safeguards, access controls, phishing-resistant multi-factor authentication, encryption, monitoring, patching, and testing.\r\nObtain an initial and biennial independent third-party assessment of the information security program and submit or retain assessments as required.\r\nSubmit annual senior-management certifications concerning compliance and disclose covered incidents to the Commission within 10 days of notifying a government entity.\r\nComply with commercial-email requirements, including a physical postal address, opt-out notice, and honoring opt-out requests within 10 business days.\r\nLasts 20 years.",
       "definitions": [],
       "fields": {
         "company": "Verkada Inc.",
@@ -102,7 +102,8 @@
       },
       "old_keys": [
         "ftc-doj-21e50190"
-      ]
+      ],
+      "hand_edited": "2026-12-28T03:19:08Z"
     },
     {
       "key": "ftc-2223156",
@@ -2772,7 +2773,7 @@
       }
     },
     {
-      "key": "ftc-doj-078598d7",
+      "key": "ftc-nd-cal-3-25-cv-07363",
       "kind": "ingest",
       "label": "Apitor Technology Co., Ltd.",
       "date": "2026-12-25T14:24:30Z",
@@ -2803,7 +2804,7 @@
         "proposed_date": "2025-09-30",
         "authority": "",
         "authority_source": "",
-        "forum_label": "",
+        "forum_label": "N.D. Cal.",
         "awaiting_final": true
       },
       "record_id": "2026-12-25-stipulated-court-order-resolves-allegations-that-115969",
@@ -2812,7 +2813,10 @@
         "page": 1,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "old_keys": [
+        "ftc-doj-078598d7"
+      ]
     },
     {
       "key": "ftc-1923003",
@@ -6829,5 +6833,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-28T01:47:48Z"
+  "published_at": "2026-12-28T03:10:54Z"
 }
