@@ -1,0 +1,142 @@
+{
+  "id": "2026-12-28-record-df1c61",
+  "status": "approved",
+  "ingested_at": "2026-12-28T01:38:59Z",
+  "title": "U.S. Says RentGrow Let Duplicate Evictions and Criminal Records Distort Tenant Screens",
+  "issuing_body": "U.S. District Court for the District of Columbia",
+  "doc_type": "",
+  "doc_date": "2026-07-09",
+  "docket": "1:26-cv-2415",
+  "lists": [
+    "litigation",
+    "privacy"
+  ],
+  "entities": [],
+  "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/RentGrow-Complaint.pdf",
+  "source_copy_public": true,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "df1c61672acb7e2e194bdc30e55af72484fe8c37087a36f763208cd0d0fbfce8",
+  "approved_at": "2026-12-28T01:42:35Z",
+  "published_at": "2026-12-28T01:44:45Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-6-luna",
+  "drafted_at": "2026-12-28T01:39:24Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:26-cv-02415",
+    "document": "1",
+    "filed": "2026-07-09",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 19
+      },
+      "2": {
+        "page": 2,
+        "of": 19
+      },
+      "3": {
+        "page": 3,
+        "of": 19
+      },
+      "4": {
+        "page": 4,
+        "of": 19
+      },
+      "5": {
+        "page": 5,
+        "of": 19
+      },
+      "6": {
+        "page": 6,
+        "of": 19
+      },
+      "7": {
+        "page": 7,
+        "of": 19
+      },
+      "8": {
+        "page": 8,
+        "of": 19
+      },
+      "9": {
+        "page": 9,
+        "of": 19
+      },
+      "10": {
+        "page": 10,
+        "of": 19
+      },
+      "11": {
+        "page": 11,
+        "of": 19
+      },
+      "12": {
+        "page": 12,
+        "of": 19
+      },
+      "13": {
+        "page": 13,
+        "of": 19
+      },
+      "14": {
+        "page": 14,
+        "of": 19
+      },
+      "15": {
+        "page": 15,
+        "of": 19
+      },
+      "16": {
+        "page": 16,
+        "of": 19
+      },
+      "17": {
+        "page": 17,
+        "of": 19
+      },
+      "18": {
+        "page": 18,
+        "of": 19
+      },
+      "19": {
+        "page": 19,
+        "of": 19
+      },
+      "20": {
+        "page": 1,
+        "of": 2,
+        "document": "1-1"
+      },
+      "21": {
+        "page": 2,
+        "of": 2,
+        "document": "1-1"
+      },
+      "22": {
+        "page": 1,
+        "of": 2,
+        "document": "1-2"
+      },
+      "23": {
+        "page": 2,
+        "of": 2,
+        "document": "1-2"
+      }
+    }
+  },
+  "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-record-df1c61/source-1f9c88d1.pdf"
+}
