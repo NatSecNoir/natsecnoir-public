@@ -49,7 +49,7 @@ export default function () {
         legal_authority: r.authority, money: r.money, topics: r.topics.map((t) => t.slug), requires: r.lines,
         requires_from: r.source_note ? r.source_note.split(";")[0] : "order",
         key_definitions: r.key_definitions.map((k) => ({ term: k.term, page: k.page, url: k.url,
-          worded_differently_from: k.was ? `${k.was.label} (${k.was.year})` : "" })),
+          worded_differently_from: k.cmp && k.cmp.relation === "variant" ? k.cmp.from : "" })),
         case_url: r.case_url,
         documents: [...r.documents, ...r.earlier].map((d) => ({ kind: d.kind, date: d.date, earlier: d.earlier,
           record_url: d.record_url, pdf_url: d.pdf_url })),
