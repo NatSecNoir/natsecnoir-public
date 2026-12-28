@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-27T23:22:58Z",
+  "last_changed": "2026-12-28T00:06:25Z",
   "schema_version": 1,
   "entries": [
     {
@@ -6587,6 +6587,16 @@
               }
             }
           }
+        ],
+        "case_links": [
+          {
+            "label": "Bankruptcy complaint: debt not dischargeable (2023)",
+            "url": "https://www.courtlistener.com/docket/66958281/1/united-states-v-mylifecom-inc/"
+          },
+          {
+            "label": "Bankruptcy court ruling on summary judgment (2023)",
+            "url": "https://www.courtlistener.com/docket/66958281/65/united-states-v-mylifecom-inc/"
+          }
         ]
       },
       "record_id": "2026-12-26-united-states-v-mylife-com-inc-5c9e8c",
@@ -6595,7 +6605,8 @@
         "page": 2,
         "paragraph": null,
         "quote": ""
-      }
+      },
+      "hand_edited": "2026-12-28T00:06:25Z"
     }
   ],
   "sources": {},
