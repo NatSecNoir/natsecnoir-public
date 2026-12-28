@@ -1,5 +1,5 @@
 {
- "count": 1060,
+ "count": 1066,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -16092,6 +16092,95 @@
    ]
   },
   {
+   "id": "2026-12-28-nomadorder-d5ddd4",
+   "status": "approved",
+   "ingested_at": "2026-12-28T02:53:03Z",
+   "title": "Illusory Systems, Inc. (Nomad); Agreement Containing Consent Order",
+   "issuing_body": "FTC",
+   "doc_type": "proposed order",
+   "doc_date": "2025-12-16",
+   "docket": "FTC File No. 232 3016",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/NomadOrder.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "d5ddd45a40acd8cc01502f14c77b7c8d8688b46b3661f9a71517b3422b824505",
+   "approved_at": "2026-12-28T03:22:12Z",
+   "published_at": "2026-12-28T03:23:17Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-6-luna",
+   "drafted_at": "2026-12-28T02:53:23Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-nomadorder-d5ddd4/source-d5ddd45a.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-28-nomadcomplaintclean-71f8dc",
+   "status": "approved",
+   "ingested_at": "2026-12-28T02:52:55Z",
+   "title": "Illusory Systems, Inc. (Nomad) Complaint",
+   "issuing_body": "FTC",
+   "doc_type": "complaint",
+   "doc_date": "2025-12-16",
+   "docket": "FTC File No. 232 3016",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [],
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/NomadComplaintclean.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "71f8dc34d546c58bdeaf2ea25eb6fd656e8a7b3b699e19ea8f5c6fc6744e93f0",
+   "approved_at": "2026-12-28T03:22:00Z",
+   "published_at": "2026-12-28T03:23:17Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-6-luna",
+   "drafted_at": "2026-12-28T02:53:16Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-nomadcomplaintclean-71f8dc/source-71f8dc34.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
+   ]
+  },
+  {
    "id": "2026-12-27-itc-notice-on-review-certain-electrolyte-contain-b03e87",
    "status": "approved",
    "ingested_at": "2026-12-27T02:02:26Z",
@@ -17989,6 +18078,162 @@
    ]
   },
   {
+   "id": "2026-12-28-apitor-order-bdb625",
+   "status": "approved",
+   "ingested_at": "2026-12-28T03:13:09Z",
+   "title": "United States v. Apitor Technology Co., Ltd.; Stipulated Order",
+   "issuing_body": "N.D. Cal.",
+   "doc_type": "court order",
+   "doc_date": "2025-09-29",
+   "docket": "3:25-cv-07363",
+   "lists": [
+    "litigation",
+    "ftc-order"
+   ],
+   "entities": [
+    "Apitor Technology Co., Ltd.",
+    "Federal Trade Commission",
+    "Department of Justice"
+   ],
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Apitor-Order.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "bdb625b9a1b9740ffb76b6548f68e6aa8fe06f2fc9f14ff8255e848fe049cb22",
+   "approved_at": "2026-12-28T03:21:46Z",
+   "published_at": "2026-12-28T03:23:17Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-6-luna",
+   "drafted_at": "2026-12-28T03:13:35Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "3:25-cv-07363-MMC",
+    "document": "9",
+    "filed": "2025-09-29",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 25
+     },
+     "2": {
+      "page": 2,
+      "of": 25
+     },
+     "3": {
+      "page": 3,
+      "of": 25
+     },
+     "4": {
+      "page": 4,
+      "of": 25
+     },
+     "5": {
+      "page": 5,
+      "of": 25
+     },
+     "6": {
+      "page": 6,
+      "of": 25
+     },
+     "7": {
+      "page": 7,
+      "of": 25
+     },
+     "8": {
+      "page": 8,
+      "of": 25
+     },
+     "9": {
+      "page": 9,
+      "of": 25
+     },
+     "10": {
+      "page": 10,
+      "of": 25
+     },
+     "11": {
+      "page": 11,
+      "of": 25
+     },
+     "12": {
+      "page": 12,
+      "of": 25
+     },
+     "13": {
+      "page": 13,
+      "of": 25
+     },
+     "14": {
+      "page": 14,
+      "of": 25
+     },
+     "15": {
+      "page": 15,
+      "of": 25
+     },
+     "16": {
+      "page": 16,
+      "of": 25
+     },
+     "17": {
+      "page": 17,
+      "of": 25
+     },
+     "18": {
+      "page": 18,
+      "of": 25
+     },
+     "19": {
+      "page": 19,
+      "of": 25
+     },
+     "20": {
+      "page": 20,
+      "of": 25
+     },
+     "21": {
+      "page": 21,
+      "of": 25
+     },
+     "22": {
+      "page": 22,
+      "of": 25
+     },
+     "23": {
+      "page": 23,
+      "of": 25
+     },
+     "24": {
+      "page": 24,
+      "of": 25
+     },
+     "25": {
+      "page": 25,
+      "of": 25
+     }
+    }
+   },
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-apitor-order-bdb625/source-2432ff31.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
+   ]
+  },
+  {
    "id": "2026-12-27-limited-exclusion-order-certain-pre-stretched-sy-4bbe35",
    "status": "approved",
    "ingested_at": "2026-12-27T23:42:06Z",
@@ -19225,6 +19470,103 @@
    ]
   },
   {
+   "id": "2026-12-28-apitor-complaint-9e4a1b",
+   "status": "approved",
+   "ingested_at": "2026-12-28T03:12:49Z",
+   "title": "United States v. Apitor Technology Co., Ltd.; Complaint",
+   "issuing_body": "N.D. Cal.",
+   "doc_type": "complaint",
+   "doc_date": "2025-09-02",
+   "docket": "3:25-cv-07363",
+   "lists": [
+    "litigation",
+    "ftc-order"
+   ],
+   "entities": [
+    "Apitor Technology Co., Ltd.",
+    "Federal Trade Commission",
+    "Jiguang (Aurora Mobile Ltd.)",
+    "Google LLC"
+   ],
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Apitor-Complaint.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "9e4a1b0b28009602f26f1dd0b5045be8358acd6102aa3dd49744f0fd5e72feb0",
+   "approved_at": "2026-12-28T03:21:41Z",
+   "published_at": "2026-12-28T03:23:17Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-6-luna",
+   "drafted_at": "2026-12-28T03:13:08Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {
+    "case": "3:25-cv-07363",
+    "document": "1",
+    "filed": "2025-09-02",
+    "pages": {
+     "1": {
+      "page": 1,
+      "of": 11
+     },
+     "2": {
+      "page": 2,
+      "of": 11
+     },
+     "3": {
+      "page": 3,
+      "of": 11
+     },
+     "4": {
+      "page": 4,
+      "of": 11
+     },
+     "5": {
+      "page": 5,
+      "of": 11
+     },
+     "7": {
+      "page": 7,
+      "of": 11
+     },
+     "8": {
+      "page": 8,
+      "of": 11
+     },
+     "9": {
+      "page": 9,
+      "of": 11
+     },
+     "10": {
+      "page": 10,
+      "of": 11
+     },
+     "11": {
+      "page": 11,
+      "of": 11
+     }
+    }
+   },
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-apitor-complaint-9e4a1b/source-a7cde0c2.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
+   ]
+  },
+  {
    "id": "2026-12-27-itc-notice-certain-hydrodermabrasion-systems-and-ac23f5",
    "status": "approved",
    "ingested_at": "2026-12-27T02:02:48Z",
@@ -19569,6 +19911,57 @@
    "addressee": "",
    "ecf": {},
    "copy_url": "https://docs.natsecnoir.com/records/2026-12-26-federal-circuit-opinion-hc-robotics-v-itc-no-24-91a09f/source-fb70aa68.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-28-contentatscaleai-decisionandorder-08781d",
+   "status": "approved",
+   "ingested_at": "2026-12-28T03:18:51Z",
+   "title": "Workado, LLC (Content at Scale AI); Decision and Order",
+   "issuing_body": "FTC",
+   "doc_type": "decision and order",
+   "doc_date": "2025-08-21",
+   "docket": "FTC File No. 232 3092",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [
+    "Workado, LLC",
+    "Content at Scale AI",
+    "Federal Trade Commission",
+    "Electronic Privacy Information Center",
+    "Center for AI and Digital Policy",
+    "April J. Tabor"
+   ],
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ContentatScaleAI-DecisionandOrder.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "08781d4f7673132a27c09f746dc0e0e9c7f94db15b5c335ffd356bb8439b2c83",
+   "approved_at": "2026-12-28T03:21:33Z",
+   "published_at": "2026-12-28T03:23:17Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-6-luna",
+   "drafted_at": "2026-12-28T03:19:08Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-contentatscaleai-decisionandorder-08781d/source-864ccc9e.pdf",
    "files": [
     "meta.json",
     "summary.md",
@@ -24142,6 +24535,62 @@
     "meta.json",
     "summary.md",
     "text.json"
+   ]
+  },
+  {
+   "id": "2026-12-28-complaint-pages-from-232-3092-content-at-scale-a-210bf6",
+   "status": "approved",
+   "ingested_at": "2026-12-28T03:18:35Z",
+   "title": "Workado, LLC (Content at Scale AI); Complaint (proposed)",
+   "issuing_body": "FTC",
+   "doc_type": "complaint",
+   "doc_date": "2025-04-28",
+   "docket": "FTC File No. 232 3092",
+   "lists": [
+    "ftc-order"
+   ],
+   "entities": [
+    "Workado, LLC",
+    "Federal Trade Commission",
+    "Content At Scale AI",
+    "Andrew N. Ferguson",
+    "Melissa Holyoak",
+    "Mark R. Meador",
+    "April J. Tabor",
+    "OpenAI",
+    "Anthropic",
+    "Google"
+   ],
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/complaint.pages_from_232_3092_-_content_at_scale_ai_consent_package_without_signatures.pdf",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "210bf6a7df9c1f1c70e985432d717619ab18cf0175fcc72b877f1c4b8ef01b06",
+   "approved_at": "2026-12-28T03:20:44Z",
+   "published_at": "2026-12-28T03:23:17Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-6-luna",
+   "drafted_at": "2026-12-28T03:18:50Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": false,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-complaint-pages-from-232-3092-content-at-scale-a-210bf6/source-cab3758b.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json",
+    "document.json"
    ]
   },
   {
