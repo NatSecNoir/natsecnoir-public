@@ -11,7 +11,7 @@
     ]
   },
   "currency_date": "2026-12-27",
-  "last_changed": "2026-12-28T00:06:25Z",
+  "last_changed": "2026-12-28T00:58:58Z",
   "schema_version": 1,
   "entries": [
     {
@@ -4786,13 +4786,6 @@
                 "page": 4
               }
             }
-          },
-          {
-            "term": "Model",
-            "family": "artificial intelligence",
-            "page": 7,
-            "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
-            "fingerprint": "d50dcf14b219"
           }
         ]
       },
@@ -5808,19 +5801,7 @@
             "family": "artificial intelligence",
             "page": 11,
             "record_id": "2026-12-25-federal-trade-commission-v-google-llc-57e0a9",
-            "fingerprint": "d185819b1eed",
-            "compare": {
-              "relation": "different",
-              "renamed": false,
-              "from": {
-                "key": "ftc-d-utah-2-25-cv-00752",
-                "label": "Aylo Group Ltd.",
-                "date": "2025-09-08",
-                "term": "Model",
-                "record_id": "2026-12-25-federal-trade-commission-v-aylo-group-ltd-053015",
-                "page": 7
-              }
-            }
+            "fingerprint": "d185819b1eed"
           }
         ]
       },
