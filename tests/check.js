@@ -970,4 +970,26 @@ assert.ok(idxHtml.indexOf("/analyses/supply-chain-watch-lists/") < idxHtml.index
   assert.equal(ftcCompare(undefined, byId, "x"), null);
 }
 
+// ---- ITC 337 import bans: one row per investigation ----
+{
+  const itc = fs.readFileSync(path.join(outFix, "analyses/fixture-itc/index.html"), "utf8").replace(/\s+/g, " ");
+  const main = itc.match(/<tr class="row"[\s\S]*?<\/tr>/g) || [];
+  assert.equal(main.length, 2, "a case with no published document is left off");
+  assert.ok(!itc.includes("Unpublished Things") && !itc.includes("unpublished-zz9999"), "and is never linked");
+  assert.match(main[0], /337-TA-9901/, "latest ruling first");
+  assert.match(itc, /Covers investigations with a ruling since 2024-12-17\. Showing 2 of 5;/, "coverage line");
+  assert.match(main[0], /data-ban="yes"/);
+  assert.match(main[1], /data-ban="no" data-tag="1"/);
+  assert.match(main[0], /order \(PDF\)<\/a>/, "a public copy is linked as the order's PDF");
+  assert.match(main[0], /exclusion_orders\.htm"[^>]*>USITC page<\/a>/, "a private copy links the official page");
+  assert.match(main[0], /Same dates and status as the order above\./);
+  assert.match(main[0], /Covered articles and exceptions/, "the quote and its exceptions are shown together");
+  assert.match(main[1], /class="rtag">No domestic industry</, "tag");
+  assert.ok(!itc.includes("Conditional Approvals"), "its own template, not another ledger's");
+  const csv = fs.readFileSync(path.join(outFix, "analyses/fixture-itc/fixture-itc.csv"), "utf8").trim().split("\n");
+  assert.equal(csv.length, 3, "header and every row");
+  const json = JSON.parse(fs.readFileSync(path.join(outFix, "analyses/fixture-itc/fixture-itc.json"), "utf8"));
+  assert.equal(json.rows.length, 2);
+}
+
 console.log("site check: ok");

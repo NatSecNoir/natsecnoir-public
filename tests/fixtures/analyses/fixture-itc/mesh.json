@@ -1,0 +1,198 @@
+{
+ "title": "Fixture ITC 337 Import Bans",
+ "excerpt": "Invented cases.",
+ "kind": "ledger",
+ "profile": "itc-337",
+ "grain": "record",
+ "feed": false,
+ "coverage_since": "2024-12-17",
+ "cases_in_period": 5,
+ "last_changed": "2026-12-27T00:00:00Z",
+ "membership": {
+  "lists_all": [
+   "fixture-itc-list"
+  ]
+ },
+ "entries": [
+  {
+   "key": "337-ta-9901",
+   "label": "337-TA-9901 Certain Example Routers",
+   "text": "Violation found.",
+   "date": "2026-09-01",
+   "fields": {
+    "number": "337-TA-9901",
+    "product": "Certain Example Routers",
+    "complainants": [
+     "Example Networks, Inc."
+    ],
+    "respondents": [
+     {
+      "name": "Sample Router Co., Ltd.",
+      "country": "China"
+     }
+    ],
+    "disposition": "Violation found.",
+    "orders": [
+     {
+      "type": "Limited exclusion order",
+      "status": "Final and in force.",
+      "shown": "Issued Jun 1, 2026.",
+      "covered_articles": "example routers.",
+      "covered_articles_page": 2,
+      "exceptions": [
+       "except under license."
+      ],
+      "link": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+      "record": "2026-01-01-fixture-order-aaaaaa"
+     },
+     {
+      "type": "Cease and desist order",
+      "companies": [
+       "Sample Router Co., Ltd."
+      ],
+      "status": "Final and in force.",
+      "shown": "Issued Jun 1, 2026.",
+      "link": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+      "record": "2025-11-15-fixture-notice-bbbbbb"
+     }
+    ],
+    "patents": [
+     {
+      "number": "9,000,001",
+      "link": "https://patents.google.com/patent/US9000001/en",
+      "expires": "2038-03-14"
+     }
+    ],
+    "appeals": [
+     {
+      "numbers": [],
+      "text": "No appeal ruling found"
+     }
+    ],
+    "import_ban": [
+     {
+      "state": "in force",
+      "answer": "Yes.",
+      "text": "Limited Exclusion Order, expires Mar 14, 2038."
+     }
+    ],
+    "import_ban_note": "",
+    "notes": [],
+    "timeline": [
+     {
+      "date": "2026-09-01",
+      "text": "Final determination",
+      "link": "https://www.govinfo.gov/fix.pdf",
+      "record": "2025-11-15-fixture-notice-bbbbbb"
+     }
+    ],
+    "latest_ruling": {
+     "date": "2026-09-01",
+     "text": "Final determination",
+     "record": "2025-11-15-fixture-notice-bbbbbb"
+    }
+   }
+  },
+  {
+   "key": "337-ta-9902",
+   "label": "337-TA-9902 Certain Example Footwear",
+   "text": "No violation found.",
+   "date": "2026-08-01",
+   "fields": {
+    "number": "337-TA-9902",
+    "product": "Certain Example Footwear",
+    "complainants": [
+     "Example Networks, Inc."
+    ],
+    "respondents": [
+     {
+      "name": "Sample Router Co., Ltd.",
+      "country": "China"
+     }
+    ],
+    "disposition": "No violation found.",
+    "orders": [],
+    "patents": [],
+    "appeals": [
+     {
+      "numbers": [
+       "26-9999"
+      ],
+      "text": "Affirmed",
+      "date": "2026-08-01",
+      "link": "https://www.cafc.uscourts.gov/fix.pdf"
+     }
+    ],
+    "import_ban": [
+     {
+      "state": "none",
+      "answer": "No.",
+      "text": "No violation found."
+     }
+    ],
+    "import_ban_note": "",
+    "notes": [],
+    "timeline": [
+     {
+      "date": "2026-08-01",
+      "text": "Final determination",
+      "link": "https://www.govinfo.gov/fix.pdf",
+      "record": "2025-11-15-fixture-notice-bbbbbb"
+     }
+    ],
+    "latest_ruling": {
+     "date": "2026-08-01",
+     "text": "Final determination",
+     "record": "2025-11-15-fixture-notice-bbbbbb"
+    },
+    "no_violation_reason": {
+     "tag": "No domestic industry",
+     "words": "no industry exists"
+    }
+   }
+  },
+  {
+   "key": "337-ta-9903",
+   "label": "337-TA-9903 Certain Unpublished Things",
+   "text": "Violation found.",
+   "date": "2026-10-01",
+   "fields": {
+    "number": "337-TA-9903",
+    "product": "Certain Unpublished Things",
+    "complainants": [
+     "Example Networks, Inc."
+    ],
+    "respondents": [
+     {
+      "name": "Sample Router Co., Ltd.",
+      "country": "China"
+     }
+    ],
+    "disposition": "Violation found.",
+    "orders": [],
+    "patents": [],
+    "appeals": [
+     {
+      "numbers": [],
+      "text": "No appeal ruling found"
+     }
+    ],
+    "import_ban": [],
+    "import_ban_note": "",
+    "notes": [],
+    "timeline": [
+     {
+      "date": "2026-10-01",
+      "text": "Ruling",
+      "record": "unpublished-zz9999"
+     }
+    ],
+    "latest_ruling": {
+     "date": "2026-10-01",
+     "text": "Final determination",
+     "record": "2025-11-15-fixture-notice-bbbbbb"
+    }
+   }
+  }
+ ]
+}

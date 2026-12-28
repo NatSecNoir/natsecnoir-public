@@ -1,0 +1,83 @@
+---
+layout: base.njk
+nav: analysis
+pagination:
+  data: ledgers.itc
+  size: 1
+  alias: l
+permalink: "{{ l.url }}"
+eleventyComputed:
+  title: "{{ l.title }}"
+  description: "{{ l.excerpt }}"
+---
+{% macro links(d) %}{% if d.record_url %} · <a href="{{ d.record_url }}">record</a>{% endif %}{% if d.pdf_url %} · <a href="{{ d.pdf_url }}" target="_blank" rel="noopener">PDF</a>{% elif d.source_url %} · <a href="{{ d.source_url }}" target="_blank" rel="noopener">official source</a>{% endif %}{% endmacro %}
+<article class="ledger-page itc-page">
+  <header class="lhead">
+  <div class="crumb"><a href="/">The file</a> › <a href="/analyses/">Analyses</a></div>
+  <h1>{{ l.title }}</h1>
+  <p class="sub">Section 337 investigations at the U.S. International Trade Commission: what is barred from import now,
+    what is pending or was found not to violate the law, and what the Federal Circuit has said. One row per
+    investigation, latest ruling first.</p>
+  <div class="meta-col">
+  <p class="stamp">{% if l.coverage_since %}Covers investigations with a ruling since {{ l.coverage_since }}. {% endif %}Showing {{ l.count }}{% if l.cases_in_period and l.cases_in_period > l.count %} of {{ l.cases_in_period }}; the rest are still being added{% endif %}. Updated daily · <a href="{{ l.url }}{{ l.id }}.csv">CSV</a> · <a href="{{ l.url }}{{ l.id }}.json">JSON</a></p>
+  <p class="fine">&ldquo;Expires&rdquo; is the patent expiration date in the ITC database. Presidential review dates are estimates, counted from the date each order was issued. Open + for the timeline, the companies and each patent&rsquo;s date.</p>
+  </div>
+  </header>
+
+  <div class="controls">
+    <label class="banlab">Import ban <select id="banf"><option value="">Any status</option><option value="yes">Yes, in force</option><option value="pending">Pending USTR review</option><option value="no">No exclusion order in force</option></select></label>
+    <button id="tagoff" type="button" hidden>Tag: No domestic industry &#10005;</button>
+    <input id="q" type="search" placeholder="Filter by product, company, country, patent, or case number…" aria-label="Filter cases">
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="scroll">
+  <table id="ledger" data-noun="cases">
+    <colgroup><col style="width:16%"><col style="width:16%"><col style="width:13%"><col style="width:9%"><col style="width:24%"><col style="width:10%"><col style="width:12%"></colgroup>
+    <thead><tr>
+      <th data-key="case"><span class="lab">Case</span></th>
+      <th data-key="parties"><span class="lab">Parties</span></th>
+      <th data-key="ban"><span class="lab">Import Ban?</span></th>
+      <th data-key="patents"><span class="lab">Patents</span></th>
+      <th data-key="disposition"><span class="lab">Disposition and Remedy</span></th>
+      <th data-key="date" aria-sort="descending"><span class="lab">Latest Ruling</span></th>
+      <th data-key="appeal"><span class="lab">Appeal</span></th>
+    </tr></thead>
+    <tbody>
+    {% for row in l.rows %}
+      <tr class="row" data-search="{{ row.search }}" data-ban="{{ row.ban_filter }}" data-tag="{{ 1 if row.tag else 0 }}">
+        <td class="c-case"><button class="expand" aria-expanded="false" aria-label="Show details">+</button><span class="mono">{{ row.number }}</span><div class="prod">{{ row.product }}</div>{% for n in row.notes %}<div class="foldnote">{{ n }}</div>{% endfor %}</td>
+        <td data-l="Parties"><div>{{ row.complainants[0] }}{% if row.complainants.length > 1 %} <span class="muted">and {{ row.complainants.length - 1 }} more</span>{% endif %}</div><div class="v">v.</div><div>{% for r in row.respondents | head(2) %}{{ r.name }}{% if r.country %} <span class="muted">({{ r.country }})</span>{% endif %}{% if not loop.last %}; {% endif %}{% endfor %}{% if row.respondents.length > 2 %} <span class="muted">and {{ row.respondents.length - 2 }} more</span>{% endif %}</div>{% if row.countries.length %}<div class="foldnote">{{ row.countries | join(" · ") }}</div>{% endif %}</td>
+        <td class="c-ban" data-l="Import ban?">{% for b in row.bans %}<div class="ban b-{{ b.cls }}"><b class="lead">{{ b.answer }}</b> <span>{{ b.text }}</span></div>{% endfor %}{% if row.ban_note %}<div class="sub2">{{ row.ban_note }}</div>{% endif %}</td>
+        <td data-l="Patents">{% if row.patents.length %}<ul class="pats">{% for p in row.patents %}<li><a class="mono" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.number }}</a></li>{% endfor %}</ul>{% else %}&mdash;{% endif %}</td>
+        <td data-l="Disposition and remedy"><div class="disp">{{ row.disposition }}</div>
+          {% if row.tag %}<button type="button" class="rtag">{{ row.tag.tag }}</button>{% if row.tag.words %}<blockquote>&ldquo;{{ row.tag.words | frquotes }}&rdquo;</blockquote>{% endif %}{% endif %}
+          {% for o in row.orders %}<div class="order">
+            <p class="otype"><b>{{ o.type }}</b>{% if o.companies and o.companies.length %} against {{ o.companies.length }} compan{{ "y" if o.companies.length == 1 else "ies" }}{% endif %}{% if o.pdf_url %} · <a href="{{ o.pdf_url }}" target="_blank" rel="noopener">order (PDF)</a>{% elif o.source_url %} · <a href="{{ o.source_url }}" target="_blank" rel="noopener">USITC page</a>{% endif %}</p>
+            {% if o.same_as_above %}<p class="fixed">Same dates and status as the order above.</p>{% elif o.shown %}<p class="ofacts">{{ o.shown }}</p>{% endif %}
+            {% if o.rests_on %}<p class="fixed">This is a {{ o.rests_on | lower }} order.</p>{% endif %}
+            {% if o.term %}<p class="fixed">{{ o.term }}</p>{% endif %}
+            {% if o.note %}<p class="fixed">{{ o.note }}</p>{% endif %}
+            {% if o.covered_articles %}<details class="fold"><summary>Covered articles{% if o.exceptions and o.exceptions.length %} and exceptions{% endif %}</summary><blockquote>&ldquo;{{ o.covered_articles }}&rdquo;{% if o.covered_articles_page %} <span class="pg">p. {{ o.covered_articles_page }}</span>{% endif %}</blockquote>{% for x in o.exceptions %}<blockquote>&ldquo;{{ x }}&rdquo;</blockquote>{% endfor %}</details>
+            {% elif o.exceptions and o.exceptions.length %}<details class="fold"><summary>Exceptions</summary>{% for x in o.exceptions %}<blockquote>&ldquo;{{ x }}&rdquo;</blockquote>{% endfor %}</details>{% endif %}
+            {% if o.reach %}<p class="fixed">{{ o.reach }}</p>{% endif %}
+          </div>{% endfor %}</td>
+        <td data-l="Latest ruling">{% if row.latest %}<span class="date">{{ row.latest.date }}</span><br>{% if row.latest.record_url %}<a href="{{ row.latest.record_url }}">{{ row.latest.text }}</a>{% else %}{{ row.latest.text }}{% endif %}{% endif %}</td>
+        <td data-l="Appeal">{% for a in row.appeals %}<div class="ap">{% if a.numbers and a.numbers.length %}<span class="mono">{{ a.numbers | join(", ") }}</span>: {% endif %}{% if a.url %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.text }}</a>{% else %}{{ a.text }}{% endif %}{% if a.date %} <span class="date">{{ a.date }}</span>{% endif %}</div>{% endfor %}</td>
+      </tr>
+      <tr class="detail" hidden><td colspan="7">
+        <div class="terms"><strong>Timeline</strong><ul class="tl">{% for t in row.timeline %}<li><span class="date">{{ t.date }}</span> {{ t.text }}{{ links(t) | safe }}</li>{% endfor %}</ul></div>
+        <div class="history"><strong>Companies</strong>
+          <p class="pp">Complainants: {{ row.complainants | join("; ") }}</p>
+          <p class="pp">Respondents: {% for r in row.respondents %}{{ r.name }}{% if r.country %} ({{ r.country }}){% endif %}{% if not loop.last %}; {% endif %}{% endfor %}</p>
+          {% for o in row.orders %}{% if o.companies and o.companies.length %}<p class="pp">{{ o.type }}: {{ o.companies | join("; ") }}</p>{% endif %}{% endfor %}
+        </div>
+        {% if row.patents.length %}<div class="history"><strong>Patents and expiry dates</strong><ul class="tl">{% for p in row.patents %}<li><a class="mono" href="{{ p.link }}" target="_blank" rel="noopener">US {{ p.number }}</a>{% if p.expires %} · expires {{ p.expires }}{% endif %}{% if p.covered == false %} · not in a remedy order{% endif %}</li>{% endfor %}</ul></div>{% endif %}
+      </td></tr>
+    {% endfor %}
+      <tr class="noresults" hidden><td colspan="7">No cases match the current filter.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</article>
+<script src="/js/ledger.js" defer></script>

@@ -12,6 +12,8 @@
   var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
   var noun = table.getAttribute("data-noun") || "entities";
   var noresults = tbody.querySelector(".noresults");
+  // ITC 337 only: the import-ban filter and the tag that rows can be narrowed to.
+  var banf = document.getElementById("banf"), tagoff = document.getElementById("tagoff"), tagged = false;
 
   function rowPairs() {
     var out = [], rows = tbody.querySelectorAll("tr.row");
@@ -42,12 +44,22 @@
       var listOk = Object.keys(groups).every(function (grp) {
         return groups[grp].some(function (s) { return rowLists.indexOf(s) >= 0; });
       });
-      var show = textOk && listOk;
+      var banOk = !banf || !banf.value || (p.main.getAttribute("data-ban") || "").split(" ").indexOf(banf.value) >= 0;
+      var show = textOk && listOk && banOk && (!tagged || p.main.getAttribute("data-tag") === "1");
       p.main.hidden = !show;
       if (p.detail && !show) { p.detail.hidden = true; }
       if (show) shown++;
     });
     if (noresults) noresults.hidden = shown !== 0;
+    if (tagoff) tagoff.hidden = !tagged;
+    if (banf) { // two-tone rows: the shading follows the rows that are shown
+      var n = 0;
+      pairs.slice().sort(function (a, b) { return a.main.sectionRowIndex - b.main.sectionRowIndex; }).forEach(function (p) {
+        var alt = !p.main.hidden && ++n % 2 === 0;
+        p.main.classList.toggle("alt", alt);
+        if (p.detail) p.detail.classList.toggle("alt", alt);
+      });
+    }
     if (count) count.textContent = shown + " of " + pairs.length + " " + noun;
   }
 
@@ -61,7 +73,11 @@
     });
   });
 
+  if (banf) banf.addEventListener("change", apply);
+  if (tagoff) tagoff.addEventListener("click", function () { tagged = false; apply(); });
+
   tbody.addEventListener("click", function (ev) {
+    if (tagoff && ev.target.closest && ev.target.closest(".rtag")) { tagged = true; apply(); return; }
     var btn = ev.target.closest && ev.target.closest(".expand");
     if (!btn) return;
     var main = btn.closest("tr");
@@ -102,6 +118,7 @@
         if (p.detail) tbody.appendChild(p.detail);
       });
       if (noresults) tbody.appendChild(noresults);
+      apply();
     }
     th.addEventListener("click", sort);
     th.addEventListener("keydown", function (ev) {
