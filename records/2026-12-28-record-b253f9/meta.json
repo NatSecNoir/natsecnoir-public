@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-28-record-b253f9",
+  "status": "approved",
+  "ingested_at": "2026-12-28T01:40:06Z",
+  "title": "RentGrow Would Pay $2.25 Million to Settle Tenant-Screening Case",
+  "issuing_body": "U.S. District Court for the District of Columbia",
+  "doc_type": "",
+  "doc_date": "2026-07-09",
+  "docket": "1:26-cv-2415",
+  "lists": [
+    "litigation",
+    "ftc-order",
+    "privacy"
+  ],
+  "entities": [],
+  "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/RentGrow-OrderMtn.pdf",
+  "source_copy_public": true,
+  "notes": "",
+  "source_file": "source.pdf",
+  "sha256": "b253f90d416ca2adf7a2a257749f8ba619f5a0c515969c198ecb70392ad95bb0",
+  "approved_at": "2026-12-28T01:41:48Z",
+  "published_at": "2026-12-28T01:43:07Z",
+  "reason": "",
+  "error": "",
+  "duplicate_of": "",
+  "draft_model": "openai/gpt-6-luna",
+  "drafted_at": "2026-12-28T01:40:36Z",
+  "fr_status": "",
+  "related": [],
+  "federal_register": {},
+  "errata": [],
+  "archive": false,
+  "summary_machine": false,
+  "wayback_url": "",
+  "video_urls": [],
+  "hearing_date": "",
+  "witnesses": [],
+  "addressee": "",
+  "ecf": {
+    "case": "1:26-cv-02415-LLA",
+    "document": "2-1",
+    "filed": "2026-07-09",
+    "pages": {
+      "1": {
+        "page": 1,
+        "of": 5,
+        "document": "2"
+      },
+      "2": {
+        "page": 2,
+        "of": 5,
+        "document": "2"
+      },
+      "3": {
+        "page": 3,
+        "of": 5,
+        "document": "2"
+      },
+      "4": {
+        "page": 4,
+        "of": 5,
+        "document": "2"
+      },
+      "5": {
+        "page": 5,
+        "of": 5,
+        "document": "2"
+      },
+      "6": {
+        "page": 1,
+        "of": 18
+      },
+      "7": {
+        "page": 2,
+        "of": 18
+      },
+      "8": {
+        "page": 3,
+        "of": 18
+      },
+      "9": {
+        "page": 4,
+        "of": 18
+      },
+      "10": {
+        "page": 5,
+        "of": 18
+      },
+      "11": {
+        "page": 6,
+        "of": 18
+      },
+      "12": {
+        "page": 7,
+        "of": 18
+      },
+      "13": {
+        "page": 8,
+        "of": 18
+      },
+      "14": {
+        "page": 9,
+        "of": 18
+      },
+      "15": {
+        "page": 10,
+        "of": 18
+      },
+      "16": {
+        "page": 11,
+        "of": 18
+      },
+      "17": {
+        "page": 12,
+        "of": 18
+      },
+      "18": {
+        "page": 13,
+        "of": 18
+      },
+      "19": {
+        "page": 14,
+        "of": 18
+      },
+      "20": {
+        "page": 15,
+        "of": 18
+      },
+      "21": {
+        "page": 16,
+        "of": 18
+      },
+      "22": {
+        "page": 17,
+        "of": 18
+      },
+      "23": {
+        "page": 18,
+        "of": 18
+      },
+      "24": {
+        "page": 1,
+        "of": 1,
+        "document": "2-2"
+      }
+    }
+  },
+  "copy_url": "https://docs.natsecnoir.com/records/2026-12-28-record-b253f9/source-f36e9288.pdf"
+}
