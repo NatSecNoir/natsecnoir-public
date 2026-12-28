@@ -1,5 +1,5 @@
 {
- "count": 1048,
+ "count": 1050,
  "records": [
   {
    "id": "2026-12-23-da-26-1382a1-778db6",
@@ -5222,6 +5222,50 @@
    ]
   },
   {
+   "id": "2026-12-27-general-exclusion-order-certain-ink-cartridges-a-f35256",
+   "status": "approved",
+   "ingested_at": "2026-12-27T23:51:36Z",
+   "title": "General Exclusion Order: Certain Ink Cartridges and Components Thereof II, Inv. No. 337-TA-1452",
+   "issuing_body": "USITC",
+   "doc_type": "exclusion order",
+   "doc_date": "2026-08-13",
+   "docket": "Inv. No. 337-TA-1452",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "f352568f4f06853cb359061f64b443b14578f1e48a09491ddf2841bcac167c72",
+   "approved_at": "2026-12-28T00:16:40Z",
+   "published_at": "2026-12-28T00:17:46Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T23:51:53Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-general-exclusion-order-certain-ink-cartridges-a-f35256/source-f352568f.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
+   ]
+  },
+  {
    "id": "2026-11-12-select-committee-investigation-exposing-ccp-infl-3802f0",
    "status": "approved",
    "ingested_at": "2026-11-12T02:40:35Z",
@@ -7116,6 +7160,50 @@
     "summary.md",
     "text.json",
     "document.json"
+   ]
+  },
+  {
+   "id": "2026-12-27-limited-exclusion-order-electronic-eyewear-produ-73bd41",
+   "status": "approved",
+   "ingested_at": "2026-12-27T23:51:54Z",
+   "title": "Limited Exclusion Order: Electronic Eyewear Products, Components Thereof, and Related Charging Apparatuses (II), Inv. No. 337-TA-1455",
+   "issuing_body": "USITC",
+   "doc_type": "exclusion order",
+   "doc_date": "2026-07-09",
+   "docket": "Inv. No. 337-TA-1455",
+   "lists": [
+    "itc-337"
+   ],
+   "entities": [],
+   "source_url": "https://www.usitc.gov/intellectual_property/exclusion_orders.htm",
+   "source_copy_public": true,
+   "notes": "",
+   "source_file": "source.pdf",
+   "sha256": "73bd410778da20d1afdd3d095a11661961648b122bd6588746db2e7f8dbfeaaa",
+   "approved_at": "2026-12-28T00:15:19Z",
+   "published_at": "2026-12-28T00:17:46Z",
+   "reason": "",
+   "error": "",
+   "duplicate_of": "",
+   "draft_model": "openai/gpt-5.6-luna",
+   "drafted_at": "2026-12-27T23:52:07Z",
+   "fr_status": "",
+   "related": [],
+   "federal_register": {},
+   "errata": [],
+   "archive": true,
+   "summary_machine": false,
+   "wayback_url": "",
+   "video_urls": [],
+   "hearing_date": "",
+   "witnesses": [],
+   "addressee": "",
+   "ecf": {},
+   "copy_url": "https://docs.natsecnoir.com/records/2026-12-27-limited-exclusion-order-electronic-eyewear-produ-73bd41/source-73bd4107.pdf",
+   "files": [
+    "meta.json",
+    "summary.md",
+    "text.json"
    ]
   },
   {
