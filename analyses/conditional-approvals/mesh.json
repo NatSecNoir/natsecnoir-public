@@ -17,7 +17,9 @@
       "kind": "ingest",
       "label": "Blueflite, Inc.",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Cobalt 461 Uncrewed Aircraft System (UAS) and related UAS critical components including data transmission devices, communications systems, and flight controllers",
@@ -34,11 +36,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-drone-conditional-approvals-3aa5ad",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -48,7 +55,9 @@
       "kind": "ingest",
       "label": "Verity AG",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Series 4 Indoor Autonomous Inventory System Uncrewed Aircraft System",
@@ -65,11 +74,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-drone-conditional-approvals-3aa5ad",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -79,7 +93,9 @@
       "kind": "ingest",
       "label": "Air VEV, Inc.",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "120C and 060C Unmanned Aerial Systems",
@@ -96,11 +112,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-drone-conditional-approvals-3aa5ad",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -110,7 +131,9 @@
       "kind": "ingest",
       "label": "ABZ Innovation Kft.",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "L50 Uncrewed Aircraft System",
@@ -127,11 +150,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-drone-router-conditional-approvals-2nd-c9e7be",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -165,7 +193,9 @@
       "kind": "ingest",
       "label": "Real-Time Robotics, Inc.",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "HERA Tactical Uncrewed Aircraft Systems Platform",
@@ -182,11 +212,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-drone-router-conditional-approvals-812a40",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -196,7 +231,9 @@
       "kind": "ingest",
       "label": "Ceres Air LLC",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "C40\nC31\nC26\nC20\nC6",
@@ -213,11 +250,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-drone-router-conditional-approvals-812a40",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -251,7 +293,9 @@
       "kind": "ingest",
       "label": "Innovation First International, Inc.",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "VEX AIR Uncrewed Aircraft System",
@@ -268,11 +312,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-drone-router-conditional-approvals-8829e8",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -313,7 +362,9 @@
       "kind": "ingest",
       "label": "Flock Group, Inc. (doing business as Flock Safety)",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Flock Alpha Uncrewed Aircraft System",
@@ -330,11 +381,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-drone-router-conditional-approvals-887b5e",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -665,7 +721,9 @@
       "kind": "ingest",
       "label": "Air6 System GmbH",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "AIR8 Medium Lifter\nAIR8 Compact\nAIR4 Rugged\nAIR4 Light\nAIR4 Micro\nAIR4 Nano E\nAIR4 Nano Unmanned Aerial Systems",
@@ -682,11 +740,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-router-drone-conditional-approvals-543f2f",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -727,7 +790,9 @@
       "kind": "ingest",
       "label": "Sees.ai",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "v.USA. 1.0 Uncrewed Aircraft System",
@@ -744,11 +809,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-router-drone-conditional-approvals-8b2ebb",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -806,7 +876,9 @@
       "kind": "ingest",
       "label": "Elevon Aerial, LLC, doing business as Elevon Aerial AG",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Z30\nZ50\nZ80",
@@ -823,11 +895,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-router-drone-conditional-approvals-e6b8b3",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -861,7 +938,9 @@
       "kind": "ingest",
       "label": "SiFly Aviation, Inc.",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Q12 Uncrewed Aircraft System",
@@ -878,11 +957,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-uas-first-conditional-approvals-7ef9ff",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -892,7 +976,9 @@
       "kind": "ingest",
       "label": "Mobilicom",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "SkyHopper Series / M Band / Tactical Data Link, Various Controllers, and ICE, OS3 Security Software",
@@ -909,11 +995,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-uas-first-conditional-approvals-7ef9ff",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -923,7 +1014,9 @@
       "kind": "ingest",
       "label": "ScoutDI",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "Scout 137 Uncrewed Aircraft System",
@@ -940,11 +1033,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-uas-first-conditional-approvals-7ef9ff",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -954,7 +1052,9 @@
       "kind": "ingest",
       "label": "Verge, Inc.",
       "date": "2026-09-28T01:37:55Z",
-      "updates": [],
+      "updates": [
+        "2027-01-02T19:02:07Z"
+      ],
       "source": "run",
       "nsd": null,
       "text": "X1 Uncrewed Aircraft System",
@@ -971,11 +1071,16 @@
           "record_id": "2026-09-04-drone-router-conditional-approvals-b741bf",
           "page": 2,
           "note": "Termination lifted: DoW National Security Determination (2026-07-21, DA 26-761) — UAS Conditional Approvals no longer carry a termination date and remain effective indefinitely, as reflected in DA 26-768 Appendix B. The originating PN stated a 2026-12-31 termination."
+        },
+        {
+          "record_id": "2026-12-18-da-26-761-aa474f",
+          "page": null,
+          "note": "Removed the original December 31, 2026 end date; approval remains effective indefinitely subject to onshoring-plan compliance and updated vetting."
         }
       ],
       "citation": {
         "record_id": "2026-09-04-uas-first-conditional-approvals-7ef9ff",
-        "page": 2,
+        "page": null,
         "paragraph": null,
         "quote": ""
       }
@@ -2138,6 +2243,6 @@
   "sources": {},
   "manifest": [],
   "published_at": "2026-12-23T15:55:57Z",
-  "currency_date": "2026-12-28",
-  "last_changed": "2026-12-23T15:55:57Z"
+  "currency_date": "2027-01-02",
+  "last_changed": "2027-01-02T19:02:07Z"
 }

@@ -2,11 +2,18 @@
  "count": 7,
  "analyses": [
   {
+   "id": "conditional-approvals",
+   "kind": "analysis",
+   "title": "Conditional Approvals",
+   "last_changed": "2027-01-02T19:02:07Z",
+   "published_at": "2026-12-23T15:55:57Z"
+  },
+  {
    "id": "ftc-privacy-security-ai-orders",
    "kind": "analysis",
    "title": "FTC Privacy, Security & AI Orders",
    "last_changed": "2027-01-02T08:38:01Z",
-   "published_at": "2027-01-01T08:37:09Z"
+   "published_at": "2027-01-02T08:38:09Z"
   },
   {
    "id": "itc-337",
@@ -21,13 +28,6 @@
    "title": "Team Telecom Mitigation Agreements",
    "last_changed": "2026-12-27T18:15:41Z",
    "published_at": "2026-12-27T18:15:41Z"
-  },
-  {
-   "id": "conditional-approvals",
-   "kind": "analysis",
-   "title": "Conditional Approvals",
-   "last_changed": "2026-12-23T15:55:57Z",
-   "published_at": "2026-12-23T15:55:57Z"
   },
   {
    "id": "select-committee-on-china",
