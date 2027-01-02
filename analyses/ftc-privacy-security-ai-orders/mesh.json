@@ -10,8 +10,8 @@
       "ftc-order"
     ]
   },
-  "currency_date": "2027-01-01",
-  "last_changed": "2027-01-01T08:37:02Z",
+  "currency_date": "2027-01-02",
+  "last_changed": "2027-01-02T08:38:01Z",
   "schema_version": 1,
   "entries": [
     {
@@ -7071,5 +7071,5 @@
   ],
   "sources": {},
   "manifest": [],
-  "published_at": "2026-12-31T08:40:32Z"
+  "published_at": "2027-01-01T08:37:09Z"
 }
