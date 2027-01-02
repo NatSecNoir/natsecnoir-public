@@ -2840,7 +2840,7 @@
    "fr_status": "",
    "related": [],
    "federal_register": {
-    "updated_at": "2026-12-26T09:12:59Z",
+    "updated_at": "2027-01-02T09:17:11Z",
     "documents": [
      {
       "number": "2026-26331",
@@ -2855,6 +2855,20 @@
       "effective_partial": false,
       "first_seen": "2026-12-26T09:12:56Z",
       "changed_at": "2026-12-26T09:12:56Z"
+     },
+     {
+      "number": "2026-26475",
+      "type": "Proposed Rule",
+      "action": "Proposed rule.",
+      "published": "2026-12-29",
+      "citation": "91 FR 86927",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26475/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
+      "effective_on": "",
+      "comments_due": "2027-01-28",
+      "replies_due": "2027-03-01",
+      "effective_partial": false,
+      "first_seen": "2027-01-02T09:17:05Z",
+      "changed_at": "2027-01-02T09:17:05Z"
      }
     ]
    },
